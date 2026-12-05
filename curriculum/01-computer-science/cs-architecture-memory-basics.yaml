@@ -1,0 +1,73 @@
+topic:
+  id: cs-architecture-memory-basics
+  title: Computer Architecture, Memory, Caches, Bitwise & Encoding
+  domain: 01-computer-science
+  subdomain: computer-architecture
+  pillar: A
+  tier: core
+  estimated_hours: 10
+  description: >
+    How programs execute on CPUs, RAM, registers, and L1/L2/L3 caches, along with
+    binary/two's-complement representation, bitwise masks, endianness, and UTF-8 encoding.
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+    recommended:
+      - cs-math-discrete-probability
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Describe the fetch-decode-execute cycle, stack vs. heap allocation, and cache lines.
+    - id: lo-2
+      stage: apply
+      statement: Manipulate bit flags with &, |, ^, ~, <<, >> and decode UTF-8 byte lengths.
+    - id: lo-3
+      stage: analyze
+      statement: Explain why contiguous memory layouts outperform pointer-chasing due to spatial locality.
+  core_concepts:
+    - CPU cache hierarchy (L1/L2/L3, cache lines, spatial & temporal locality)
+    - Stack frames vs. dynamic heap allocation & garbage collection
+    - Two's complement, IEEE 754 floating-point precision caveats
+    - Bitwise operators, endianness (network byte order), and Unicode/UTF-8
+  mathematical_foundations:
+    - "Powers of 2 (2^10 = 1 KB, 2^20 = 1 MB, 2^32 ~ 4.29B)"
+    - "IEEE 754 binary64 representation why 0.1 + 0.2 != 0.3"
+  practical_connections:
+    - target_id: db-indexing-and-query-optimization
+      relationship: "DB page sizes (8 KB in PostgreSQL) mirror memory/disk block locality principles."
+    - target_id: be-http-rest-api-architecture
+      relationship: "Floating-point inaccuracy dictates storing currency as integer minor units (cents)."
+  common_misconceptions:
+    - "Using IEEE 754 float/number for financial balances instead of integer cents or DECIMAL."
+    - "Treating string length (.length in JS vs len() in Python) as byte size or visual grapheme count."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "How computers process a program; Caches; Bitwise operations; Floating Point Numbers; Unicode; Endianness"
+        notes: "Core low-level topic inventory and bitwise checklist."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Hardware/architecture systems context."
+    newly_authored:
+      - "Financial integer representation and UTF-8 JS vs. Python examples."
+    engineering_interpretation:
+      - "Connecting CPU cache lines and page locality to B-Tree database design."
+    supplementary_recommendation:
+      - "What Every Programmer Should Know About Memory (Ulrich Drepper); Nand2Tetris."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: ossu-computer-science
+      url: https://github.com/ossu/computer-science
+      license: MIT
+      attribution: "Open Source Society University"

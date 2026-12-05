@@ -1,0 +1,76 @@
+topic:
+  id: cs-networking-fundamentals
+  title: Computer Networking (TCP/IP, DNS, HTTP, TLS Foundations)
+  domain: 01-computer-science
+  subdomain: networking
+  pillar: A
+  tier: intermediate
+  estimated_hours: 10
+  description: >
+    Packet-switched networking across IP, DNS, TCP/UDP, TLS handshakes, and HTTP/1.1-3
+    semantics that dictate web latency, security, and connection pooling.
+  prerequisites:
+    mandatory:
+      - cs-os-processes-concurrency
+    recommended:
+      - devops-linux-cli-git
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Trace a browser/API request through DNS resolution, TCP 3-way handshake, TLS 1.3 handshake, and HTTP framing.
+    - id: lo-2
+      stage: analyze
+      statement: Explain TCP congestion control, head-of-line blocking, keep-alive pooling, and timeout propagation.
+    - id: lo-3
+      stage: engineer
+      statement: Design backend/edge architectures using reverse proxies, CDNs, TLS termination, and bounded timeouts.
+  core_concepts:
+    - OSI/TCP-IP layering (L3 IP routing, L4 TCP/UDP ports & sockets, L7 HTTP/DNS)
+    - DNS hierarchy, TTL caching, Anycast routing
+    - TCP reliability (3-way handshake, ACKs, flow & congestion control, TIME_WAIT sockets)
+    - TLS 1.3 certificates, asymmetric key exchange + symmetric session encryption
+    - HTTP/1.1 keep-alive vs. HTTP/2 multiplexing vs. HTTP/3 QUIC
+  mathematical_foundations:
+    - "Bandwidth-Delay Product: BDP = bandwidth * RTT (bytes in flight)"
+    - "Round-trip handshake latency: TCP (1 RTT) + TLS 1.3 (1 RTT) + HTTP (1 RTT)"
+  practical_connections:
+    - target_id: be-http-rest-api-architecture
+      relationship: "Why HTTP keep-alive connection pools dramatically reduce API tail latency."
+    - target_id: sec-fundamentals-threat-modeling
+      relationship: "Why HTTPS/TLS prevents passive eavesdropping and MITM tampering."
+    - target_id: devops-containers-cicd-iac-cloud
+      relationship: "Nginx reverse proxy termination, DNS routing, and container bridge networking."
+  common_misconceptions:
+    - "Assuming local `localhost` < 1ms calls reflect cross-region TCP/TLS RTT latency in production."
+    - "Making outbound HTTP requests without explicit connect + read timeouts (leaking sockets forever)."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Networking"
+        notes: "TCP/IP, DNS, HTTP, packets, sockets, latency checklist."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Computer Networking top-down protocol grounding."
+    newly_authored:
+      - "TLS 1.3 RTT breakdown and timeout propagation rules."
+    engineering_interpretation:
+      - "Connecting socket states (TIME_WAIT) and pooling to backend stability."
+    supplementary_recommendation:
+      - "Computer Networking: A Top-Down Approach; Cloudflare Learning Center."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: cloudflare-engineering-resources
+      url: https://developers.cloudflare.com/
+      license: Proprietary
+      attribution: "Cloudflare Developer Documentation (Reference Only)"

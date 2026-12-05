@@ -1,0 +1,78 @@
+topic:
+  id: cs-data-structures-hash-tables
+  title: Hash Tables & Collision Resolution
+  domain: 01-computer-science
+  subdomain: data-structures
+  pillar: A
+  tier: core
+  estimated_hours: 8
+  description: >
+    Associative key-value storage using hash functions, modular indexing, collision
+    handling (chaining vs. open addressing), and dynamic resizing.
+  prerequisites:
+    mandatory:
+      - cs-data-structures-linear
+    recommended:
+      - cs-math-discrete-probability
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain hash functions, load factor alpha = n / m, chaining, and open addressing.
+    - id: lo-2
+      stage: implement
+      statement: Implement a hash table with linear probing (get, set, delete tombstones, resize).
+    - id: lo-3
+      stage: analyze
+      statement: Analyze average O(1) vs. worst-case O(n) collision chains and hash-flooding DoS risks.
+    - id: lo-4
+      stage: engineer
+      statement: Select between hash lookups, B-Tree indexes, and consistent hashing in backend systems.
+  core_concepts:
+    - Deterministic hash functions & avalanche distribution
+    - Separate chaining vs. open addressing (linear probing, Robin Hood hashing)
+    - Load factor thresholds and table doubling
+    - HashDoS mitigation via randomized per-process hash seeds
+  mathematical_foundations:
+    - "Load factor alpha = n / m; expected chain length O(1 + alpha)"
+    - "Modular bucket mapping: idx = hash(key) & (m - 1) when m is power of 2"
+  practical_connections:
+    - target_id: prog-language-data-structures
+      relationship: "JS Map/Set and Python compact dict mechanics."
+    - target_id: db-indexing-and-query-optimization
+      relationship: "DB hash indexes (equality only) vs. B-Tree indexes (range + sort)."
+    - target_id: be-caching-jobs-rate-limiting
+      relationship: "In-memory caches, deduplication sets, and consistent hashing across cache shards."
+  common_misconceptions:
+    - "Assuming hash tables preserve sorted key order or support fast range scans."
+    - "Forgetting tombstone markers when deleting entries in linear-probing tables."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Data Structures -> Hash table"
+        notes: "Linear probing implementation contract & MIT hashing topics."
+    summarized_knowledge:
+      - source_id: javascript-algorithms
+        license: MIT
+        notes: "Chaining HashTable reference."
+    newly_authored:
+      - "Tombstone deletion & HashDoS explanation."
+    engineering_interpretation:
+      - "Consistent hashing & equality vs. range index selection for Software Architects."
+    supplementary_recommendation:
+      - "Python dict compact memory layout (Raymond Hettinger PyCon talk)."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: javascript-algorithms
+      url: https://github.com/trekhleb/javascript-algorithms
+      license: MIT
+      attribution: "Oleksii Trekhleb — JavaScript Algorithms"

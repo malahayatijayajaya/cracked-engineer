@@ -1,0 +1,72 @@
+topic:
+  id: devops-shell-data-automation
+  title: Shell Scripting, Data Formats (JSON/YAML/CSV), Regex & Process Tooling
+  domain: 09-devops
+  subdomain: cli-automation
+  pillar: B
+  tier: core
+  estimated_hours: 6
+  description: >
+    Everyday engineering fluency between basic Git CLI and production containers:
+    environment variables, pipes and exit codes, shell scripts, file permissions,
+    structured data formats (JSON, YAML, CSV), and practical regular expressions.
+  prerequisites:
+    mandatory:
+      - devops-linux-cli-git
+      - prog-fundamentals-core
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Choose appropriately among JSON, YAML, CSV, and .env formats and explain Linux permission bits and exit codes.
+    - id: lo-2
+      stage: implement
+      statement: Write safe shell automation pipelines and basic regular expressions to filter logs and validate structured text.
+    - id: lo-3
+      stage: analyze
+      statement: Avoid shell injection, unquoted variable bugs, catastrophic regex backtracking (ReDoS), and accidental secret exposure.
+  core_concepts:
+    - Pipes, Redirection, Exit Codes & Process Inspection
+    - File Permissions (rwx / chmod) & Environment Variables (.env)
+    - Structured Data Formats (JSON, YAML, CSV) & Parsing Traps
+    - Practical Regular Expressions & ReDoS Pitfalls
+  practical_connections:
+    - target_id: devops-containers-cicd-iac-cloud
+      relationship: "Dockerfiles, CI/CD workflows, and Nginx configs rely directly on shell, YAML, and env vars."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Prevents command injection and ReDoS vulnerabilities in input validation."
+  common_misconceptions:
+    - "Using complex nested regex to parse HTML or full JSON instead of a real parser."
+    - "Fixing permission errors blindly with `chmod 777` or writing unquoted paths with spaces in scripts."
+  content_provenance:
+    original_source:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/bash-scripting; skills/regex"
+        notes: "Safe shell scripting habits and regex pitfalls."
+    summarized_knowledge:
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/secrets-audit"
+        notes: "Environment variable isolation and least-privilege file permissions."
+    newly_authored:
+      - "Cross-platform PowerShell/Bash comparison and JSON/YAML/CSV decision table."
+    engineering_interpretation:
+      - "Bridging Tier 1 CLI basics to Tier 4 CI/CD and container workflows."
+    supplementary_recommendation:
+      - "MIT Missing Semester (CC-BY-NC-SA-4.0, Reference Only); MDN Regular Expressions."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"

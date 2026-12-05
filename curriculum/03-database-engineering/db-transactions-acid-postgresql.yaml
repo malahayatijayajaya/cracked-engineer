@@ -1,0 +1,71 @@
+topic:
+  id: db-transactions-acid-postgresql
+  title: Transactions, ACID, Isolation Levels, PostgreSQL & Backups
+  domain: 03-database-engineering
+  subdomain: transactions-and-reliability
+  pillar: B
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    ACID guarantees, Write-Ahead Logging (WAL), MVCC snapshots, SQL isolation anomalies
+    (Read Committed vs. Repeatable Read vs. Serializable), row locking, and backup/PITR.
+  prerequisites:
+    mandatory:
+      - db-indexing-and-query-optimization
+      - cs-os-processes-concurrency
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain Atomicity, Consistency, Isolation, Durability (WAL) and PostgreSQL MVCC tuple visibility.
+    - id: lo-2
+      stage: analyze
+      statement: Identify dirty reads, non-repeatable reads, phantom reads, lost updates, and write skew anomalies.
+    - id: lo-3
+      stage: engineer
+      statement: Protect critical mutations using explicit transactions, SELECT FOR UPDATE / optimistic versions, and PITR backup verification.
+  core_concepts:
+    - Write-Ahead Log (WAL) crash recovery & fsync durability
+    - MVCC (readers never block writers; VACUUM & bloat management)
+    - Isolation levels (Read Committed default in Postgres, Repeatable Read / Snapshot, Serializable SSI)
+    - Lost update & write skew mitigation (atomic SQL UPDATE, SELECT FOR UPDATE, optimistic version column)
+    - Logical (pg_dump) vs. Physical WAL Point-in-Time Recovery (PITR) & restore drills
+  practical_connections:
+    - target_id: cs-distributed-systems-fundamentals
+      relationship: "Single-node ACID and WAL concepts generalize to replicated Raft logs and distributed sagas."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Preventing race-condition double-spend vulnerabilities (TOCTOU) in business logic."
+  common_misconceptions:
+    - "Assuming default Read Committed prevents read-modify-write lost updates without FOR UPDATE or version checks."
+    - "Treating a backup job as working without running regular restore tests."
+  content_provenance:
+    original_source:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/postgres-wizard; skills/database-architect"
+        notes: "PostgreSQL MVCC, transaction locking, and operational checks."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Database internals ACID & concurrency control grounding."
+    newly_authored:
+      - "Lost-update vs. optimistic locking SQL patterns and PITR restore rule."
+    engineering_interpretation:
+      - "Connecting OS lock ordering directly to PostgreSQL deadlock avoidance and financial invariants."
+    supplementary_recommendation:
+      - "PostgreSQL Transaction Isolation Docs; DDIA Ch. 7."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: stripe-engineering-resources
+      url: https://stripe.dev/blog/topic/engineering
+      license: Proprietary
+      attribution: "Stripe Engineering (Reference Only)"

@@ -1,0 +1,81 @@
+topic:
+  id: be-caching-jobs-rate-limiting
+  title: Caching, Background Jobs, Rate Limiting & Backend Testing
+  domain: 05-backend-engineering
+  subdomain: caching-async-and-protection
+  pillar: B
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    Cache-aside/write-through strategies, TTL jitter and stampede prevention, reliable
+    background job workers with retries/DLQs, token-bucket rate limiting, and API testing.
+  prerequisites:
+    mandatory:
+      - be-auth-validation-error-handling
+      - db-indexing-and-query-optimization
+      - cs-data-structures-hash-tables
+    recommended:
+      - testing-fundamentals-unit
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain cache-aside vs. write-through, cache invalidation pitfalls, background job queues, and token/sliding-window rate limits.
+    - id: lo-2
+      stage: implement
+      statement: Build a TTL cache with jitter and a rate-limiter middleware backed by tests.
+    - id: lo-3
+      stage: engineer
+      statement: Protect backends against cache stampedes (thundering herd), poison messages (DLQ), and unauthenticated API abuse.
+  core_concepts:
+    - Cache patterns (Cache-Aside, Read/Write-Through), TTL + jitter, singleflight/coalescing against stampedes
+    - Async offloading (emails, PDFs, webhooks) via persistent queues + Dead-Letter Queues (DLQ)
+    - Rate limiting algorithms (Token Bucket, Sliding Window Log/Counter) & HTTP 429 Retry-After
+    - Real-DB integration testing of HTTP routes, rate limits, and worker idempotency
+  practical_connections:
+    - target_id: cs-data-structures-hash-tables
+      relationship: "O(1) hash maps and sliding buckets power fast rate limiters and caches."
+    - target_id: arch-system-design-event-driven
+      relationship: "Worker queues and DLQs evolve into event-driven pipelines and outbox relays."
+  common_misconceptions:
+    - "Caching unindexed slow SQL queries instead of fixing the underlying query plan first."
+    - "Setting identical TTLs (e.g., 3600s) across 10,000 keys at startup—causing synchronized cache stampedes."
+  content_provenance:
+    original_source:
+      - source_id: system-design-primer
+        license: CC-BY-4.0
+        section: "Cache; Asynchronism"
+        notes: "Cache patterns and async queue fundamentals."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/queue-workers; skills/performance-optimization"
+        notes: "Retry, DLQ, and caching checks."
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        section: "sections/testingandquality; sections/performance"
+        notes: "Testing and Node performance guidelines."
+    newly_authored:
+      - "TTL jitter & singleflight stampede prevention guide."
+    engineering_interpretation:
+      - "Bridging hash tables, DB indexing order-of-operations, and rate limiting."
+    supplementary_recommendation:
+      - "Stripe Rate Limiters blog post; Redis Caching Patterns."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: system-design-primer
+      url: https://github.com/donnemartin/system-design-primer
+      license: CC-BY-4.0
+      attribution: "Donne Martin — The System Design Primer"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"

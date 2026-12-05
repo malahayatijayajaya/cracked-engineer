@@ -1,0 +1,69 @@
+topic:
+  id: sec-infra-incident-response
+  title: Infrastructure Security & Security Incident Response
+  domain: 07-security-engineering
+  subdomain: infra-and-incident-response
+  pillar: B
+  tier: specialization
+  estimated_hours: 10
+  description: >
+    Hardening containers, CI/CD pipelines, and cloud IAM boundaries, paired with
+    structured security log monitoring, alert triage, containment, and post-incident review.
+  prerequisites:
+    mandatory:
+      - sec-appsec-owasp-db-secrets
+      - devops-containers-cicd-iac-cloud
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain container non-root hardening, CI/CD pipeline secret scoping (OIDC), and Zero Trust edge controls.
+    - id: lo-2
+      stage: analyze
+      statement: Audit Dockerfiles, GitHub Actions workflows, and IAM roles for over-privileged escalation paths.
+    - id: lo-3
+      stage: engineer
+      statement: Execute structured incident containment, credential rotation, evidence preservation, and blameless postmortems.
+  core_concepts:
+    - Container hardening (non-root USER, minimal base images, read-only rootfs, no baked secrets)
+    - CI/CD security (pinned action SHAs, OIDC short-lived tokens, branch protection, no pull_request_target pwn risks)
+    - Network & edge Zero Trust (Cloudflare WAF/Tunnel/TLS, private DB subnets, security groups)
+    - Incident response lifecycle (Preparation -> Detection & Triage -> Containment -> Eradication & Recovery -> Lessons Learned)
+  practical_connections:
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "Security incidents and availability outages share structured command, telemetry, and postmortem loops."
+  common_misconceptions:
+    - "Assuming Docker containers provide strong VM-grade isolation while running as root (`UID 0`) with `--privileged`."
+    - "Wiping compromised containers before capturing forensic logs/timeline."
+  content_provenance:
+    original_source:
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/container-audit; skills/cicd-security; skills/cloud-audit; skills/incident-triage"
+        notes: "Container, CI/CD, cloud IAM, and incident triage checklists."
+    summarized_knowledge:
+      - source_id: cloudflare-engineering-resources
+        license: Proprietary
+        section: "Reference Architecture: Security"
+        notes: "Edge WAF, Zero Trust Access, and outbound-only tunnels (Reference Only)."
+    newly_authored:
+      - "Container + GitHub Actions hardening checklist & IR lifecycle."
+    engineering_interpretation:
+      - "Aligning DevSecOps hardening with SRE operational readiness."
+    supplementary_recommendation:
+      - "NIST SP 800-61 Computer Security Incident Handling Guide; CIS Docker Benchmark."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"
+    - source_id: cloudflare-engineering-resources
+      url: https://developers.cloudflare.com/reference-architecture/architectures/security/index.md
+      license: Proprietary
+      attribution: "Cloudflare Security Reference Architecture (Reference Only)"

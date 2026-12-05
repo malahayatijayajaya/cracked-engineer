@@ -1,0 +1,70 @@
+topic:
+  id: prog-systematic-thinking
+  title: Systematic Thinking, Problem Decomposition & Evidence-Based Debugging
+  domain: 02-programming
+  subdomain: problem-solving
+  pillar: B
+  tier: foundational
+  estimated_hours: 6
+  description: >
+    Foundational engineering mindset prior to coding: Polya 4-step problem solving,
+    computational thinking (decomposition, pattern recognition, abstraction, algorithms),
+    Input-Process-Output framing, pseudocode, and systematic evidence-based debugging.
+  prerequisites:
+    mandatory: []
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Break down an ambiguous real-world problem into Input, Process, Output, and small testable sub-problems.
+    - id: lo-2
+      stage: apply
+      statement: Write clear pseudocode and trace edge cases on paper before typing implementation code.
+    - id: lo-3
+      stage: analyze
+      statement: Diagnose failing behavior systematically from error messages and binary-search hypotheses instead of random guessing.
+  core_concepts:
+    - Polya 4-Step Problem Solving (Understand, Plan, Execute, Review)
+    - Computational Thinking (Decomposition, Pattern Recognition, Abstraction, Algorithm)
+    - Input -> Process -> Output (IPO) & Edge-Case Checklist
+    - Evidence-Based Debugging (Reproduce, Isolate, Hypothesize, Verify)
+  practical_connections:
+    - target_id: prog-fundamentals-core
+      relationship: "Every function maps directly to a well-defined Input -> Process -> Output unit."
+    - target_id: prog-ai-assisted-engineering
+      relationship: "Clear decomposition is required before prompting an AI so the human stays in control."
+  common_misconceptions:
+    - "Jumping straight to typing syntax before understanding inputs, outputs, and edge cases."
+    - "Changing random lines when an error appears without reading the error message or tracing variable values."
+  content_provenance:
+    original_source:
+      - source_id: edu-agent-skills
+        license: MIT
+        section: "skills/projects/debug-teacher; docs/educational-principles.md"
+        notes: "Hypothesis-driven debugging and incremental problem decomposition."
+    summarized_knowledge:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Problem Solving & Daily Plan"
+        notes: "Structured problem breakdown before implementation."
+    newly_authored:
+      - "Polya + Computational Thinking + IPO framework in beginner-friendly Indonesian."
+    engineering_interpretation:
+      - "Systematic decomposition as the prerequisite habit for both coding and AI collaboration."
+    supplementary_recommendation:
+      - "How to Design Programs (HtDP); Polya's How to Solve It."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: edu-agent-skills
+      url: https://github.com/yugash007/edu-agent-skills
+      license: MIT
+      attribution: "edu-agent-skills contributors"
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"

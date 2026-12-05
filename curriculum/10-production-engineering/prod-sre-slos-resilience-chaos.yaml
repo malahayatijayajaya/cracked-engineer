@@ -1,0 +1,87 @@
+topic:
+  id: prod-sre-slos-resilience-chaos
+  title: SRE, SLOs, Fault Tolerance, Chaos Engineering, Tracing & Production Debugging
+  domain: 10-production-engineering
+  subdomain: reliability-and-sre
+  pillar: B
+  tier: specialization
+  estimated_hours: 16
+  description: >
+    Production reliability engineering: defining SLIs/SLOs and error budgets, Four Golden
+    Signals, fault-tolerance patterns (timeouts, circuit breakers, bulkheads, load shedding),
+    chaos engineering, distributed tracing, capacity planning, and blameless postmortems.
+  prerequisites:
+    mandatory:
+      - arch-system-design-event-driven
+      - devops-containers-cicd-iac-cloud
+    recommended:
+      - sec-infra-incident-response
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain SLIs, SLOs, SLAs, error budgets, the Four Golden Signals, and chaos engineering hypotheses.
+    - id: lo-2
+      stage: analyze
+      statement: Diagnose production outages using distributed trace spans, tail latency (p99), saturation metrics, and error-budget burn rates.
+    - id: lo-3
+      stage: engineer
+      statement: Design resilient systems with circuit breakers, bulkheads, graceful degradation, load shedding, and game-day fault injection.
+  core_concepts:
+    - SLIs (availability, p99 latency, correctness) -> SLOs -> Error Budgets gating feature velocity vs. reliability work
+    - Four Golden Signals (Latency, Traffic, Errors, Saturation) & alert fatigue elimination (alert on SLO burn, not noise)
+    - Resilience patterns (bounded retries + jitter, timeouts, circuit breakers, bulkheads, graceful degradation/fallback)
+    - Chaos Engineering (define steady state -> hypothesize -> inject controlled failure in non-critical/canary scope -> measure blast radius)
+    - Distributed Tracing (traceparent propagation across HTTP/queues/DB) & capacity planning
+    - Blameless incident management & postmortems focused on systemic fixes
+  practical_connections:
+    - target_id: cs-distributed-systems-fundamentals
+      relationship: "Applies partial failure theory, retry jitter, and replication trade-offs to live production."
+    - target_id: arch-system-design-event-driven
+      relationship: "Validates that architectural fault-isolation claims actually survive injected failures."
+  common_misconceptions:
+    - "Targeting 100% availability (leaves zero error budget for deployments and forces massive cost/complexity)."
+    - "Enabling automatic retries everywhere without jitter or circuit breakers (amplifying small slowdowns into total outage)."
+  content_provenance:
+    original_source:
+      - source_id: netflix-chaosmonkey
+        license: Apache-2.0
+        section: "README.md; architecture"
+        notes: "Controlled random instance termination & opt-out/canary guardrails."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/observability-sre"
+        notes: "Telemetry, golden signals, and alerting patterns."
+      - source_id: google-sre-resources
+        license: Proprietary
+        section: "SRE Book & Workbook: Implementing SLOs, Monitoring Distributed Systems"
+        notes: "SLIs/SLOs, error budgets, Four Golden Signals (Reference Only)."
+      - source_id: stripe-engineering-resources
+        license: Proprietary
+        section: "99.9995% reliability engineering & migrations"
+        notes: "High-reliability API & migration discipline (Reference Only)."
+    newly_authored:
+      - "Resilience checklist, burn-rate framing, and chaos game-day template."
+    engineering_interpretation:
+      - "Closing the Software Architect feedback loop from design -> runtime verification."
+    supplementary_recommendation:
+      - "Google SRE Book & Workbook (sre.google); Principles of Chaos Engineering."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: netflix-chaosmonkey
+      url: https://github.com/Netflix/chaosmonkey
+      license: Apache-2.0
+      attribution: "Netflix — Chaos Monkey"
+    - source_id: google-sre-resources
+      url: https://sre.google/workbook/implementing-slos
+      license: Proprietary
+      attribution: "Google SRE Workbook (Reference Only)"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

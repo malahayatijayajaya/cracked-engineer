@@ -1,0 +1,74 @@
+topic:
+  id: db-indexing-and-query-optimization
+  title: B-Tree/Hash Indexing, Query Plans & Performance Tuning
+  domain: 03-database-engineering
+  subdomain: indexing-and-query-plans
+  pillar: B
+  tier: intermediate
+  estimated_hours: 10
+  description: >
+    Connecting Pillar A B-Trees and Hash Tables directly to PostgreSQL index types,
+    composite index column ordering, EXPLAIN ANALYZE profiling, and pagination scaling.
+  prerequisites:
+    mandatory:
+      - db-relational-sql-design
+      - cs-recursion-and-trees
+      - cs-data-structures-hash-tables
+    recommended:
+      - cs-architecture-memory-basics
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain how PostgreSQL B-Tree, Hash, GIN, and Partial indexes store pointers to 8 KB heap pages.
+    - id: lo-2
+      stage: apply
+      statement: Read EXPLAIN (ANALYZE, BUFFERS) output to distinguish Seq Scan, Index Scan, Bitmap Index Scan, and Index Only Scan.
+    - id: lo-3
+      stage: engineer
+      statement: Design composite indexes (Equality -> Sort -> Range rule) and keyset pagination to eliminate OFFSET bottlenecks.
+  core_concepts:
+    - B-Tree index mechanics vs. Hash vs. GIN (JSONB/full-text) vs. Partial indexes
+    - Composite index leftmost-prefix rule and selectivity
+    - Reading EXPLAIN (ANALYZE, BUFFERS): shared hit vs. read, rows vs. loops
+    - Non-sargable predicates (`WHERE LOWER(email) = ...` defeating indexes)
+    - Keyset/cursor pagination vs. O(N) OFFSET degradation
+  practical_connections:
+    - target_id: cs-algorithm-analysis-big-o
+      relationship: "Replaces O(N) Seq Scan / OFFSET scans with O(log N) seeks."
+    - target_id: be-caching-jobs-rate-limiting
+      relationship: "Optimize slow SQL queries via indexing before adding Redis caching complexity."
+  common_misconceptions:
+    - "Adding single-column indexes on every column (slowing INSERT/UPDATE/DELETE write amplification)."
+    - "Using `OFFSET 100000 LIMIT 20` for deep pagination instead of keyset cursors."
+  content_provenance:
+    original_source:
+      - source_id: learn-postgresql
+        license: MIT
+        section: "exercises/intermediate-exercises.md"
+        notes: "Intermediate query and filtering exercises."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/postgres-wizard/references/patterns.md"
+        notes: "PostgreSQL B-Tree/GIN/Partial index and EXPLAIN patterns."
+    newly_authored:
+      - "Equality-Sort-Range rule and keyset pagination SQL."
+    engineering_interpretation:
+      - "Bridge directly from CS B-Tree depth and Big-O to PostgreSQL shared buffer reads."
+    supplementary_recommendation:
+      - "Use The Index, Luke (Markus Winand); PostgreSQL Index Types Docs."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: learn-postgresql
+      url: https://github.com/fahimahammed/learn-postgresql
+      license: MIT
+      attribution: "Fahim Ahammed — Learn PostgreSQL"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

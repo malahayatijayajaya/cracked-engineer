@@ -1,0 +1,70 @@
+topic:
+  id: fe-html-css-layout
+  title: Semantic HTML5, CSS Box Model, Flexbox, Grid & Responsive Layout
+  domain: 04-frontend-engineering
+  subdomain: html-and-css
+  pillar: B
+  tier: foundational
+  estimated_hours: 14
+  description: >
+    Foundational web document semantics, CSS cascade/specificity, box model,
+    Flexbox 1D alignment, CSS Grid 2D layouts, and responsive design before touching React.
+  prerequisites:
+    mandatory: []
+    recommended:
+      - devops-linux-cli-git
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain semantic HTML landmarks, native accessible controls, CSS specificity, and box-sizing border-box.
+    - id: lo-2
+      stage: implement
+      statement: Build responsive multi-section layouts using Flexbox, CSS Grid, fluid spacing, and accessible forms without UI frameworks.
+    - id: lo-3
+      stage: analyze
+      statement: Diagnose layout overflow, cascade conflicts, and accessibility regressions caused by div-soup markup.
+  core_concepts:
+    - Semantic landmarks (header, nav, main, article, section, footer) and native buttons/inputs
+    - CSS Cascade, Inheritance, Specificity, Custom Properties (--tokens), and box-sizing border-box
+    - Flexbox (1D main/cross axis, wrap, gap) vs. CSS Grid (2D tracks, minmax, auto-fit)
+    - Mobile-first media/container queries and responsive typography
+  practical_connections:
+    - target_id: fe-dom-browser-js
+      relationship: "Semantic HTML attributes and CSS classes form the DOM structure manipulated by JS."
+    - target_id: fe-react-nextjs-state
+      relationship: "JSX compiles to HTML elements; Tailwind/CSS modules map directly to Flexbox, Grid, and Box Model."
+  common_misconceptions:
+    - "Using `<div onclick>` instead of `<button>` (breaking keyboard focus, Enter/Space triggers, and screen readers)."
+    - "Jumping straight to Tailwind/React without understanding `box-sizing`, Flex shrinking, or Grid track sizing."
+  content_provenance:
+    original_source:
+      - source_id: mdn-learning-area
+        license: CC0-1.0
+        section: "html/introduction-to-html, html/forms, css/styling-boxes, css/css-layout"
+        notes: "MDN HTML/CSS layout exercises and structure."
+    summarized_knowledge:
+      - source_id: mdn-curriculum
+        license: CC-BY-SA-2.5
+        section: "curriculum/3-core"
+        notes: "HTML & CSS core competency checklist."
+    newly_authored:
+      - "Bridge explaining why CSS Grid/Flexbox and semantic HTML directly eliminate React styling guesswork."
+    engineering_interpretation:
+      - "Pre-React gate ensuring clean markup and zero framework magic."
+    supplementary_recommendation:
+      - "MDN Web Docs: CSS Layout & HTML Elements Reference."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: mdn-learning-area
+      url: https://github.com/mdn/learning-area
+      license: CC0-1.0
+      attribution: "Mozilla MDN Learning Area (CC0-1.0)"
+    - source_id: mdn-curriculum
+      url: https://github.com/mdn/curriculum
+      license: CC-BY-SA-2.5
+      attribution: "Mozilla MDN Front-End Curriculum"

@@ -1,0 +1,660 @@
+# Engineering Academy — Master Source Registry
+# Updated after Phase 2 acquisition of approved 6 repos and full Software Architect multi-repo audit.
+
+version: 1
+last_updated: "2026-12-03"
+
+sources:
+  # --- ACQUIRED SNAPSHOTS (PHASE 2A) ---
+  - id: coding-interview-university
+    name: Coding Interview University
+    owner: jwasham
+    url: https://github.com/jwasham/coding-interview-university
+    pillar: A
+    role: primary-cs-source
+    classification: primary
+    identity_status: verified
+    license: CC-BY-SA-4.0
+    license_notes: "LICENSE.txt verified CC-BY-SA-4.0. External links inside README retain third-party copyright."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/coding-interview-university
+    commit_sha: "2399df2f688ba9fafe11c399cc067d7270921bb1"
+    acquisition_date: "2026-12-03"
+
+  - id: skills-for-antigravity
+    name: Skills Library for Antigravity
+    owner: omer-metin
+    url: https://github.com/omer-metin/skills-for-antigravity
+    upstream_url: https://github.com/vibeforge1111/vibeship-spawner-skills
+    pillar: B
+    role: secondary-practical-skills
+    classification: secondary
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Root LICENSE is Apache-2.0 crediting Vibeship (vibeforge1111); upstream repo states Apache 2.0 in README but lacks a LICENSE file. Filter strictly to vetted engineering skills."
+    acquisition_status: acquired
+    snapshot_path: research/repository-snapshots/skills-for-antigravity
+    commit_sha: "e8dcf4e8737921a10088bd5c9eb65e81f74c051f"
+    acquisition_date: "2026-12-03"
+
+  - id: cybersecurity-skills
+    name: Cybersecurity Skills for AI Agents
+    owner: briiirussell
+    url: https://github.com/briiirussell/cybersecurity-skills
+    pillar: B
+    role: primary-security-source
+    classification: primary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2026 Bri Russell). Scope offensive/pentest skills strictly to defensive education and authorized local labs."
+    acquisition_status: acquired
+    snapshot_path: research/repository-snapshots/cybersecurity-skills
+    commit_sha: "b19875422c1388db8c14d91ba7c1f8343e98c48b"
+    acquisition_date: "2026-12-03"
+
+  - id: edu-agent-skills
+    name: edu-agent-skills
+    owner: yugash007
+    url: https://github.com/yugash007/edu-agent-skills
+    pillar: B
+    role: pedagogy-and-assessment-patterns
+    classification: supplementary
+    identity_status: search-resolved-confirm
+    license: MIT
+    license_notes: "LICENSE verified MIT. All 20 SKILL.md specs inspected on disk (54-71 lines each, no draft stubs)."
+    acquisition_status: acquired
+    snapshot_path: research/repository-snapshots/edu-agent-skills
+    commit_sha: "e75f44303570bb2eae37a8f7536c0358be2502ee"
+    acquisition_date: "2026-12-03"
+
+  - id: codetrain
+    name: CodeTrain (InferHaven Agent Skills)
+    owner: InferHaven
+    url: https://github.com/InferHaven/agent-skills
+    pillar: B
+    role: interactive-exercise-pedagogy
+    classification: supplementary
+    identity_status: search-resolved-confirm
+    license: Apache-2.0
+    license_notes: "LICENSE (Apache-2.0) and NOTICE verified. Bundled third-party notices include Prism (MIT) and Pyodide."
+    acquisition_status: acquired
+    snapshot_path: research/repository-snapshots/codetrain
+    commit_sha: "a484b80717d01cdca063b0750cdf7bc716c0bba3"
+    acquisition_date: "2026-12-03"
+
+  - id: netflix-chaosmonkey
+    name: Netflix Chaos Monkey
+    owner: Netflix
+    url: https://github.com/Netflix/chaosmonkey
+    pillar: B
+    role: chaos-engineering-reference-implementation
+    classification: supplementary
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "LICENSE (Apache-2.0) and NOTICE verified on disk. Relevant for Domain 10 fault-tolerance and chaos engineering study."
+    acquisition_status: acquired
+    snapshot_path: research/repository-snapshots/netflix-chaosmonkey
+    commit_sha: "eaa28fb761c0ebe8644d1333e5d164e9cc3071e9"
+    acquisition_date: "2026-12-03"
+
+  # --- RECOMMENDED SOFTWARE ARCHITECT & FUNDAMENTAL ADDITIONS (PENDING APPROVAL) ---
+  - id: ossu-computer-science
+    name: OSSU Computer Science
+    owner: ossu
+    url: https://github.com/ossu/computer-science
+    pillar: A
+    role: supplementary-cs-degree-curriculum
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Fills CS gaps in Discrete Math, OS, DBMS, and Distributed Systems."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/ossu-computer-science
+    commit_sha: "8f8272b1d378d31494240aa1d667aa6b045c6552"
+    acquisition_date: "2026-12-03"
+
+  - id: system-design-primer
+    name: The System Design Primer
+    owner: donnemartin
+    url: https://github.com/donnemartin/system-design-primer
+    pillar: B
+    role: primary-system-design-source
+    classification: primary
+    identity_status: verified-gap-candidate
+    license: CC-BY-4.0
+    license_notes: "LICENSE.txt verified CC-BY-4.0 (Copyright 2017 Donne Martin). Includes scalability trade-offs and Anki flashcards."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/system-design-primer
+    commit_sha: "ae9bbd7b02d90b9866215de185217d33f39ab733"
+    acquisition_date: "2026-12-03"
+
+  - id: domain-driven-hexagon
+    name: Domain-Driven Hexagon
+    owner: Sairyss
+    url: https://github.com/Sairyss/domain-driven-hexagon
+    pillar: B
+    role: primary-architecture-and-ddd-source
+    classification: primary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Sairyss). Covers DDD, Hexagonal/Clean Architecture, Repository pattern, and TypeScript implementation."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/domain-driven-hexagon
+    commit_sha: "5c2d15a7e2d69e83dfddf28468ee9f30e02c30de"
+    acquisition_date: "2026-12-03"
+
+  - id: design-patterns-for-humans
+    name: Design Patterns for Humans
+    owner: kamranahmedse
+    url: https://github.com/kamranahmedse/design-patterns-for-humans
+    pillar: B
+    role: software-design-patterns-source
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: CC-BY-4.0
+    license_notes: "GitHub page badge verified CC-BY-4.0. Concise Creational, Structural, and Behavioral pattern explanations."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/design-patterns-for-humans
+    commit_sha: "7023f30d183b6502fe8945d705f2eafdd07dcf4a"
+    acquisition_date: "2026-12-03"
+
+  - id: nodebestpractices
+    name: Node.js Best Practices
+    owner: goldbergyoni
+    url: https://github.com/goldbergyoni/nodebestpractices
+    pillar: B
+    role: backend-architecture-and-production-practices
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: CC-BY-SA-4.0
+    license_notes: "LICENSE verified CC-BY-SA-4.0. Covers 3-tier/modular backend layers, error taxonomy, testing, security, and Docker/production practices."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/nodebestpractices
+    commit_sha: "dc3d60c29d5483d9ea99cf261bbd6203516a2ba7"
+    acquisition_date: "2026-12-03"
+
+  - id: javascript-testing-best-practices
+    name: JavaScript Testing Best Practices
+    owner: goldbergyoni
+    url: https://github.com/goldbergyoni/javascript-testing-best-practices
+    pillar: B
+    role: primary-testing-source
+    classification: primary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2019 Yoni Goldberg). Covers unit, integration, API, DB, and E2E testing patterns."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/javascript-testing-best-practices
+    commit_sha: "63a2bb07bb718d0a34a9c1249ef0df9b1266dad8"
+    acquisition_date: "2026-12-03"
+
+  - id: clean-code-javascript
+    name: Clean Code JavaScript
+    owner: ryanmcdermott
+    url: https://github.com/ryanmcdermott/clean-code-javascript
+    pillar: B
+    role: code-quality-and-solid-principles
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2016 Ryan McDermott). Covers functions, concurrency, SOLID, and clean abstractions."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/clean-code-javascript
+    commit_sha: "5311f64b03fc0c2450ab17a45ee9818669c8b9b5"
+    acquisition_date: "2026-12-03"
+
+  - id: learn-postgresql
+    name: Learn PostgreSQL
+    owner: fahimahammed
+    url: https://github.com/fahimahammed/learn-postgresql
+    pillar: B
+    role: database-hands-on-exercises
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Progressive beginner/intermediate/advanced PostgreSQL exercises."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/learn-postgresql
+    commit_sha: "cd27c2aaaa32af8a7e6fd0383fa1b42aec410a75"
+    acquisition_date: "2026-12-03"
+
+  - id: javascript-algorithms
+    name: JavaScript Algorithms and Data Structures
+    owner: trekhleb
+    url: https://github.com/trekhleb/javascript-algorithms
+    pillar: AB
+    role: cs-to-js-implementation-bridge
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2018 Oleksii Trekhleb). Bridges Pillar A algorithms to testable JS implementations."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/javascript-algorithms
+    commit_sha: "85293e3e2b88f4d2ce330d956b139cf628aa1e82"
+    acquisition_date: "2026-12-03"
+
+  - id: learn-python
+    name: Learn Python (Playground & Cheatsheet)
+    owner: trekhleb
+    url: https://github.com/trekhleb/learn-python
+    pillar: B
+    role: primary-python-fundamentals-source
+    classification: primary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2018 Oleksii Trekhleb). Runnable topic scripts covering Python basics, OOP, modules, and testing."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/learn-python
+    commit_sha: "5e4fad5903ce5a76cc1f90838d69a220968e1494"
+    acquisition_date: "2026-12-03"
+
+  - id: clean-code-python
+    name: Clean Code Python
+    owner: zedr
+    url: https://github.com/zedr/clean-code-python
+    pillar: B
+    role: python-clean-code-and-solid
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Clean Code and SOLID principles in Python."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/clean-code-python
+    commit_sha: "dfa0f7c24a4f75ddd5763291b498dd2a9cb73db2"
+    acquisition_date: "2026-12-03"
+
+  - id: mdn-learning-area
+    name: MDN Learning Area
+    owner: mdn
+    url: https://github.com/mdn/learning-area
+    pillar: B
+    role: primary-html-css-dom-source
+    classification: primary
+    identity_status: verified-gap-candidate
+    license: CC0-1.0
+    license_notes: "LICENSE verified CC0-1.0 Universal. Official Mozilla HTML, CSS (Box Model, Flexbox, Grid), Forms, Accessibility, and DOM exercises."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/mdn-learning-area
+    commit_sha: "21973263ba859ff3477919087b488157f9d618a6"
+    acquisition_date: "2026-12-03"
+
+  - id: mdn-curriculum
+    name: MDN Front-End Curriculum
+    owner: mdn
+    url: https://github.com/mdn/curriculum
+    pillar: B
+    role: frontend-curriculum-structure
+    classification: supplementary
+    identity_status: verified-gap-candidate
+    license: CC-BY-SA-2.5
+    license_notes: "LICENSE.md verified CC-BY-SA-2.5 for prose and CC0-1.0 for post-2010 code examples."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/mdn-curriculum
+    commit_sha: "a8deaefcca1dfe8bcd51c3b19ad64bf23b52a74f"
+    acquisition_date: "2026-12-03"
+
+  - id: agent-tutor-skill
+    name: Agent Tutor Skill
+    owner: Bhala-Srinivash
+    url: https://github.com/Bhala-Srinivash/agent-tutor-skill
+    pillar: B
+    role: cognitive-science-retention-patterns
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT. FSRS spaced repetition and zero-hint recall loop."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/agent-tutor-skill
+    commit_sha: "e273585b542d1d77b72c87eaa605d384ea4479f1"
+    acquisition_date: "2026-12-03"
+
+  - id: chiron
+    name: Chiron (Teach-First Mentor Mode)
+    owner: xDido
+    url: https://github.com/xDido/chiron
+    candidate_urls:
+      - https://github.com/xDido/chiron
+      - https://github.com/gyasis/chiron
+    pillar: B
+    role: mentor-and-drill-pedagogy
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT. Socratic L0-L4 hint ladder and /10 architecture/DB/security drills."
+    acquisition_status: acquired-shallow
+    snapshot_path: research/repository-snapshots/chiron
+    commit_sha: "f8b6b2270872ca8c8a8c4980f22f82505d0469ff"
+    acquisition_date: "2026-12-03"
+
+  # --- REFERENCE-ONLY & REJECTED (NO CLONE / ZERO BLOAT / LICENSE SAFE) ---
+  - id: awesome-software-architecture
+    name: Awesome Software Architecture
+    owner: mehdihadeli
+    url: https://github.com/mehdihadeli/awesome-software-architecture
+    pillar: B
+    role: architecture-directory-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: CC0-1.0
+    license_notes: "LICENSE verified CC0-1.0. Link directory only; use as coverage checklist without cloning."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: every-programmer-should-know
+    name: Every Programmer Should Know
+    owner: mtdvio
+    url: https://github.com/mtdvio/every-programmer-should-know
+    pillar: AB
+    role: foundational-reading-checklist
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: CC-BY-4.0
+    license_notes: "LICENSE verified CC-BY-4.0. Reading index only; cross-check topic coverage without cloning."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: professional-programming
+    name: Professional Programming
+    owner: charlax
+    url: https://github.com/charlax/professional-programming
+    pillar: B
+    role: engineering-judgment-reading-list
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Curated reading list; reference only."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: modular-monolith-with-ddd
+    name: Modular Monolith with DDD (.NET)
+    owner: kgrzybek
+    url: https://github.com/kgrzybek/modular-monolith-with-ddd
+    pillar: B
+    role: modular-monolith-case-study-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Kept reference-only to avoid .NET stack bloat alongside JS/Python track."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: architecture-decision-record
+    name: Architecture Decision Record (ADR)
+    owner: joelparkerhenderson
+    url: https://github.com/joelparkerhenderson/architecture-decision-record
+    pillar: B
+    role: adr-format-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: OGL-UK-3.0
+    license_notes: "Dual-offered CC-BY-NC-SA-4.0 or OGL-UK-3.0. Reference only; author native ADR template cleanly."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: system-design-karan
+    name: System Design (karanpratapsingh)
+    owner: karanpratapsingh
+    url: https://github.com/karanpratapsingh/system-design
+    pillar: B
+    role: system-design-reading-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: CC-BY-NC-ND-4.0
+    license_notes: "LICENSE verified CC-BY-NC-ND-4.0 (NonCommercial + NoDerivatives). Cannot adapt."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: system-design-101
+    name: ByteByteGo System Design 101
+    owner: ByteByteGoHq
+    url: https://github.com/ByteByteGoHq/system-design-101
+    pillar: B
+    role: visual-system-design-rejected
+    classification: rejected
+    identity_status: verified-gap-candidate
+    license: CC-BY-NC-ND-4.0
+    license_notes: "LICENSE.md verified CC-BY-NC-ND-4.0 (NoDerivatives + NonCommercial). Rejected for integration."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: devops-exercises
+    name: DevOps Exercises
+    owner: bregman-arie
+    url: https://github.com/bregman-arie/devops-exercises
+    pillar: B
+    role: devops-and-sre-question-bank-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: CCPL
+    license_notes: "Creative Commons Public License (exact variant requires review); kept reference-only."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: microsoft-architecture-center
+    name: Microsoft Architecture Center
+    owner: MicrosoftDocs
+    url: https://github.com/MicrosoftDocs/architecture-center
+    pillar: B
+    role: cloud-architecture-patterns-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: Mixed
+    license_notes: "Azure-specific and very large; selectively reference cloud patterns (CQRS, Saga, Circuit Breaker) without cloning."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: python-patterns
+    name: Python Patterns
+    owner: faif
+    url: https://github.com/faif/python-patterns
+    pillar: B
+    role: rejected-no-license
+    classification: rejected
+    identity_status: verified-gap-candidate
+    license: null
+    license_notes: "No root LICENSE file found (HTTP 404). Rejected for integration."
+    acquisition_status: blocked-unresolved
+    commit_sha: null
+    acquisition_date: null
+
+  - id: code-teacher
+    name: Code Teacher
+    owner: null
+    url: null
+    candidate_urls:
+      - https://github.com/TazShetu/code-teacher-skill
+      - https://github.com/consistentJake/Claude-Code-As-Teacher
+    pillar: B
+    role: interactive-code-teaching-pedagogy
+    classification: rejected
+    identity_status: unresolved
+    license: null
+    license_notes: "Redundant/unconfirmed alongside edu-agent-skills, codetrain, and xDido/chiron; excluded to prevent workspace bloat."
+    acquisition_status: blocked-unresolved
+    commit_sha: null
+    acquisition_date: null
+
+  - id: web-dev-for-beginners
+    name: Web Development for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/Web-Dev-For-Beginners
+    pillar: B
+    role: frontend-beginner-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE verified MIT. Kept reference-only to avoid heavy multimedia/translation bloat alongside mdn/learning-area."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: the-algorithms-python
+    name: TheAlgorithms Python
+    owner: TheAlgorithms
+    url: https://github.com/TheAlgorithms/Python
+    pillar: AB
+    role: python-algorithm-reference
+    classification: reference-only
+    identity_status: verified-gap-candidate
+    license: MIT
+    license_notes: "LICENSE.md verified MIT. Kept reference-only to avoid bulk algorithm duplication."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: the-odin-project-curriculum
+    name: The Odin Project Curriculum
+    owner: TheOdinProject
+    url: https://github.com/TheOdinProject/curriculum
+    pillar: B
+    role: rejected-no-root-license
+    classification: rejected
+    identity_status: verified-gap-candidate
+    license: null
+    license_notes: "No root LICENSE file found (HTTP 404). Rejected for adaptation."
+    acquisition_status: blocked-unresolved
+    commit_sha: null
+    acquisition_date: null
+
+  - id: google-sre-resources
+    name: Google Site Reliability Engineering Resources
+    owner: Google
+    url: https://sre.google/
+    pillar: B
+    role: production-engineering-reference
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "Free online reference (SRE Book, SRE Workbook). Synthesize concepts with attribution; do not copy verbatim."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: netflix-techblog
+    name: Netflix Technology Blog
+    owner: Netflix
+    url: https://netflixtechblog.com/
+    pillar: B
+    role: resilience-and-architecture-reference
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "Engineering articles on resilience, API architecture, and AppSec. Synthesize with attribution."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: stripe-engineering-resources
+    name: Stripe Engineering & API Reliability Docs
+    owner: Stripe
+    url: https://stripe.dev/blog/topic/engineering
+    reference_urls:
+      - https://stripe.com/blog/idempotency
+      - https://docs.stripe.com/api/idempotent_requests
+    pillar: B
+    role: api-and-database-reliability-reference
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "Authoritative reference for API idempotency, versioning, and zero-downtime data migrations."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  - id: cloudflare-engineering-resources
+    name: Cloudflare Developer Docs & Engineering Blog
+    owner: Cloudflare
+    url: https://developers.cloudflare.com/
+    reference_urls:
+      - https://developers.cloudflare.com/reference-architecture/architectures/security/index.md
+      - https://blog.cloudflare.com/tag/engineering
+    pillar: B
+    role: edge-security-and-infrastructure-reference
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "Authoritative reference for Zero Trust, WAF/TLS, IaC, rate limiting, and edge systems."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: null
+
+  # --- EXPANDED CURRICULUM & AI-ASSISTED ENGINEERING SOURCES (MIT, VERIFIED 2026-12-05) ---
+  - id: dair-ai-prompt-engineering-guide
+    name: Prompt Engineering Guide (DAIR.AI)
+    owner: dair-ai
+    url: https://github.com/dair-ai/Prompt-Engineering-Guide
+    pillar: B
+    role: prompting-and-context-engineering-source
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE.md verified MIT (Copyright 2022 DAIR.AI). Covers prompting patterns, context engineering, and RAG."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-05"
+
+  - id: microsoft-generative-ai-for-beginners
+    name: Generative AI for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/generative-ai-for-beginners
+    pillar: B
+    role: ai-literacy-and-responsible-prompting
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright Microsoft Corporation). Beginner LLM mental models, prompting, and responsible AI."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-05"
+
+  - id: microsoft-ai-agents-for-beginners
+    name: AI Agents for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/ai-agents-for-beginners
+    pillar: B
+    role: ai-integration-tool-calling-and-rag
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright Microsoft Corporation). Tool calling, RAG, evaluation, and production agent safety."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-05"
+
+  - id: js-33-concepts
+    name: 33 JavaScript Concepts Every Developer Should Know
+    owner: leonardomso
+    url: https://github.com/leonardomso/33-js-concepts
+    pillar: B
+    role: async-event-loop-and-runtime-reference
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2018 Leonardo Maldonado). Fills Call Stack, Event Loop, Promises, and async/await."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-05"
+
+  - id: twelve-factor-app
+    name: The Twelve-Factor App Methodology
+    owner: adamwiggins
+    url: https://github.com/adamwiggins/12factor
+    pillar: B
+    role: cloud-native-architecture-methodology
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "Released under MIT License. Canonical methodology for config, stateless processes, backing services, and logs."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-05"

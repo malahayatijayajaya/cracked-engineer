@@ -1,0 +1,71 @@
+topic:
+  id: testing-fundamentals-unit
+  title: Testing Fundamentals & Unit Testing
+  domain: 08-testing
+  subdomain: unit-testing
+  pillar: B
+  tier: core
+  estimated_hours: 8
+  description: >
+    Deterministic unit testing using Arrange-Act-Assert, test-data factories,
+    boundary-value analysis, and isolating pure domain logic from I/O mocks.
+  prerequisites:
+    mandatory:
+      - prog-oop-fp-modules
+      - devops-linux-cli-git
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain why tests verify public observable behavior rather than private implementation internals.
+    - id: lo-2
+      stage: implement
+      statement: Write deterministic AAA unit tests in Node (`node:test`) and Python (`pytest`/`unittest`) covering happy, edge, and error paths.
+    - id: lo-3
+      stage: analyze
+      statement: Eliminate flaky tests caused by shared mutable fixtures, wall-clock `Date.now()`, or random seeds.
+  core_concepts:
+    - Arrange-Act-Assert (AAA) structure and descriptive test names ("When X, then Y")
+    - Boundary-value & equivalence partitioning (empty, 1, max, negative, duplicate)
+    - Deterministic clocks/RNGs via dependency injection (no flaky `sleep()` in unit tests)
+    - Avoiding excessive mocking when testing pure functions
+  practical_connections:
+    - target_id: testing-integration-e2e-perf-review
+      relationship: "Pure unit tests pair with real-DB integration tests under ADR-005."
+    - target_id: prog-oop-fp-modules
+      relationship: "Clean dependency injection makes unit testing effortless."
+  common_misconceptions:
+    - "Chasing 100% line coverage with assertion-free or heavily mocked tests that fail to catch real bugs."
+    - "Sharing a single mutable global fixture object across tests."
+  content_provenance:
+    original_source:
+      - source_id: javascript-testing-best-practices
+        license: MIT
+        section: "0. The Golden Rule; 1. The Test Anatomy"
+        notes: "AAA anatomy, flat tests, avoiding shared fixtures."
+    summarized_knowledge:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Testing"
+        notes: "Unit testing and boundary coverage fundamentals."
+    newly_authored:
+      - "Node built-in `node:test` and Python `unittest` zero-dependency examples."
+    engineering_interpretation:
+      - "Aligning unit test boundaries with Functional Core, Imperative Shell."
+    supplementary_recommendation:
+      - "Node.js Test Runner Docs; pytest Docs."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: javascript-testing-best-practices
+      url: https://github.com/goldbergyoni/javascript-testing-best-practices
+      license: MIT
+      attribution: "Yoni Goldberg — JavaScript Testing Best Practices"
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"

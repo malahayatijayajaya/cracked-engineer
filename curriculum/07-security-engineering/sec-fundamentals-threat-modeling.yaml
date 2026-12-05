@@ -1,0 +1,71 @@
+topic:
+  id: sec-fundamentals-threat-modeling
+  title: Security Fundamentals, Cryptography Basics & Threat Modeling
+  domain: 07-security-engineering
+  subdomain: threat-modeling-and-crypto
+  pillar: B
+  tier: intermediate
+  estimated_hours: 10
+  description: >
+    Security principles (CIA triad, least privilege, defense in depth, fail closed),
+    STRIDE threat modeling on data-flow diagrams, and practical cryptography selection.
+  prerequisites:
+    mandatory:
+      - cs-networking-fundamentals
+    recommended:
+      - cs-math-discrete-probability
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain CIA triad, trust boundaries, least privilege, and STRIDE threat categories.
+    - id: lo-2
+      stage: apply
+      statement: Perform a STRIDE threat model across an API + DB + Client data-flow diagram.
+    - id: lo-3
+      stage: analyze
+      statement: Choose correct cryptographic primitives (AEAD AES-GCM/ChaCha20, Ed25519, SHA-256, Argon2id) and spot broken crypto usage.
+  core_concepts:
+    - Trust boundaries, attack surfaces, least privilege, fail-closed defaults
+    - STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, DoS, Elevation of Privilege)
+    - Symmetric AEAD vs. Asymmetric signatures/KEM vs. Hash vs. Password KDF (Argon2id)
+    - Never roll your own cryptography; constant-time comparison (`timingSafeEqual`)
+  practical_connections:
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Threat models directly prioritize which OWASP controls and auth checks to test first."
+    - target_id: arch-system-design-event-driven
+      relationship: "Architecture diagrams must annotate trust boundaries before production sign-off."
+  common_misconceptions:
+    - "Using raw SHA-256 for password storage instead of salted memory-hard Argon2id."
+    - "Confusing encoding (Base64) or hashing (SHA-256) with encryption."
+  content_provenance:
+    original_source:
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/threat-modeling; skills/crypto-audit; skills/privacy-engineering"
+        notes: "STRIDE analysis and cryptographic audit criteria."
+    summarized_knowledge:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Cryptography; Computer Security"
+        notes: "Foundational security topic baseline."
+    newly_authored:
+      - "Crypto primitive selection matrix for Software Architects."
+    engineering_interpretation:
+      - "Embedding STRIDE directly into architecture design reviews."
+    supplementary_recommendation:
+      - "OWASP Threat Modeling Cheat Sheet; NIST CSF 2.0."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"

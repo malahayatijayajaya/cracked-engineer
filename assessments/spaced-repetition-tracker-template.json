@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "model": "FSRS-inspired-expanding-review",
+  "default_intervals_days": [1, 3, 7, 14, 21, 60],
+  "notes": "Copy locally to track personal mastery; failed zero-hint recall resets interval_days to 1 and records misconception.",
+  "records": [
+    {
+      "topic_id": "prog-fundamentals-core",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    },
+    {
+      "topic_id": "fe-html-css-layout",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    },
+    {
+      "topic_id": "cs-data-structures-hash-tables",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    },
+    {
+      "topic_id": "db-indexing-and-query-optimization",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    },
+    {
+      "topic_id": "arch-modular-monolith-ddd-patterns",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    },
+    {
+      "topic_id": "prod-sre-slos-resilience-chaos",
+      "stage_achieved": "not_started",
+      "last_reviewed": null,
+      "next_review": null,
+      "interval_days": 1,
+      "misconceptions_logged": []
+    }
+  ]
+}

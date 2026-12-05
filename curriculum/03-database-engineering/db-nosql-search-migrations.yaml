@@ -1,0 +1,80 @@
+topic:
+  id: db-nosql-search-migrations
+  title: NoSQL Trade-Offs, Redis, Full-Text Search & Zero-Downtime Schema Migrations
+  domain: 03-database-engineering
+  subdomain: polyglot-and-migrations
+  pillar: B
+  tier: intermediate
+  estimated_hours: 7
+  description: >
+    Selecting non-relational data stores responsibly (Key-Value/Redis, Document/JSONB,
+    Full-Text Search/GIN) alongside PostgreSQL, and executing zero-downtime schema
+    migrations using the expand-and-contract pattern.
+  prerequisites:
+    mandatory:
+      - db-relational-sql-design
+    recommended:
+      - db-indexing-and-query-optimization
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast relational PostgreSQL (including JSONB/GIN) against Key-Value (Redis), Document, and Search stores using ADR-002 criteria.
+    - id: lo-2
+      stage: implement
+      statement: Plan and execute an expand-and-contract schema migration so old and new app instances coexist safely during deployment.
+    - id: lo-3
+      stage: analyze
+      statement: Identify locking hazards (ACCESS EXCLUSIVE locks on ALTER TABLE) and prevent data loss during non-nullable column or rename migrations.
+  core_concepts:
+    - Polyglot Persistence (Key-Value/Redis, Document, Search, Time-Series)
+    - PostgreSQL JSONB + GIN vs Dedicated NoSQL Stores
+    - Expand-and-Contract Zero-Downtime Migrations
+    - Lock-Safe DDL (CONCURRENTLY, NOT NULL VALIDATE, Two-Step Drops)
+  practical_connections:
+    - target_id: be-caching-jobs-rate-limiting
+      relationship: "Redis powers ephemeral TTL caches, rate-limit counters, and job queues."
+    - target_id: arch-modular-monolith-ddd-patterns
+      relationship: "Schema ownership per module requires safe backward-compatible migrations."
+  common_misconceptions:
+    - "Adopting MongoDB or another NoSQL DB simply to avoid writing SQL migrations, only to rebuild joins in application code."
+    - "Renaming or dropping a column in one deploy while old server pods are still running queries against it."
+  content_provenance:
+    original_source:
+      - source_id: learn-postgresql
+        license: MIT
+        section: "PostgreSQL advanced features"
+        notes: "JSONB, GIN search, and safe PostgreSQL DDL habits."
+      - source_id: system-design-primer
+        license: CC-BY-4.0
+        section: "NoSQL (Key-value, Document, Wide-column, Graph)"
+        notes: "Trade-offs across non-relational storage models."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/database-architect; skills/postgres-wizard"
+        notes: "Zero-downtime DDL and lock-avoidance rules."
+    newly_authored:
+      - "Expand-and-contract 3-step rollout diagram and SQL vs NoSQL decision table."
+    engineering_interpretation:
+      - "Bridges ADR-002 (PostgreSQL default vs NoSQL) with Stripe-style zero-downtime migrations."
+    supplementary_recommendation:
+      - "PostgreSQL Official Docs (Locking & JSONB); Stripe Engineering (Online Migrations, Reference Only)."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: learn-postgresql
+      url: https://github.com/fahimahammed/learn-postgresql
+      license: MIT
+      attribution: "Fahim Ahammed — Learn PostgreSQL"
+    - source_id: system-design-primer
+      url: https://github.com/donnemartin/system-design-primer
+      license: CC-BY-4.0
+      attribution: "Donne Martin — System Design Primer"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

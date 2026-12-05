@@ -1,0 +1,69 @@
+topic:
+  id: prog-language-data-structures
+  title: Built-in Data Structures & Debugging in JS and Python
+  domain: 02-programming
+  subdomain: collections-and-debugging
+  pillar: B
+  tier: core
+  estimated_hours: 8
+  description: >
+    Practical mastery of built-in collections (JS Array, Map, Set; Python list, tuple,
+    dict, set, deque) and systematic root-cause debugging techniques.
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Map JS Array/Map/Set and Python list/tuple/dict/set to their underlying time complexities.
+    - id: lo-2
+      stage: apply
+      statement: Use Map/Set and dict/set/Counter cleanly for grouping, deduplication, and fast lookups.
+    - id: lo-3
+      stage: analyze
+      statement: Debug failing programs systematically via minimal reproduction, binary-bisecting state, stack traces, and breakpoints.
+  core_concepts:
+    - JS Object vs. Map/Set (prototype pollution risk on plain {} vs. Map)
+    - Python list, tuple (hashable immutable), dict (insertion-ordered), set, collections.deque
+    - Shallow vs. deep copy bugs (shared nested references)
+    - Systematic debugging loop (reproduce -> isolate -> inspect invariant -> fix -> regression test)
+  practical_connections:
+    - target_id: cs-data-structures-linear
+      relationship: "Built-in collections motivate implementing arrays, linked lists, and queues from scratch."
+    - target_id: db-relational-sql-design
+      relationship: "In-memory grouping, joins, and uniqueness mirrors SQL GROUP BY and UNIQUE constraints."
+  common_misconceptions:
+    - "Using plain JS `{}` as an arbitrary user-keyed dictionary (risking prototype key collisions like `__proto__` or `constructor`)."
+    - "Mutating a list/array while iterating forward over it."
+  content_provenance:
+    original_source:
+      - source_id: learn-python
+        license: MIT
+        section: "data_types, standard_libraries"
+        notes: "Python list, tuple, set, dict examples."
+    summarized_knowledge:
+      - source_id: javascript-algorithms
+        license: MIT
+        notes: "JS built-in collection trade-offs."
+    newly_authored:
+      - "JS Map vs {} prototype safety note and systematic debugging loop."
+    engineering_interpretation:
+      - "Preventing prototype pollution and hidden O(n) collection bugs in production code."
+    supplementary_recommendation:
+      - "MDN Map/Set reference; Python collections docs."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: learn-python
+      url: https://github.com/trekhleb/learn-python
+      license: MIT
+      attribution: "Oleksii Trekhleb — Learn Python"
+    - source_id: javascript-algorithms
+      url: https://github.com/trekhleb/javascript-algorithms
+      license: MIT
+      attribution: "Oleksii Trekhleb — JavaScript Algorithms"

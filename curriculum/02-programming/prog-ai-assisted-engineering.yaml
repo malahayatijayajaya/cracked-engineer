@@ -1,0 +1,80 @@
+topic:
+  id: prog-ai-assisted-engineering
+  title: Prompt Engineering & Critical AI-Assisted Software Engineering
+  domain: 02-programming
+  subdomain: ai-collaboration
+  pillar: B
+  tier: foundational
+  estimated_hours: 6
+  description: >
+    Disciplined collaboration with AI coding assistants: structured prompting
+    (Context, Goal, Constraints, Output, Verification), human-in-the-loop reasoning,
+    avoiding vibe coding traps, and verifying every AI output with tests and reviews.
+  prerequisites:
+    mandatory:
+      - prog-systematic-thinking
+    recommended:
+      - prog-fundamentals-core
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Distinguish disciplined AI-assisted engineering (human as pilot) from blind vibe coding.
+    - id: lo-2
+      stage: apply
+      statement: Craft structured prompts specifying context, constraints, edge cases, and verification criteria.
+    - id: lo-3
+      stage: analyze
+      statement: Audit AI-generated code to catch hallucinations, missing edge cases, security flaws, and over-engineering.
+  core_concepts:
+    - Prompt Anatomy (Role/Context, Goal, Constraints, Examples, Verification)
+    - Socratic & Rubber-Duck Prompting for Learning
+    - AI-Assisted Engineering vs. Blind Vibe Coding
+    - Verification Gate (Tests, Edge Cases, Dependency & Hallucination Checks)
+  practical_connections:
+    - target_id: testing-fundamentals-unit
+      relationship: "Automated tests are the fastest lie-detector for AI-generated code."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Never paste secrets into prompts and always audit AI code for injection/auth flaws."
+  common_misconceptions:
+    - "Accepting AI-generated code without reading it or writing tests to verify behavior."
+    - "Writing vague one-line prompts and blaming the AI when architecture or edge cases break."
+  content_provenance:
+    original_source:
+      - source_id: dair-ai-prompt-engineering-guide
+        license: MIT
+        section: "Introduction, Elements of a Prompt, Zero-shot/Few-shot, Chain-of-Thought"
+        notes: "Core structured prompting principles and decomposition."
+      - source_id: microsoft-generative-ai-for-beginners
+        license: MIT
+        section: "04-prompt-engineering-fundamentals; 05-creating-advanced-prompts"
+        notes: "Beginner mental models for LLM behavior, limits, and responsible AI."
+    summarized_knowledge:
+      - source_id: edu-agent-skills
+        license: MIT
+        section: "skills/teaching/socratic-mode"
+        notes: "Using AI as a Socratic coach rather than an answer-dumping shortcut."
+    newly_authored:
+      - "Human-in-the-loop checklist and anti-vibe-coding rules for learners."
+    engineering_interpretation:
+      - "Treat AI as a fast junior pair-programmer: you own the spec, architecture, and verification."
+    supplementary_recommendation:
+      - "Addy Osmani — Beyond Vibe Coding (Reference Only)."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: dair-ai-prompt-engineering-guide
+      url: https://github.com/dair-ai/Prompt-Engineering-Guide
+      license: MIT
+      attribution: "DAIR.AI — Prompt Engineering Guide"
+    - source_id: microsoft-generative-ai-for-beginners
+      url: https://github.com/microsoft/generative-ai-for-beginners
+      license: MIT
+      attribution: "Microsoft — Generative AI for Beginners"
+    - source_id: edu-agent-skills
+      url: https://github.com/yugash007/edu-agent-skills
+      license: MIT
+      attribution: "edu-agent-skills contributors"

@@ -1,0 +1,69 @@
+topic:
+  id: cs-algorithm-analysis-big-o
+  title: Algorithm Analysis & Asymptotic Complexity (Big-O)
+  domain: 01-computer-science
+  subdomain: algorithm-analysis
+  pillar: A
+  tier: core
+  estimated_hours: 6
+  description: >
+    Asymptotic analysis (Big-O, Theta, Omega, amortized complexity, recurrence relations)
+    to predict latency, memory growth, and scalability limits before code reaches production.
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+      - cs-math-discrete-probability
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Distinguish Big-O (upper bound), Omega (lower bound), Theta (tight bound), and amortized cost.
+    - id: lo-2
+      stage: analyze
+      statement: Derive time and auxiliary space complexity for iterative, recursive, and nested algorithms.
+    - id: lo-3
+      stage: engineer
+      statement: Spot hidden O(n^2) loops, N+1 queries, and unbounded memory growth during code & architecture reviews.
+  core_concepts:
+    - Worst-case, average-case, and amortized time complexity
+    - Space complexity (auxiliary vs. input, recursion call stack depth)
+    - Common complexity classes O(1), O(log n), O(n), O(n log n), O(n^2), O(2^n)
+    - Recurrence relations and Master Theorem intuition
+  mathematical_foundations:
+    - "f(n) = O(g(n)) iff exists c > 0, n0 >= 0 such that f(n) <= c * g(n) for all n >= n0"
+    - "Amortized table doubling: n insertions cost <= 3n operations -> O(1) amortized"
+  practical_connections:
+    - target_id: db-indexing-and-query-optimization
+      relationship: "O(n) sequential scans vs. O(log n) B-Tree index seeks at millions of rows."
+    - target_id: be-caching-jobs-rate-limiting
+      relationship: "Replacing O(n) array.includes() hot-path scans with O(1) Set/Map lookups."
+  common_misconceptions:
+    - "Ignoring hidden O(n) cost of built-in methods like Array.shift(), string concatenation in loops, or list slicing."
+    - "Forgetting that for small n (e.g., n < 32), constant factors and CPU cache locality can beat asymptotically faster algorithms."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Algorithmic complexity / Big-O / Asymptotic analysis"
+        notes: "Asymptotic analysis & amortized analysis scope."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Formal recurrence & algorithm design context."
+    newly_authored:
+      - "Production N+1 and hidden O(n^2) anti-pattern examples."
+    engineering_interpretation:
+      - "Connecting asymptotic curves directly to p99 latency budgets and DB query scaling."
+    supplementary_recommendation:
+      - "CLRS Chapter 3; Skiena Algorithm Design Manual."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"

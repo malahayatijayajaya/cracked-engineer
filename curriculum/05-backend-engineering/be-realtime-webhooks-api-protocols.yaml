@@ -1,0 +1,81 @@
+topic:
+  id: be-realtime-webhooks-api-protocols
+  title: Real-Time Communication (WebSockets, SSE), Webhooks & API Protocols (REST/GraphQL/gRPC)
+  domain: 05-backend-engineering
+  subdomain: protocols-and-integrations
+  pillar: B
+  tier: intermediate
+  estimated_hours: 8
+  description: >
+    Beyond synchronous request-response REST: server-push protocols (SSE vs WebSockets),
+    reliable outbound/inbound Webhooks (HMAC verification, replay prevention, retries),
+    and evidence-based selection among REST, GraphQL, and gRPC.
+  prerequisites:
+    mandatory:
+      - be-http-rest-api-architecture
+      - prog-async-concurrency-patterns
+    recommended:
+      - be-auth-validation-error-handling
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Compare Polling, Server-Sent Events (SSE), and WebSockets for real-time updates and choose the simplest fit.
+    - id: lo-2
+      stage: implement
+      statement: Verify inbound webhook HMAC signatures using constant-time comparison and enforce idempotent processing.
+    - id: lo-3
+      stage: analyze
+      statement: Evaluate REST vs GraphQL vs gRPC trade-offs across caching, schema typing, browser support, and service boundaries.
+  core_concepts:
+    - Polling vs Server-Sent Events (SSE) vs WebSockets
+    - Inbound & Outbound Webhooks (HMAC-SHA256, Timestamp Replay Window, Exponential Backoff)
+    - REST vs GraphQL vs gRPC Trade-offs
+    - Backpressure & Connection Lifecycle Management
+  practical_connections:
+    - target_id: arch-system-design-event-driven
+      relationship: "Webhooks and WebSockets often consume asynchronous events from queues/outboxes."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Unverified webhook endpoints allow forged payment callbacks; timing-safe HMAC checks block spoofing."
+  common_misconceptions:
+    - "Using full bi-directional WebSockets when one-way Server-Sent Events (SSE) for notifications or AI streaming is far simpler."
+    - "Trusting webhook JSON payloads without verifying HMAC signatures and timestamps."
+  content_provenance:
+    original_source:
+      - source_id: system-design-primer
+        license: CC-BY-4.0
+        section: "Asynchronism; REST vs RPC"
+        notes: "Protocol comparisons and asynchronous decoupling."
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        section: "Security & Production Practices"
+        notes: "Safe server connections, timeouts, and validation."
+    summarized_knowledge:
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/api-audit"
+        notes: "Webhook signature verification and replay protection."
+    newly_authored:
+      - "SSE vs WebSocket vs Polling decision table and constant-time HMAC verification checklist."
+    engineering_interpretation:
+      - "Selecting the simplest protocol (SSE/REST before WebSockets/gRPC) aligned with ponytail YAGNI."
+    supplementary_recommendation:
+      - "MDN Server-Sent Events & WebSockets; Stripe Webhooks Signature Guide (Reference Only)."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: system-design-primer
+      url: https://github.com/donnemartin/system-design-primer
+      license: CC-BY-4.0
+      attribution: "Donne Martin — System Design Primer"
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"

@@ -1,0 +1,74 @@
+topic:
+  id: cs-data-structures-linear
+  title: Linear Data Structures (Arrays, Linked Lists, Stacks, Queues)
+  domain: 01-computer-science
+  subdomain: data-structures
+  pillar: A
+  tier: core
+  estimated_hours: 10
+  description: >
+    Contiguous dynamic arrays vs. pointer-linked lists, LIFO stacks, and FIFO/circular
+    queues—implemented from scratch to understand memory layout and latency trade-offs.
+  prerequisites:
+    mandatory:
+      - prog-language-data-structures
+      - cs-architecture-memory-basics
+      - cs-algorithm-analysis-big-o
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: implement
+      statement: Build a resizable dynamic vector, singly linked list, and ring-buffer queue from scratch.
+    - id: lo-2
+      stage: analyze
+      statement: Compare arrays vs. linked lists across O(1) indexing, cache locality, memory overhead, and O(1) dequeue.
+    - id: lo-3
+      stage: engineer
+      statement: Apply ring buffers, deques, and stacks to job queues, parsing, and undo/backtracking pipelines.
+  core_concepts:
+    - Static vs. dynamic resizing arrays (doubling at full, halving at 1/4 capacity)
+    - Singly & doubly linked lists (head/tail pointers, pointer overhead)
+    - LIFO Stack (expression parsing, DFS, call frames)
+    - FIFO Queue & Circular Ring Buffer (bounded backpressure)
+  mathematical_foundations:
+    - "Amortized growth/shrink invariant preventing thrashing at boundary"
+    - "Circular index wrap-around: next = (idx + 1) % capacity"
+  practical_connections:
+    - target_id: be-caching-jobs-rate-limiting
+      relationship: "Bounded ring-buffer queues provide backpressure; O(1) LRU caches pair doubly linked lists with hash maps."
+    - target_id: cs-os-processes-concurrency
+      relationship: "OS ready queues, thread call stacks, and bounded producer-consumer buffers."
+  common_misconceptions:
+    - "Assuming linked lists outperform arrays for general iteration (cache misses make linked lists slower in practice)."
+    - "Using array.shift() for a queue instead of a circular buffer or linked queue."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Data Structures -> Arrays, Linked Lists, Stack, Queue"
+        notes: "Vector, linked list, and circular queue implementation APIs."
+    summarized_knowledge:
+      - source_id: javascript-algorithms
+        license: MIT
+        notes: "JS Queue, Stack, and LinkedList reference structures."
+    newly_authored:
+      - "Ring buffer example and cache-locality comparison."
+    engineering_interpretation:
+      - "Backpressure and bounded queue sizing for backend workers."
+    supplementary_recommendation:
+      - "Bjarne Stroustrup: Why you should avoid Linked Lists."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: javascript-algorithms
+      url: https://github.com/trekhleb/javascript-algorithms
+      license: MIT
+      attribution: "Oleksii Trekhleb — JavaScript Algorithms"

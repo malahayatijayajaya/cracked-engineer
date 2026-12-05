@@ -1,0 +1,97 @@
+# Engineering Academy — Normalized Topic Schema Template (Phase 3)
+# Copy this template when creating curriculum/<domain>/<topic-id>.yaml
+
+topic:
+  id: cs-data-structures-hash-tables
+  title: Hash Tables
+  domain: 01-computer-science
+  subdomain: data-structures
+  pillar: A # A = Computer Science Fundamentals | B = Practical & Professional Engineering | AB = Bridge Topic
+  tier: foundational # foundational | core | intermediate | advanced | specialization
+  estimated_hours: 6
+
+  description: >
+    Key-value associative structure mapping arbitrary keys via hash functions into
+    fixed buckets with collision resolution strategies.
+
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+      - cs-data-structures-arrays
+      - cs-architecture-memory-basics
+    recommended:
+      - cs-algorithm-analysis-big-o
+
+  learning_objectives:
+    - id: lo-1
+      stage: understand # understand | apply | implement | analyze | engineer | retain
+      statement: Explain how a hash function maps keys to bucket indices and why collisions occur.
+    - id: lo-2
+      stage: implement
+      statement: Implement a hash table with linear probing or chaining without using built-in map types.
+    - id: lo-3
+      stage: analyze
+      statement: Compare average O(1) vs. worst-case O(n) lookup, load-factor resizing, and cache locality.
+    - id: lo-4
+      stage: engineer
+      statement: Select between hash indexing, B-Tree indexing, and in-memory caching in production systems.
+
+  core_concepts:
+    - Hash functions and uniform distribution
+    - Collision resolution (separate chaining vs. open addressing)
+    - Load factor and dynamic table doubling
+    - Cryptographic vs. non-cryptographic hashing
+
+  mathematical_foundations:
+    - Modular arithmetic (h(k) mod m)
+    - Simple Uniform Hashing Assumption (SUHA) and expected chain length alpha = n / m
+    - Birthday paradox collision probability
+
+  practical_connections:
+    - target_id: prog-language-data-structures
+      relationship: "JavaScript Map/Set and Python dict internals"
+    - target_id: db-indexing-and-query-optimization
+      relationship: "Hash indexes vs. B-Tree indexes for equality vs. range queries"
+    - target_id: backend-caching-and-rate-limiting
+      relationship: "O(1) cache lookup, cache key design, and hash-collision DoS mitigation"
+
+  common_misconceptions:
+    - "Assuming hash tables are always O(1) regardless of hash quality or load factor."
+    - "Using mutable objects as keys or forgetting equality/hash contracts."
+    - "Choosing hash indexes when range scans or ordering are required."
+
+  content_provenance:
+    # Maintain strict separation between source types (do not mix silently).
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Data Structures -> Hash table"
+        notes: "Original topic checklist and implementation operations."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        notes: "Amortized table doubling and collision analysis framing (pending approval if used)."
+    newly_authored:
+      - "Mental models, visual bucket diagrams, and production trade-off walkthroughs."
+    engineering_interpretation:
+      - "Bridge mapping hash table mechanics to PostgreSQL hash/B-Tree index selection and Redis caching."
+    supplementary_recommendation:
+      - "MIT 6.006 Hashing lectures; PostgreSQL Index Types documentation."
+
+  exercises:
+    - id: ex-hash-linear-probing
+      stage: implement
+      path: exercises/01-computer-science/hash-table-linear-probing.md
+  projects:
+    - id: proj-in-memory-ttl-cache
+      stage: engineer
+      path: projects/05-backend-engineering/in-memory-ttl-cache.md
+  assessments:
+    - id: assess-hash-tables
+      stages_covered: [understand, apply, analyze, retain]
+      path: assessments/01-computer-science/hash-tables-assessment.md
+
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"

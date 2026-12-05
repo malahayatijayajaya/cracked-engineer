@@ -1,0 +1,75 @@
+topic:
+  id: cs-math-discrete-probability
+  title: Mathematics for CS (Discrete Math, Combinatorics, Probability)
+  domain: 01-computer-science
+  subdomain: mathematics
+  pillar: A
+  tier: foundational
+  estimated_hours: 8
+  description: >
+    Foundational logic, sets, relations, combinatorics, logarithms, and probability
+    required to reason rigorously about complexity, relational schemas, hashing, and reliability.
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain sets, relations, functions, logarithms, and counting principles (n choose k).
+    - id: lo-2
+      stage: apply
+      statement: Compute permutation/combination counts, conditional probabilities, and expected values.
+    - id: lo-3
+      stage: analyze
+      statement: Apply recurrence reasoning and probability bounds to hash collisions and tail availability.
+  core_concepts:
+    - Propositional logic, truth tables, and proof by induction
+    - Sets, Cartesian products, relations, and equivalence classes
+    - Logarithms (base-2) and geometric series
+    - Permutations, combinations (n choose k), and conditional probability
+  mathematical_foundations:
+    - "Base-2 logarithms: log2(n) steps in binary halving"
+    - "Binomial coefficient: C(n, k) = n! / (k!(n - k)!)"
+    - "Independent availability across n serial components: A_total = A^n"
+  practical_connections:
+    - target_id: db-relational-sql-design
+      relationship: "Relational algebra and SQL joins derive directly from mathematical sets and tuples."
+    - target_id: cs-data-structures-hash-tables
+      relationship: "Birthday paradox probability governs hash collision rates."
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "Serial dependency math shows why compounding 99.9% services drops availability."
+  common_misconceptions:
+    - "Thinking '99.9% per service' stays 99.9% when chained synchronously across 5 microservices."
+    - "Confusing Big-O logarithm bases (constant factor) with exponential growth."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Combinatorics (n choose k) & Probability; Discrete math"
+        notes: "Topic identification and core combinatorics checklist."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Core math alignment (Mathematics for Computer Science / discrete structures)."
+    newly_authored:
+      - "Availability compounding examples and relational-set intuition."
+    engineering_interpretation:
+      - "Connecting serial probability directly to Software Architect dependency chains."
+    supplementary_recommendation:
+      - "MIT 6.042J Mathematics for Computer Science."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: ossu-computer-science
+      url: https://github.com/ossu/computer-science
+      license: MIT
+      attribution: "Open Source Society University"

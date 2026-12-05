@@ -1,0 +1,76 @@
+topic:
+  id: be-http-rest-api-architecture
+  title: HTTP, REST API Design, Layered Routing/Services/Repositories
+  domain: 05-backend-engineering
+  subdomain: api-and-layering
+  pillar: B
+  tier: core
+  estimated_hours: 12
+  description: >
+    RESTful HTTP resource modeling, idempotency, cursor pagination, versioning, and
+    3-tier module layering (entry-point controllers -> domain services -> repositories).
+  prerequisites:
+    mandatory:
+      - prog-oop-fp-modules
+      - cs-networking-fundamentals
+      - db-relational-sql-design
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain HTTP methods (GET/POST/PUT/PATCH/DELETE), safe/idempotent semantics, status codes, and 3-layer separation.
+    - id: lo-2
+      stage: implement
+      statement: Build layered API modules where controllers parse HTTP only, services enforce business rules, and repositories isolate SQL.
+    - id: lo-3
+      stage: engineer
+      statement: Design backward-compatible REST APIs with Idempotency-Key support and cursor pagination.
+  core_concepts:
+    - HTTP semantics, status codes (200/201/204/400/401/403/404/409/422/429/503), content negotiation
+    - Idempotent POST mutations via Idempotency-Key header (Stripe pattern)
+    - Layer responsibilities (Controller -> Service -> Repository; zero req/res objects inside services)
+    - API versioning, explicit DTO boundaries, and cursor-based pagination
+  practical_connections:
+    - target_id: arch-modular-monolith-ddd-patterns
+      relationship: "3-tier feature folders evolve naturally into Modular Monolith + Hexagonal Architecture."
+    - target_id: cs-distributed-systems-fundamentals
+      relationship: "Idempotency keys make network retries safe across unreliable networks."
+  common_misconceptions:
+    - "Putting SQL queries directly inside route handlers or passing Express/FastAPI `req` objects into domain services."
+    - "Returning HTTP 200 OK with `{ error: ... }` payloads instead of proper 4xx/5xx semantics."
+  content_provenance:
+    original_source:
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        section: "sections/projectstructre"
+        notes: "Component-based 3-tier folder structure (entry-point, domain, data-access)."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/api-design; skills/backend"
+        notes: "REST status codes, pagination, and layered patterns."
+    newly_authored:
+      - "Idempotency-Key middleware/table pattern and clean layer boundaries."
+    engineering_interpretation:
+      - "Synthesizing Stripe API predictability with Node/Python service isolation."
+    supplementary_recommendation:
+      - "Stripe API Idempotency Docs; RFC 9110 HTTP Semantics."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: stripe-engineering-resources
+      url: https://docs.stripe.com/api/idempotent_requests
+      license: Proprietary
+      attribution: "Stripe API Docs (Reference Only)"

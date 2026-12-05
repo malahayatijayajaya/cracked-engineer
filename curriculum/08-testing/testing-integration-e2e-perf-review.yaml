@@ -1,0 +1,82 @@
+topic:
+  id: testing-integration-e2e-perf-review
+  title: Integration, API, DB, E2E, Load Testing, Static Analysis & Code Review
+  domain: 08-testing
+  subdomain: integration-and-quality-gates
+  pillar: B
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    Real-database API integration testing, E2E smoke workflows, contract/schema tests,
+    load/stress testing, automated static analysis, and architectural code review.
+  prerequisites:
+    mandatory:
+      - testing-fundamentals-unit
+      - be-http-rest-api-architecture
+    recommended:
+      - fe-a11y-perf-testing-security
+      - db-transactions-acid-postgresql
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast unit, integration, contract, E2E, and load tests under ADR-005's Testing Trophy.
+    - id: lo-2
+      stage: implement
+      statement: Build HTTP API tests exercising real PostgreSQL constraints, auth boundaries, and CI static checks (lint/typecheck).
+    - id: lo-3
+      stage: analyze
+      statement: Review pull requests for 1-hop blast-radius regressions, concurrency bugs, and performance degradation under load.
+  core_concepts:
+    - Real-DB integration testing (clean schema/transaction isolation per test; zero DB mocking)
+    - API contract & negative security testing (invalid payloads, 401/403 cross-tenant access, 409 conflicts)
+    - Focused E2E critical-journey verification + CI static checks (ESLint/ruff/typecheck/dependency audit)
+    - Load & soak testing (distinguishing throughput saturation vs. p99 latency knee)
+    - Structured code review (correctness, invariants, boundaries, failure modes, test coverage)
+  practical_connections:
+    - target_id: devops-containers-cicd-iac-cloud
+      relationship: "CI quality gates block merging when lint, typecheck, or integration tests fail."
+    - target_id: adr-005
+      relationship: "Implements Testing Trophy priority over mock-heavy unit tests."
+  common_misconceptions:
+    - "Mocking the database in API tests so constraint/SQL/migration bugs slip straight to production."
+    - "Treating manual local clicks on localhost as regression verification."
+  content_provenance:
+    original_source:
+      - source_id: javascript-testing-best-practices
+        license: MIT
+        section: "3. Backend & Component Testing; 4. Frontend; 5. CI & Quality"
+        notes: "Real-DB API tests, clean test isolation, CI gates."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/test-architect; skills/code-architecture-review"
+        notes: "Test architecture and code review heuristics."
+      - source_id: google-sre-resources
+        license: Proprietary
+        section: "SRE Book: Testing for Reliability"
+        notes: "Continuous verification & compatibility testing (Reference Only)."
+    newly_authored:
+      - "Load-test latency knee & 1-hop blast-radius review checklist."
+    engineering_interpretation:
+      - "Unifying ADR-005, negative security assertions, and CI quality gates."
+    supplementary_recommendation:
+      - "Google SRE Book Ch. 17; k6 Load Testing Docs."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: javascript-testing-best-practices
+      url: https://github.com/goldbergyoni/javascript-testing-best-practices
+      license: MIT
+      attribution: "Yoni Goldberg — JavaScript Testing Best Practices"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: google-sre-resources
+      url: https://sre.google/sre-book/testing-reliability
+      license: Proprietary
+      attribution: "Google SRE Book (Reference Only)"

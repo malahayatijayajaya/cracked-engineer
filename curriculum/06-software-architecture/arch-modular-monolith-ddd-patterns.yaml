@@ -1,0 +1,85 @@
+topic:
+  id: arch-modular-monolith-ddd-patterns
+  title: Modular Monolith, Layered Architecture, DDD, SOLID & Design Patterns
+  domain: 06-software-architecture
+  subdomain: application-architecture
+  pillar: B
+  tier: intermediate
+  estimated_hours: 16
+  description: >
+    Structuring complex applications using Modular Monoliths, Hexagonal (Ports & Adapters)
+    boundaries, tactical/strategic Domain-Driven Design, SOLID, and GoF patterns without over-engineering.
+  prerequisites:
+    mandatory:
+      - be-caching-jobs-rate-limiting
+      - cs-algorithms-sorting-graphs-dp
+    recommended:
+      - testing-integration-e2e-perf-review
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain Bounded Contexts, Aggregates, Ports & Adapters (Hexagonal), Dependency Rule, and Modular Monoliths.
+    - id: lo-2
+      stage: implement
+      statement: Build a vertical-slice domain module where domain entities depend on zero DB/HTTP libraries.
+    - id: lo-3
+      stage: analyze
+      statement: Apply ADR-003 criteria to justify keeping a Modular Monolith vs. splitting services, and detect premature GoF pattern bloat.
+  core_concepts:
+    - Strategic DDD (Bounded Contexts, Ubiquitous Language, Context Mapping)
+    - Tactical DDD (Entities, Value Objects, Aggregates enforcing invariants, Repository Ports, Domain Events)
+    - Hexagonal / Clean Architecture (Domain inside -> Application use cases -> Infrastructure adapters outside)
+    - Modular Monolith module isolation (zero cross-module DB joins; communicate via public module APIs or events)
+    - Essential Design Patterns (Strategy, Factory, Adapter, Decorator, Observer — only when justified)
+  practical_connections:
+    - target_id: cs-algorithms-sorting-graphs-dp
+      relationship: "Acyclic module dependency graphs prevent circular coupling across bounded contexts."
+    - target_id: adr-003
+      relationship: "Codifies Modular Monolith first vs. Microservices extraction triggers."
+  common_misconceptions:
+    - "Applying heavy DDD Aggregates and Ports to trivial CRUD admin tables (over-engineering)."
+    - "Sharing ORM database entities across modules so every module queries every table directly."
+  content_provenance:
+    original_source:
+      - source_id: domain-driven-hexagon
+        license: MIT
+        section: "README.md; src/modules"
+        notes: "Hexagonal, vertical slice, aggregate, and repository architecture."
+      - source_id: design-patterns-for-humans
+        license: CC-BY-4.0
+        section: "readme.md"
+        notes: "Creational, Structural, and Behavioral patterns."
+    summarized_knowledge:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Design Patterns"
+        notes: "Classic pattern baseline."
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/system-designer; skills/code-architecture-review"
+        notes: "Start Monolith evolution rules."
+    newly_authored:
+      - "Anti-overengineering rubric & Bounded Context table ownership rule."
+    engineering_interpretation:
+      - "Synthesizing DDD + Clean Architecture + ADR-003 into practical Software Architect judgment."
+    supplementary_recommendation:
+      - "Implementing Domain-Driven Design (Vaughn Vernon); Software Architecture: The Hard Parts."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: domain-driven-hexagon
+      url: https://github.com/Sairyss/domain-driven-hexagon
+      license: MIT
+      attribution: "Sairyss — Domain-Driven Hexagon"
+    - source_id: design-patterns-for-humans
+      url: https://github.com/kamranahmedse/design-patterns-for-humans
+      license: CC-BY-4.0
+      attribution: "Kamran Ahmed — Design Patterns for Humans"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

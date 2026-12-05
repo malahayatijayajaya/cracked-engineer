@@ -1,0 +1,74 @@
+topic:
+  id: cs-recursion-and-trees
+  title: Recursion, Binary Search, Trees, BSTs, Heaps & Tries
+  domain: 01-computer-science
+  subdomain: trees-and-recursion
+  pillar: A
+  tier: core
+  estimated_hours: 14
+  description: >
+    Recursive problem decomposition, binary search invariants, binary search trees,
+    heaps/priority queues, tries, and self-balancing/B-Tree concepts powering DBs and UIs.
+  prerequisites:
+    mandatory:
+      - cs-data-structures-linear
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain call-stack recursion, binary search loop invariants, BST ordering, heap property, and B-Tree fan-out.
+    - id: lo-2
+      stage: implement
+      statement: Implement iterative/recursive binary search, BFS/DFS traversals, a min-heap, and a prefix Trie.
+    - id: lo-3
+      stage: analyze
+      statement: Explain why skewed BSTs degrade to O(n) and how B-Trees minimize disk I/O via high branching factor.
+  core_concepts:
+    - Base cases, tail recursion, and stack-overflow limits
+    - Binary search on sorted arrays and monotonic predicates ("binary search on answer")
+    - Tree traversals (preorder, inorder, postorder DFS; level-order BFS)
+    - Binary Heaps (priority queues, heapify O(n), push/pop O(log n))
+    - Tries (prefix trees) and balanced trees (AVL/Red-Black vs. B/B+ Trees)
+  mathematical_foundations:
+    - "Tree height h = O(log_b n); B-Tree with branching factor b=500 stores 125M keys in depth 3"
+  practical_connections:
+    - target_id: db-indexing-and-query-optimization
+      relationship: "PostgreSQL indexes use B+Tree variants so millions of rows fit in 3-4 page reads."
+    - target_id: fe-dom-browser-js
+      relationship: "DOM layout and React reconciliation traverse hierarchical component/element trees."
+    - target_id: be-http-rest-api-architecture
+      relationship: "Prefix tries (radix trees) power fast HTTP URL routers."
+  common_misconceptions:
+    - "Integer overflow in (low + high) / 2 in fixed-width languages (use low + ((high - low) >> 1))."
+    - "Thinking building a heap by inserting n items takes O(n log n) only—bottom-up heapify is O(n)."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Binary search; Trees; Heap / Priority Queue; Tries; Balanced search trees; B-Trees"
+        notes: "Core tree, heap, and binary search scope."
+    summarized_knowledge:
+      - source_id: javascript-algorithms
+        license: MIT
+        notes: "BinaryTree, Heap, Trie implementations."
+    newly_authored:
+      - "B-Tree fan-out calculation & monotonic predicate binary search."
+    engineering_interpretation:
+      - "Linking radix tries to HTTP routing and B-Trees to disk page reads."
+    supplementary_recommendation:
+      - "MIT 6.006 Trees & Heaps; Database Internals (Alex Petrov)."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: javascript-algorithms
+      url: https://github.com/trekhleb/javascript-algorithms
+      license: MIT
+      attribution: "Oleksii Trekhleb — JavaScript Algorithms"

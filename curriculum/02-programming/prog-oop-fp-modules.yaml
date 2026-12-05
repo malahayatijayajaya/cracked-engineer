@@ -1,0 +1,83 @@
+topic:
+  id: prog-oop-fp-modules
+  title: Error Handling, Modules, OOP & Functional Programming
+  domain: 02-programming
+  subdomain: paradigms-and-modularity
+  pillar: B
+  tier: core
+  estimated_hours: 12
+  description: >
+    Structuring maintainable codebases using ES modules / Python packages, explicit
+    error handling, object-oriented encapsulation/composition, and functional pipelines.
+  prerequisites:
+    mandatory:
+      - prog-fundamentals-core
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast inheritance vs. composition, operational vs. programmer errors, and pure FP transforms.
+    - id: lo-2
+      stage: implement
+      statement: Refactor monolithic scripts into cohesive modules using dependency injection, typed error classes, and map/filter/reduce.
+    - id: lo-3
+      stage: analyze
+      statement: Apply SOLID principles (Single Responsibility, Dependency Inversion) to isolate domain logic from I/O.
+  core_concepts:
+    - Modules & package boundaries (ES Modules export/import vs. Python packages)
+    - Explicit error handling (custom domain error classes, try/catch boundaries, never swallow errors)
+    - OOP composition over inheritance, encapsulation, and interfaces/protocols
+    - Functional programming (immutability, higher-order functions, pure core / imperative shell)
+  practical_connections:
+    - target_id: arch-modular-monolith-ddd-patterns
+      relationship: "Dependency inversion and clean module boundaries scale directly into Hexagonal Architecture."
+    - target_id: be-auth-validation-error-handling
+      relationship: "Operational vs. programmer error taxonomy prevents leaky stack traces and hung servers."
+  common_misconceptions:
+    - "Building deep 4-level inheritance trees instead of composing small interfaces."
+    - "Catching exceptions with empty `except: pass` or `catch (e) {}` blocks."
+  content_provenance:
+    original_source:
+      - source_id: learn-python
+        license: MIT
+        section: "classes, modules, exceptions"
+        notes: "Python OOP, module imports, and exception syntax."
+    summarized_knowledge:
+      - source_id: clean-code-javascript
+        license: MIT
+        notes: "SOLID, composition, error handling."
+      - source_id: clean-code-python
+        license: MIT
+        notes: "Python classes, single responsibility, exception hierarchy."
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        notes: "Operational vs. programmer error distinction."
+    newly_authored:
+      - "Functional Core, Imperative Shell example."
+    engineering_interpretation:
+      - "Framing OOP interfaces and FP purity as Software Architect modularity tools."
+    supplementary_recommendation:
+      - "Functional Core, Imperative Shell (Gary Bernhardt)."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: learn-python
+      url: https://github.com/trekhleb/learn-python
+      license: MIT
+      attribution: "Oleksii Trekhleb — Learn Python"
+    - source_id: clean-code-javascript
+      url: https://github.com/ryanmcdermott/clean-code-javascript
+      license: MIT
+      attribution: "Ryan McDermott — Clean Code JavaScript"
+    - source_id: clean-code-python
+      url: https://github.com/zedr/clean-code-python
+      license: MIT
+      attribution: "Clean Code Python (MIT)"
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"

@@ -1,0 +1,80 @@
+topic:
+  id: be-auth-validation-error-handling
+  title: Authentication, Authorization, Sessions, Validation & Error Handling
+  domain: 05-backend-engineering
+  subdomain: auth-and-validation
+  pillar: B
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    Password hashing (Argon2id), stateful HttpOnly sessions vs. JWTs (ADR-001),
+    RBAC/resource-ownership authorization, boundary schema validation, and RFC 9457 errors.
+  prerequisites:
+    mandatory:
+      - be-http-rest-api-architecture
+    recommended:
+      - db-transactions-acid-postgresql
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Distinguish Authentication (AuthN) from Authorization (AuthZ/RBAC/BOLA) and operational vs. programmer errors.
+    - id: lo-2
+      stage: implement
+      statement: Implement Argon2id password hashing, opaque HttpOnly cookie sessions, boundary schema validation, and centralized error middleware.
+    - id: lo-3
+      stage: analyze
+      statement: Prevent BOLA/IDOR authorization bypasses, timing side-channels, and stack-trace leakage.
+  core_concepts:
+    - Password hashing (Argon2id/scrypt with per-user salt; never MD5/SHA-256)
+    - Sessions (opaque random token, SHA-256 hashed in DB, HttpOnly/Secure/SameSite) vs. short-lived JWTs
+    - Object-level authorization (checking `resource.owner_id === actor.id` on every single endpoint)
+    - Input validation at trust boundaries (Zod/Pydantic strict schemas, strip unknown fields)
+    - Centralized error handler mapping domain errors to RFC 9457 Problem Details without internal stack leaks
+  practical_connections:
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Direct defense against OWASP A01 Broken Access Control & A07 Auth Failures."
+    - target_id: adr-001
+      relationship: "Implements ADR-001 session vs. JWT boundary."
+  common_misconceptions:
+    - "Checking `isAuthenticated` in middleware but forgetting `owner_id` check on `GET /orders/:id` (BOLA/IDOR)."
+    - "Allowing mass assignment (`req.body` passed directly into DB `UPDATE`)."
+  content_provenance:
+    original_source:
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        section: "sections/errorhandling; sections/security"
+        notes: "Centralized error handling, operational error flags, and security checks."
+    summarized_knowledge:
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/iam-audit; skills/api-audit"
+        notes: "AuthN/AuthZ and BOLA verification criteria."
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/auth-specialist; skills/authentication-oauth"
+        notes: "Session & OAuth flow patterns."
+    newly_authored:
+      - "Boundary validation & centralized error mapping guide."
+    engineering_interpretation:
+      - "Codifying ADR-001 and fail-closed access control defaults."
+    supplementary_recommendation:
+      - "OWASP Cheat Sheet Series (Auth, Session Management, Input Validation); RFC 9457."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

@@ -1,0 +1,83 @@
+topic:
+  id: cs-distributed-systems-fundamentals
+  title: Distributed Systems Fundamentals (Consensus, Replication, CAP)
+  domain: 01-computer-science
+  subdomain: distributed-systems
+  pillar: A
+  tier: advanced
+  estimated_hours: 14
+  description: >
+    Fundamental theorems and algorithms of distributed computing: partial failures,
+    physical vs. logical clocks, replication topologies, partitioning, CAP/PACELC, and consensus.
+  prerequisites:
+    mandatory:
+      - cs-networking-fundamentals
+      - db-transactions-acid-postgresql
+      - cs-algorithms-sorting-graphs-dp
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain why distributed systems fail differently from single nodes (unreliable clocks, network partitions, split-brain).
+    - id: lo-2
+      stage: analyze
+      statement: Evaluate CP vs. AP trade-offs under CAP/PACELC and single-leader vs. leaderless replication lag.
+    - id: lo-3
+      stage: engineer
+      statement: Design idempotent mutations, transactional outbox delivery, and safe retry strategies with jitter.
+  core_concepts:
+    - Eight Fallacies of Distributed Computing & partial failure modes
+    - Wall-clock skew (NTP jumps) vs. monotonic clocks vs. Lamport/vector logical clocks
+    - Replication (single-leader sync/async, read-after-write consistency, multi-leader conflicts, quorum R+W>N)
+    - Partitioning / Sharding (hash vs. range partitioning, hot keys, rebalancing)
+    - Consensus basics (Raft leader election & log replication, fencing tokens for distributed locks)
+    - Exactly-once illusion -> Idempotent consumers + At-least-once delivery (Outbox pattern)
+  mathematical_foundations:
+    - "Quorum intersection condition: R + W > N (guarantees reading at least one up-to-date replica)"
+    - "Raft fault tolerance: 2f + 1 nodes tolerate f crash failures (3 -> 1, 5 -> 2)"
+  practical_connections:
+    - target_id: arch-system-design-event-driven
+      relationship: "Outbox pattern, saga compensation, and queue delivery semantics."
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "Retry storms, exponential backoff + jitter, and partition chaos testing."
+  common_misconceptions:
+    - "Assuming distributed transactions (2PC) or distributed locks guarantee safety without fencing tokens."
+    - "Retrying failed network requests without exponential backoff, jitter, or idempotency keys (causing retry storms & double charges)."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "System Design, Scalability, Data Handling; Distributed Hash Tables"
+        notes: "Introductory distributed storage & scalability links."
+    summarized_knowledge:
+      - source_id: system-design-primer
+        license: CC-BY-4.0
+        notes: "CAP, consistency patterns, replication, sharding concepts."
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "Distributed systems course grounding."
+    newly_authored:
+      - "Fencing tokens, Lamport clock intuition, and Stripe idempotency connection."
+    engineering_interpretation:
+      - "Translating CAP/PACELC and quorum math into Software Architect system choices."
+    supplementary_recommendation:
+      - "Designing Data-Intensive Applications (Martin Kleppmann); MIT 6.5840 (6.824) Raft."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: system-design-primer
+      url: https://github.com/donnemartin/system-design-primer
+      license: CC-BY-4.0
+      attribution: "Donne Martin — The System Design Primer"
+    - source_id: ossu-computer-science
+      url: https://github.com/ossu/computer-science
+      license: MIT
+      attribution: "Open Source Society University"
+    - source_id: stripe-engineering-resources
+      url: https://stripe.com/blog/idempotency
+      license: Proprietary
+      attribution: "Stripe Engineering (Reference Only)"

@@ -1,0 +1,75 @@
+topic:
+  id: prog-fundamentals-core
+  title: Programming Core in Python & JavaScript (Variables, Control Flow, Functions, Scope)
+  domain: 02-programming
+  subdomain: language-basics
+  pillar: B
+  tier: foundational
+  estimated_hours: 12
+  description: >
+    Core programming mechanics across Python and JavaScript: primitive vs. reference types,
+    operators, branching, loops, functions, lexical scope, closures, and clean naming.
+  prerequisites:
+    mandatory: []
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast value vs. reference semantics, truthiness, and lexical scope across Python and JS.
+    - id: lo-2
+      stage: implement
+      statement: Write pure functions, loops, conditionals, and closure helpers in both Python and JS without mutating shared globals.
+    - id: lo-3
+      stage: analyze
+      statement: Avoid mutable default arguments in Python and unintended var/this/coercion bugs in JavaScript.
+  core_concepts:
+    - Variables, immutability (const vs let, Python tuple vs list)
+    - Operators, strict equality (=== vs == in JS; == vs is in Python)
+    - Control flow (early returns, guard clauses, iteration)
+    - Functions, lexical scope, closures, and default-argument evaluation
+  practical_connections:
+    - target_id: cs-algorithm-analysis-big-o
+      relationship: "Loops and recursion depth directly determine time and stack complexity."
+    - target_id: fe-dom-browser-js
+      relationship: "Closures and event callbacks drive DOM handlers and React hooks."
+  common_misconceptions:
+    - "Using mutable default arguments like `def add(item, items=[])` in Python."
+    - "Relying on JavaScript loose equality `==` or mutable global state."
+  content_provenance:
+    original_source:
+      - source_id: learn-python
+        license: MIT
+        section: "getting_started, data_types, operators, control_flow, functions"
+        notes: "Topic sequence and runnable Python assertions."
+    summarized_knowledge:
+      - source_id: clean-code-javascript
+        license: MIT
+        notes: "Clean function naming and guard-clause rules."
+      - source_id: clean-code-python
+        license: MIT
+        notes: "Pythonic idioms and explicit function signatures."
+    newly_authored:
+      - "Side-by-side Python vs. JavaScript mental model and trap comparisons."
+    engineering_interpretation:
+      - "Early returns and immutability as foundations for maintainable system modules."
+    supplementary_recommendation:
+      - "MDN JavaScript Guide; Official Python Tutorial."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: learn-python
+      url: https://github.com/trekhleb/learn-python
+      license: MIT
+      attribution: "Oleksii Trekhleb — Learn Python"
+    - source_id: clean-code-python
+      url: https://github.com/zedr/clean-code-python
+      license: MIT
+      attribution: "Clean Code Python (MIT)"
+    - source_id: clean-code-javascript
+      url: https://github.com/ryanmcdermott/clean-code-javascript
+      license: MIT
+      attribution: "Ryan McDermott — Clean Code JavaScript"

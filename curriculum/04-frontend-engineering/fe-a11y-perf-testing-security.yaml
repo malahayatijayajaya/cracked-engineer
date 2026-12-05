@@ -1,0 +1,79 @@
+topic:
+  id: fe-a11y-perf-testing-security
+  title: Accessibility (WCAG), Frontend Performance, Testing & XSS/CSP
+  domain: 04-frontend-engineering
+  subdomain: frontend-quality-and-security
+  pillar: B
+  tier: intermediate
+  estimated_hours: 10
+  description: >
+    WCAG 2.2 keyboard/ARIA accessibility, Core Web Vitals performance optimization,
+    component/E2E testing by user behavior, and client-side XSS/CSP hardening.
+  prerequisites:
+    mandatory:
+      - fe-react-nextjs-state
+      - testing-fundamentals-unit
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain WCAG 2.2 perceivable/operable/understandable/robust principles, Core Web Vitals (LCP, INP, CLS), and CSP headers.
+    - id: lo-2
+      stage: implement
+      statement: Write accessible semantic components, test flows via role/label queries, and configure strict Content-Security-Policy headers.
+    - id: lo-3
+      stage: analyze
+      statement: Audit frontend bundles for CLS layout shifts, excessive re-renders, and DOM XSS injection paths.
+  core_concepts:
+    - Keyboard navigation, visible focus rings, ARIA only when native HTML falls short
+    - Core Web Vitals (LCP image priority, INP main-thread responsiveness, CLS explicit dimensions)
+    - Behavior-driven UI testing (query by accessible role/label, not internal CSS/state details)
+    - Frontend security (XSS sanitization, Content-Security-Policy, CSRF alignment with HttpOnly cookies)
+  practical_connections:
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Client-side XSS and CSRF defenses pair directly with backend cookie and CSP headers."
+    - target_id: testing-integration-e2e-perf-review
+      relationship: "Accessible roles make automated E2E tests resilient across UI refactors."
+  common_misconceptions:
+    - "Adding `aria-label` everywhere while breaking keyboard Tab order and focus trapping in modals."
+    - "Measuring frontend test coverage by implementation snapshot mocks instead of user interactions."
+  content_provenance:
+    original_source:
+      - source_id: mdn-learning-area
+        license: CC0-1.0
+        section: "accessibility/"
+        notes: "ARIA, keyboard accessibility, and HTML/CSS a11y assessments."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/accessibility-design; skills/performance-optimization"
+        notes: "WCAG 2.2 checks and bundle performance patterns."
+      - source_id: cybersecurity-skills
+        license: MIT
+        section: "skills/owasp-audit"
+        notes: "XSS and security header verification checks."
+    newly_authored:
+      - "Core Web Vitals and role-based testing synthesis."
+    engineering_interpretation:
+      - "Accessibility as both legal/UX standard and automated testability enabler."
+    supplementary_recommendation:
+      - "W3C WCAG 2.2 Guidelines; web.dev Core Web Vitals."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: mdn-learning-area
+      url: https://github.com/mdn/learning-area
+      license: CC0-1.0
+      attribution: "Mozilla MDN Learning Area (CC0-1.0)"
+    - source_id: cybersecurity-skills
+      url: https://github.com/briiirussell/cybersecurity-skills
+      license: MIT
+      attribution: "Bri Russell — Cybersecurity Skills"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

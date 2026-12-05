@@ -1,0 +1,72 @@
+topic:
+  id: prog-async-concurrency-patterns
+  title: Asynchronous Programming, Promises, Async/Await & Event Loop
+  domain: 02-programming
+  subdomain: async-execution
+  pillar: B
+  tier: core
+  estimated_hours: 8
+  description: >
+    Non-blocking execution models in JavaScript and Python: Call Stack, Event Loop,
+    Task vs Microtask queues, Promises, async/await, parallel vs sequential awaits,
+    timeouts, cancellation (AbortController), and Python asyncio fundamentals.
+  prerequisites:
+    mandatory:
+      - prog-oop-fp-modules
+    recommended:
+      - prog-systematic-thinking
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Trace how the Call Stack, Web/Node APIs, Microtask queue, and Event Loop schedule async code without blocking.
+    - id: lo-2
+      stage: implement
+      statement: Write safe async/await functions with try/catch error handling, timeouts, and Promise.all concurrency.
+    - id: lo-3
+      stage: analyze
+      statement: Diagnose sequential await waterfalls, unhandled rejections, and blocking synchronous calls on the event loop.
+  core_concepts:
+    - Synchronous Blocking vs Asynchronous Non-Blocking I/O
+    - Call Stack, Callback/Task Queue, Microtask Queue & Event Loop
+    - Promises, async/await, try/catch, and Promise.all / Promise.allSettled
+    - Timeouts, AbortController, and Python asyncio basics
+  practical_connections:
+    - target_id: fe-dom-browser-js
+      relationship: "Browser fetch, UI responsiveness, and race conditions when users click rapidly."
+    - target_id: be-http-rest-api-architecture
+      relationship: "Non-blocking database and HTTP calls keep single-threaded Node servers responsive."
+  common_misconceptions:
+    - "Using sequential await inside a loop when independent requests could run concurrently with Promise.all."
+    - "Thinking async/await makes CPU-heavy loops non-blocking on the JavaScript main thread."
+  content_provenance:
+    original_source:
+      - source_id: js-33-concepts
+        license: MIT
+        section: "Call Stack; Event Loop; Promises; async/await"
+        notes: "Mental models for single-threaded JS asynchronous scheduling."
+    summarized_knowledge:
+      - source_id: learn-python
+        license: MIT
+        section: "Control flow and functions"
+        notes: "Bridging synchronous functions to Python async coroutines."
+    newly_authored:
+      - "Restaurant waiter analogy, waterfall anti-pattern fix, and AbortController timeout pattern."
+    engineering_interpretation:
+      - "Understanding event-loop blocking prevents catastrophic tail-latency spikes in production APIs."
+    supplementary_recommendation:
+      - "MDN Asynchronous JavaScript; Python asyncio Documentation."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: js-33-concepts
+      url: https://github.com/leonardomso/33-js-concepts
+      license: MIT
+      attribution: "Leonardo Maldonado — 33 JS Concepts"
+    - source_id: learn-python
+      url: https://github.com/trekhleb/learn-python
+      license: MIT
+      attribution: "Oleksii Trekhleb — Learn Python"

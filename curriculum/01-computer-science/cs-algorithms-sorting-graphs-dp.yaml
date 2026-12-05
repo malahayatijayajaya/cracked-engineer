@@ -1,0 +1,75 @@
+topic:
+  id: cs-algorithms-sorting-graphs-dp
+  title: Sorting, Graphs, Dynamic Programming & NP-Completeness
+  domain: 01-computer-science
+  subdomain: algorithms
+  pillar: A
+  tier: intermediate
+  estimated_hours: 16
+  description: >
+    Comparison & linear sorting, graph representations and algorithms (BFS, DFS,
+    topological sort, shortest paths, union-find), dynamic programming, and NP-hard heuristics.
+  prerequisites:
+    mandatory:
+      - cs-recursion-and-trees
+      - cs-data-structures-hash-tables
+    recommended:
+      - cs-math-discrete-probability
+  learning_objectives:
+    - id: lo-1
+      stage: implement
+      statement: Implement quicksort/mergesort, graph BFS/DFS, topological DAG ordering, and Dijkstra's algorithm.
+    - id: lo-2
+      stage: apply
+      statement: Solve overlapping-subproblem optimization problems via memoization and bottom-up DP.
+    - id: lo-3
+      stage: analyze
+      statement: Identify NP-hard constraints (e.g., optimal bin packing/routing) and choose practical heuristics.
+  core_concepts:
+    - Sorting (MergeSort stability, QuickSort partition & pivot risk, Timsort hybrid, Radix/Counting O(n))
+    - Graphs (directed/undirected, adjacency list vs. matrix, cycle detection, Kahn/DFS topological sort)
+    - Shortest paths (BFS unweighted, Dijkstra weighted, Bellman-Ford negative cycles) & Union-Find
+    - Dynamic Programming (optimal substructure, state transition, top-down vs. bottom-up)
+    - Complexity classes P, NP, NP-Complete, and approximation strategies
+  mathematical_foundations:
+    - "Comparison sorting lower bound: Omega(n log n) via decision tree leaves >= n!"
+    - "Graph BFS/DFS complexity: O(V + E) with adjacency list"
+  practical_connections:
+    - target_id: db-indexing-and-query-optimization
+      relationship: "External merge sort powers large SQL ORDER BY/GROUP BY spills to disk; join ordering is NP-hard."
+    - target_id: arch-modular-monolith-ddd-patterns
+      relationship: "Module dependency graphs must stay acyclic (DAGs) validated via topological sort/cycle checks."
+  common_misconceptions:
+    - "Using an adjacency matrix O(V^2) for sparse real-world graphs (social, service, or route graphs)."
+    - "Assuming QuickSort is always O(n log n) without randomized/median-of-three pivot selection."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Sorting; Graphs; Dynamic Programming; NP, NP-Complete; Disjoint Sets"
+        notes: "Core algorithmic scope & shortest-path extensions."
+    summarized_knowledge:
+      - source_id: javascript-algorithms
+        license: MIT
+        notes: "Sorting, Graph, Dijkstra, TopologicalSort, DP implementations."
+    newly_authored:
+      - "External sort and build/dependency DAG connections."
+    engineering_interpretation:
+      - "Using DAG cycle checks for module architecture and curriculum prerequisite integrity."
+    supplementary_recommendation:
+      - "CLRS Graphs & DP chapters; Tim Peters' Timsort notes."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: javascript-algorithms
+      url: https://github.com/trekhleb/javascript-algorithms
+      license: MIT
+      attribution: "Oleksii Trekhleb — JavaScript Algorithms"

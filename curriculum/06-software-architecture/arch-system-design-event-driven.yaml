@@ -1,0 +1,72 @@
+topic:
+  id: arch-system-design-event-driven
+  title: System Design, Event-Driven Architecture, Queues & Trade-offs
+  domain: 06-software-architecture
+  subdomain: system-design
+  pillar: B
+  tier: advanced
+  estimated_hours: 18
+  description: >
+    End-to-end scalable system design: capacity estimation, load balancers, CDNs, read
+    replicas, sharding, event-driven pub/sub & streams, transactional outbox, sagas, and ADRs.
+  prerequisites:
+    mandatory:
+      - arch-modular-monolith-ddd-patterns
+      - cs-distributed-systems-fundamentals
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain DNS/CDN/Load Balancers, read replicas vs. sharding, pub/sub vs. event logs, and Saga choreography vs. orchestration.
+    - id: lo-2
+      stage: analyze
+      statement: Perform back-of-the-envelope QPS, storage, and bandwidth estimates to identify system bottlenecks.
+    - id: lo-3
+      stage: engineer
+      statement: Design resilient multi-component architectures backed by written ADRs documenting failure modes and trade-offs.
+  core_concepts:
+    - Back-of-the-envelope capacity estimation (QPS, peak 3x-5x, p99 latency budget, storage growth)
+    - Scaling reads (indexes -> read replicas -> CDN -> Redis cache) vs. scaling writes (async queues -> partitioning/sharding)
+    - Event-driven patterns (Event Notification vs. Event-Carried State Transfer, Kafka/log vs. RabbitMQ/work queue)
+    - Transactional Outbox + Idempotent Consumers + Dead-Letter Queues + Sagas
+    - Documenting architectural trade-offs via Architecture Decision Records (ADRs)
+  practical_connections:
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "Every architectural component introduces failure domains requiring SLOs, circuit breakers, and chaos verification."
+    - target_id: cs-distributed-systems-fundamentals
+      relationship: "Applies CAP/PACELC, replication lag, and quorum limits to concrete business systems."
+  common_misconceptions:
+    - "Jumping straight to Kafka + microservices in a system design without sizing QPS or noticing single-Postgres headroom."
+    - "Publishing an event to a message broker right after DB commit without an Outbox (losing events on process crash)."
+  content_provenance:
+    original_source:
+      - source_id: system-design-primer
+        license: CC-BY-4.0
+        section: "README.md -> System design topics & interview solutions"
+        notes: "Load balancing, CDN, DB scaling, cache, asynchronism, communication trade-offs."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/system-designer; skills/event-architect"
+        notes: "Outbox, saga, and scalability checkpoints."
+    newly_authored:
+      - "4-step Software Architect system-design method & Transactional Outbox flow."
+    engineering_interpretation:
+      - "Synthesizing capacity math, ADRs, and distributed failure modes into repeatable design reviews."
+    supplementary_recommendation:
+      - "DDIA Ch. 11-12; Google SRE & Stripe Architecture references."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: system-design-primer
+      url: https://github.com/donnemartin/system-design-primer
+      license: CC-BY-4.0
+      attribution: "Donne Martin — The System Design Primer"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

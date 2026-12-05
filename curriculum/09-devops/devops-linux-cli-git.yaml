@@ -1,0 +1,69 @@
+topic:
+  id: devops-linux-cli-git
+  title: Linux, Command Line, Git & GitHub Workflows
+  domain: 09-devops
+  subdomain: cli-and-vcs
+  pillar: B
+  tier: foundational
+  estimated_hours: 8
+  description: >
+    Essential Unix/Linux file permissions, processes, pipes, SSH/network diagnostics,
+    and professional Git branching, rebasing, PR hygiene, and safe recovery workflows.
+  prerequisites:
+    mandatory: []
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain Unix file permissions (chmod/chown), stdin/stdout/stderr pipes, exit codes, and Git object graph (commits/branches/HEAD).
+    - id: lo-2
+      stage: apply
+      statement: Use shell pipelines (`rg`/`grep`, `curl`, `ss`/`ps`, `jq`) to inspect running processes, ports, and logs.
+    - id: lo-3
+      stage: implement
+      statement: Manage clean feature branches, atomic commits, pull requests, and non-destructive conflict resolution.
+  core_concepts:
+    - Unix filesystem, permissions (rwx / 755 / 600 for SSH keys), environment variables, exit codes (0 vs non-zero)
+    - Text & process diagnostics (grep/rg, tail -f, ps/top, lsof/ss, curl -v)
+    - Git internals (staging area, branches, merge vs. rebase, git bisect, reflog recovery)
+    - Pull Request discipline (small focused diffs, never force-push main, never commit .env/secrets)
+  practical_connections:
+    - target_id: cs-os-processes-concurrency
+      relationship: "Seeing PIDs, signals (SIGTERM vs SIGKILL), and open sockets makes OS process theory tangible."
+    - target_id: devops-containers-cicd-iac-cloud
+      relationship: "Dockerfiles and CI pipelines are simply automated Linux shell scripts plus Git hooks."
+  common_misconceptions:
+    - "Using destructive `git reset --hard` or `git push --force main` instead of safe branching/revert."
+    - "Using `chmod 777` to 'fix' permission errors."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Unix command line tools"
+        notes: "Essential Unix CLI toolkit reference."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/devops"
+        notes: "Git workflow and shell hygiene."
+    newly_authored:
+      - "Safe Git recovery & diagnostic command cheat sheet."
+    engineering_interpretation:
+      - "Connecting shell exit codes and SIGTERM handling directly to graceful container shutdown."
+    supplementary_recommendation:
+      - "Pro Git Book (free); MIT Missing Semester of Your CS Education."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

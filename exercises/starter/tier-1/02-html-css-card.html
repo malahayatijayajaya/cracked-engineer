@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan Tier 1 — Kartu Profil Responsif</title>
+  <link rel="stylesheet" href="./02-html-css-card.css" />
+</head>
+<body>
+  <header class="topbar">
+    <strong>Engineering Academy</strong>
+    <nav aria-label="Navigasi Utama">
+      <a href="#modul">Modul</a>
+      <a href="#proyek">Proyek</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 id="modul">Mulai Belajar Web dari Nol</h1>
+    <p class="subtitle">Ubah teks dan CSS di file starter ini, lalu tekan Refresh di browser untuk melihat hasilnya.</p>
+
+    <!-- TODO: Tambahkan 1 <article class="card"> baru milikmu sendiri di dalam .card-grid -->
+    <section class="card-grid" aria-label="Daftar Modul">
+      <article class="card">
+        <h2>1. HTML Semantik</h2>
+        <p>Kerangka halaman yang rapi untuk manusia, keyboard, dan pembaca layar.</p>
+        <button type="button" class="btn">Tandai Selesai</button>
+      </article>
+
+      <article class="card">
+        <h2>2. CSS Flexbox &amp; Grid</h2>
+        <p>Mengatur posisi elemen 1 dimensi &amp; 2 dimensi supaya rapi di HP hingga monitor lebar.</p>
+        <button type="button" class="btn">Tandai Selesai</button>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    // TODO: Coba klik tombol di browser! Lalu perhatikan cara event delegation bekerja di satu listener:
+    document.querySelector(".card-grid").addEventListener("click", (event) => {
+      const btn = event.target.closest("button");
+      if (!btn) return;
+      btn.textContent = "Selesai dipelajari!";
+      btn.disabled = true;
+    });
+  </script>
+</body>
+</html>

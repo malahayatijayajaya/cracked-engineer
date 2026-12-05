@@ -1,0 +1,11 @@
+# Local repository snapshots (tracked via commit SHA and provenance in research/source-registry.yaml)
+research/repository-snapshots/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Personal learner memory, scorecard, daily logs & practice projects
+my-learning/

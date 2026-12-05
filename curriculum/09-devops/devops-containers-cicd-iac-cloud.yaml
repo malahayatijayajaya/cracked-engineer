@@ -1,0 +1,82 @@
+topic:
+  id: devops-containers-cicd-iac-cloud
+  title: Docker, Nginx, CI/CD, Cloud Infrastructure, IaC & Observability Stack
+  domain: 09-devops
+  subdomain: infrastructure-and-delivery
+  pillar: B
+  tier: intermediate
+  estimated_hours: 14
+  description: >
+    Containerizing services safely, configuring Nginx reverse proxies, automating
+    CI/CD build/test/deploy pipelines, Infrastructure as Code, and structured telemetry.
+  prerequisites:
+    mandatory:
+      - devops-linux-cli-git
+      - be-http-rest-api-architecture
+      - testing-integration-e2e-perf-review
+    recommended:
+      - sec-appsec-owasp-db-secrets
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain container namespaces/cgroups, multi-stage Docker builds, Nginx reverse proxying, IaC drift, and the 3 telemetry pillars.
+    - id: lo-2
+      stage: implement
+      statement: Write a multi-stage non-root Dockerfile, a local Docker Compose stack (app + Postgres), and a GitHub Actions CI workflow.
+    - id: lo-3
+      stage: engineer
+      statement: Apply ADR-006 to choose container/PaaS simplicity vs. Kubernetes and design zero-downtime deploy + backup routines.
+  core_concepts:
+    - Docker layers, multi-stage builds, non-root USER, .dockerignore, healthchecks, Compose networks
+    - Nginx reverse proxy (upstream pooling, TLS termination, request buffering, security/rate headers)
+    - CI/CD pipelines (build -> lint -> unit -> real-DB integration -> container scan -> deploy)
+    - Cloud & IaC basics (declarative state, idempotent provisioning, avoiding manual console click-ops drift)
+    - Observability stack (structured JSON logs with correlation ID, Prometheus metrics, OpenTelemetry traces)
+  practical_connections:
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "Healthchecks, structured telemetry, and rollbacks enable SLO alerting and fast MTTR."
+    - target_id: adr-006
+      relationship: "Applies ADR-006 complexity gate for containers vs. Kubernetes."
+  common_misconceptions:
+    - "Running `latest` mutable tags in production or storing database data inside ephemeral container filesystems without volumes."
+    - "Assuming Kubernetes is mandatory before mastering Docker, TLS, healthchecks, and backups."
+  content_provenance:
+    original_source:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/docker-specialist; skills/infra-architect; skills/observability-sre; skills/kubernetes-deployment"
+        notes: "Multi-stage container, Nginx, IaC, and observability patterns."
+    summarized_knowledge:
+      - source_id: nodebestpractices
+        license: CC-BY-SA-4.0
+        section: "sections/docker; sections/production"
+        notes: "Container graceful shutdown and production hygiene."
+      - source_id: cloudflare-engineering-resources
+        license: Proprietary
+        section: "Cloudflare IaC & Edge Architecture"
+        notes: "IaC change control & network architecture concepts (Reference Only)."
+    newly_authored:
+      - "Multi-stage Dockerfile + Nginx + CI pipeline blueprint."
+    engineering_interpretation:
+      - "Enforcing ADR-006 pragmatic infrastructure scaling."
+    supplementary_recommendation:
+      - "Docker Best Practices Docs; OpenTelemetry Documentation."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: nodebestpractices
+      url: https://github.com/goldbergyoni/nodebestpractices
+      license: CC-BY-SA-4.0
+      attribution: "Yoni Goldberg — Node.js Best Practices"
+    - source_id: cloudflare-engineering-resources
+      url: https://developers.cloudflare.com/
+      license: Proprietary
+      attribution: "Cloudflare Developer Docs (Reference Only)"

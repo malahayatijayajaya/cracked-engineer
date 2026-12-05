@@ -1,0 +1,75 @@
+topic:
+  id: cs-os-processes-concurrency
+  title: Operating Systems, Processes, Threads & Concurrency
+  domain: 01-computer-science
+  subdomain: operating-systems
+  pillar: A
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    OS process isolation, virtual memory paging, threads, CPU scheduling, locks,
+    semaphores, deadlock conditions, and event-loop vs. thread-pool concurrency models.
+  prerequisites:
+    mandatory:
+      - cs-architecture-memory-basics
+      - cs-data-structures-linear
+    recommended:
+      - devops-linux-cli-git
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast processes, OS threads, virtual memory paging, user/kernel mode, and async I/O event loops.
+    - id: lo-2
+      stage: analyze
+      statement: Diagnose race conditions, deadlocks (Coffman's 4 conditions), lock contention, and Python GIL limits.
+    - id: lo-3
+      stage: engineer
+      statement: Select between event-driven async I/O, worker thread/process pools, and message queues for backend workloads.
+  core_concepts:
+    - Processes vs. Threads (isolated address space vs. shared heap, context switch cost)
+    - Virtual memory, page tables, TLB, and page faults (swap thrashing)
+    - Synchronization primitives (mutex, semaphore, condition variable, atomic CAS)
+    - Deadlocks (mutual exclusion, hold & wait, no preemption, circular wait)
+    - I/O multiplexing (epoll/kqueue) powering Node.js & Python asyncio vs. multi-process CPU workers
+  mathematical_foundations:
+    - "Amdahl's Law: Speedup = 1 / ((1 - P) + P / N)"
+    - "Little's Law: L = lambda * W (concurrency = arrival rate * latency)"
+  practical_connections:
+    - target_id: db-transactions-acid-postgresql
+      relationship: "DB row locks, deadlocks, and MVCC snapshots directly apply OS concurrency principles."
+    - target_id: be-http-rest-api-architecture
+      relationship: "Why CPU-bound work blocks Node.js's single event loop and Python GIL threads."
+  common_misconceptions:
+    - "Thinking 'async/await' creates parallel CPU threads (in JS/Python asyncio it multiplexes I/O on one thread)."
+    - "Adding more worker threads past CPU saturation without noticing context-switch overhead or DB connection exhaustion."
+  content_provenance:
+    original_source:
+      - source_id: coding-interview-university
+        license: CC-BY-SA-4.0
+        section: "Processes and Threads; Parallel Programming"
+        notes: "Processes, threads, mutexes, semaphores, deadlocks, livelocks."
+    summarized_knowledge:
+      - source_id: ossu-computer-science
+        license: MIT
+        notes: "OSTEP-aligned virtual memory and OS concurrency depth."
+    newly_authored:
+      - "Little's Law, Node event loop vs. Python GIL/multiprocessing guidance."
+    engineering_interpretation:
+      - "Sizing worker pools and preventing event-loop starvation in production backends."
+    supplementary_recommendation:
+      - "Operating Systems: Three Easy Pieces (OSTEP — free online)."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: coding-interview-university
+      url: https://github.com/jwasham/coding-interview-university
+      license: CC-BY-SA-4.0
+      attribution: "John Washam — Coding Interview University"
+    - source_id: ossu-computer-science
+      url: https://github.com/ossu/computer-science
+      license: MIT
+      attribution: "Open Source Society University"

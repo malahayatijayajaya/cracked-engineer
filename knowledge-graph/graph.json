@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "last_updated": "2026-12-03",
+  "domains": [
+    { "id": "01-computer-science", "name": "Computer Science Fundamentals", "pillar": "A" },
+    { "id": "02-programming", "name": "Programming Fundamentals", "pillar": "B" },
+    { "id": "03-database-engineering", "name": "Database Engineering", "pillar": "B" },
+    { "id": "04-frontend-engineering", "name": "Frontend Engineering", "pillar": "B" },
+    { "id": "05-backend-engineering", "name": "Backend Engineering", "pillar": "B" },
+    { "id": "06-software-architecture", "name": "Software Architecture", "pillar": "B" },
+    { "id": "07-security-engineering", "name": "Security Engineering", "pillar": "B" },
+    { "id": "08-testing", "name": "Software Quality and Testing", "pillar": "B" },
+    { "id": "09-devops", "name": "DevOps and Infrastructure", "pillar": "B" },
+    { "id": "10-production-engineering", "name": "Production Engineering", "pillar": "B" }
+  ],
+  "nodes": [
+    {
+      "id": "prog-systematic-thinking",
+      "title": "Systematic Thinking, Problem Decomposition & Evidence-Based Debugging",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "foundational",
+      "mandatory_prerequisites": [],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "prog-fundamentals-core",
+      "title": "Programming Core in Python & JavaScript (Variables, Control Flow, Functions, Scope)",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "foundational",
+      "mandatory_prerequisites": [],
+      "recommended_prerequisites": ["prog-systematic-thinking"]
+    },
+    {
+      "id": "prog-ai-assisted-engineering",
+      "title": "Prompt Engineering & Critical AI-Assisted Software Engineering",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "foundational",
+      "mandatory_prerequisites": ["prog-systematic-thinking"],
+      "recommended_prerequisites": ["prog-fundamentals-core"]
+    },
+    {
+      "id": "devops-linux-cli-git",
+      "title": "Linux, Command Line, Git & GitHub Workflows",
+      "domain": "09-devops",
+      "pillar": "B",
+      "tier": "foundational",
+      "mandatory_prerequisites": [],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "prog-oop-fp-modules",
+      "title": "Error Handling, Modules, OOP & Functional Programming",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-fundamentals-core"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "prog-language-data-structures",
+      "title": "Built-in Data Structures & Debugging in JS and Python",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-fundamentals-core"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "prog-async-concurrency-patterns",
+      "title": "Asynchronous Programming, Promises, Async/Await & Event Loop",
+      "domain": "02-programming",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-oop-fp-modules"],
+      "recommended_prerequisites": ["prog-systematic-thinking"]
+    },
+    {
+      "id": "testing-fundamentals-unit",
+      "title": "Testing Fundamentals & Unit Testing",
+      "domain": "08-testing",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-oop-fp-modules", "devops-linux-cli-git"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "cs-math-discrete-probability",
+      "title": "Mathematics for CS (Discrete Math, Combinatorics, Probability)",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "foundational",
+      "mandatory_prerequisites": ["prog-fundamentals-core"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "cs-architecture-memory-basics",
+      "title": "Computer Architecture, Memory, Caches, Bitwise & Encoding",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-fundamentals-core"],
+      "recommended_prerequisites": ["cs-math-discrete-probability"]
+    },
+    {
+      "id": "cs-algorithm-analysis-big-o",
+      "title": "Algorithm Analysis & Asymptotic Complexity (Big-O)",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-fundamentals-core", "cs-math-discrete-probability"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "cs-data-structures-linear",
+      "title": "Linear Data Structures (Arrays, Linked Lists, Stacks, Queues)",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-language-data-structures", "cs-architecture-memory-basics", "cs-algorithm-analysis-big-o"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "cs-data-structures-hash-tables",
+      "title": "Hash Tables & Collision Resolution",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["cs-data-structures-linear"],
+      "recommended_prerequisites": ["cs-math-discrete-probability"]
+    },
+    {
+      "id": "cs-recursion-and-trees",
+      "title": "Recursion, Binary Search, Trees, BSTs, Heaps & Tries",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["cs-data-structures-linear"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "cs-algorithms-sorting-graphs-dp",
+      "title": "Sorting, Graphs, Dynamic Programming & NP-Completeness",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["cs-recursion-and-trees", "cs-data-structures-hash-tables"],
+      "recommended_prerequisites": ["cs-math-discrete-probability"]
+    },
+    {
+      "id": "cs-os-processes-concurrency",
+      "title": "Operating Systems, Processes, Threads & Concurrency",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["cs-architecture-memory-basics", "cs-data-structures-linear"],
+      "recommended_prerequisites": ["devops-linux-cli-git"]
+    },
+    {
+      "id": "cs-networking-fundamentals",
+      "title": "Computer Networking (TCP/IP, DNS, HTTP, TLS Foundations)",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["cs-os-processes-concurrency"],
+      "recommended_prerequisites": ["devops-linux-cli-git"]
+    },
+    {
+      "id": "db-relational-sql-design",
+      "title": "Relational Model, SQL, Normalization & Database Design",
+      "domain": "03-database-engineering",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-language-data-structures"],
+      "recommended_prerequisites": ["cs-math-discrete-probability"]
+    },
+    {
+      "id": "db-indexing-and-query-optimization",
+      "title": "B-Tree/Hash Indexing, Query Plans & Performance Tuning",
+      "domain": "03-database-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["db-relational-sql-design", "cs-recursion-and-trees", "cs-data-structures-hash-tables"],
+      "recommended_prerequisites": ["cs-architecture-memory-basics"]
+    },
+    {
+      "id": "db-transactions-acid-postgresql",
+      "title": "Transactions, ACID, Isolation Levels, PostgreSQL & Backups",
+      "domain": "03-database-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["db-indexing-and-query-optimization", "cs-os-processes-concurrency"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "db-nosql-search-migrations",
+      "title": "NoSQL Trade-Offs, Redis, Full-Text Search & Zero-Downtime Schema Migrations",
+      "domain": "03-database-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["db-relational-sql-design"],
+      "recommended_prerequisites": ["db-indexing-and-query-optimization"]
+    },
+    {
+      "id": "fe-html-css-layout",
+      "title": "Semantic HTML5, CSS Box Model, Flexbox, Grid & Responsive Layout",
+      "domain": "04-frontend-engineering",
+      "pillar": "B",
+      "tier": "foundational",
+      "mandatory_prerequisites": [],
+      "recommended_prerequisites": ["devops-linux-cli-git"]
+    },
+    {
+      "id": "fe-dom-browser-js",
+      "title": "Browser Runtime, DOM Tree, Events, Forms & Web Fetch APIs",
+      "domain": "04-frontend-engineering",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["fe-html-css-layout", "prog-oop-fp-modules"],
+      "recommended_prerequisites": ["cs-recursion-and-trees", "cs-networking-fundamentals"]
+    },
+    {
+      "id": "fe-react-nextjs-state",
+      "title": "React, Next.js, State Management & Data Fetching",
+      "domain": "04-frontend-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["fe-dom-browser-js"],
+      "recommended_prerequisites": ["testing-fundamentals-unit"]
+    },
+    {
+      "id": "fe-a11y-perf-testing-security",
+      "title": "Accessibility (WCAG), Frontend Performance, Testing & XSS/CSP",
+      "domain": "04-frontend-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["fe-react-nextjs-state", "testing-fundamentals-unit"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "be-http-rest-api-architecture",
+      "title": "HTTP, REST API Design, Layered Routing/Services/Repositories",
+      "domain": "05-backend-engineering",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["prog-oop-fp-modules", "cs-networking-fundamentals", "db-relational-sql-design"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "be-auth-validation-error-handling",
+      "title": "Authentication, Authorization, Sessions, Validation & Error Handling",
+      "domain": "05-backend-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["be-http-rest-api-architecture"],
+      "recommended_prerequisites": ["db-transactions-acid-postgresql"]
+    },
+    {
+      "id": "be-caching-jobs-rate-limiting",
+      "title": "Caching, Background Jobs, Rate Limiting & Backend Testing",
+      "domain": "05-backend-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["be-auth-validation-error-handling", "db-indexing-and-query-optimization", "cs-data-structures-hash-tables"],
+      "recommended_prerequisites": ["testing-fundamentals-unit"]
+    },
+    {
+      "id": "be-realtime-webhooks-api-protocols",
+      "title": "Real-Time Communication (WebSockets, SSE), Webhooks & API Protocols (REST/GraphQL/gRPC)",
+      "domain": "05-backend-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["be-http-rest-api-architecture", "prog-async-concurrency-patterns"],
+      "recommended_prerequisites": ["be-auth-validation-error-handling"]
+    },
+    {
+      "id": "sec-fundamentals-threat-modeling",
+      "title": "Security Fundamentals, Cryptography Basics & Threat Modeling",
+      "domain": "07-security-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["cs-networking-fundamentals"],
+      "recommended_prerequisites": ["cs-math-discrete-probability"]
+    },
+    {
+      "id": "sec-appsec-owasp-db-secrets",
+      "title": "OWASP AppSec, Auth/DB Security, Secrets & Dependency Auditing",
+      "domain": "07-security-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["sec-fundamentals-threat-modeling", "be-auth-validation-error-handling", "db-transactions-acid-postgresql"],
+      "recommended_prerequisites": ["fe-a11y-perf-testing-security"]
+    },
+    {
+      "id": "testing-integration-e2e-perf-review",
+      "title": "Integration, API, DB, E2E, Load Testing, Static Analysis & Code Review",
+      "domain": "08-testing",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["testing-fundamentals-unit", "be-http-rest-api-architecture"],
+      "recommended_prerequisites": ["fe-a11y-perf-testing-security", "db-transactions-acid-postgresql"]
+    },
+    {
+      "id": "arch-modular-monolith-ddd-patterns",
+      "title": "Modular Monolith, Layered Architecture, DDD, SOLID & Design Patterns",
+      "domain": "06-software-architecture",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["be-caching-jobs-rate-limiting", "cs-algorithms-sorting-graphs-dp"],
+      "recommended_prerequisites": ["testing-integration-e2e-perf-review"]
+    },
+    {
+      "id": "cs-distributed-systems-fundamentals",
+      "title": "Distributed Systems Fundamentals (Consensus, Replication, CAP)",
+      "domain": "01-computer-science",
+      "pillar": "A",
+      "tier": "advanced",
+      "mandatory_prerequisites": ["cs-networking-fundamentals", "db-transactions-acid-postgresql", "cs-algorithms-sorting-graphs-dp"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "arch-system-design-event-driven",
+      "title": "System Design, Event-Driven Architecture, Queues & Trade-offs",
+      "domain": "06-software-architecture",
+      "pillar": "B",
+      "tier": "advanced",
+      "mandatory_prerequisites": ["arch-modular-monolith-ddd-patterns", "cs-distributed-systems-fundamentals"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "arch-api-contracts-and-ai-apps",
+      "title": "API Contracts (OpenAPI), 12-Factor Architecture & Production AI/LLM Systems",
+      "domain": "06-software-architecture",
+      "pillar": "B",
+      "tier": "advanced",
+      "mandatory_prerequisites": ["arch-modular-monolith-ddd-patterns", "prog-ai-assisted-engineering"],
+      "recommended_prerequisites": ["be-realtime-webhooks-api-protocols", "sec-appsec-owasp-db-secrets"]
+    },
+    {
+      "id": "devops-shell-data-automation",
+      "title": "Shell Scripting, Data Formats (JSON/YAML/CSV), Regex & Process Tooling",
+      "domain": "09-devops",
+      "pillar": "B",
+      "tier": "core",
+      "mandatory_prerequisites": ["devops-linux-cli-git", "prog-fundamentals-core"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "devops-containers-cicd-iac-cloud",
+      "title": "Docker, Nginx, CI/CD, Cloud Infrastructure, IaC & Observability Stack",
+      "domain": "09-devops",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["devops-linux-cli-git", "be-http-rest-api-architecture", "testing-integration-e2e-perf-review"],
+      "recommended_prerequisites": ["sec-appsec-owasp-db-secrets"]
+    },
+    {
+      "id": "sec-infra-incident-response",
+      "title": "Infrastructure Security & Security Incident Response",
+      "domain": "07-security-engineering",
+      "pillar": "B",
+      "tier": "specialization",
+      "mandatory_prerequisites": ["sec-appsec-owasp-db-secrets", "devops-containers-cicd-iac-cloud"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "prod-sre-slos-resilience-chaos",
+      "title": "SRE, SLOs, Fault Tolerance, Chaos Engineering, Tracing & Production Debugging",
+      "domain": "10-production-engineering",
+      "pillar": "B",
+      "tier": "specialization",
+      "mandatory_prerequisites": ["arch-system-design-event-driven", "devops-containers-cicd-iac-cloud"],
+      "recommended_prerequisites": ["sec-infra-incident-response"]
+    }
+  ],
+  "pillar_bridges": [
+    {
+      "cs_node": "cs-algorithm-analysis-big-o",
+      "engineering_node": "db-indexing-and-query-optimization",
+      "rationale": "Asymptotic growth explains why O(n) sequential scans degrade at scale compared to O(log n) B-Tree lookups."
+    },
+    {
+      "cs_node": "cs-data-structures-hash-tables",
+      "engineering_node": "be-caching-jobs-rate-limiting",
+      "rationale": "Hash collision handling, load factors, and O(1) lookup govern in-memory caches and token-bucket rate limiters."
+    },
+    {
+      "cs_node": "cs-recursion-and-trees",
+      "engineering_node": "db-indexing-and-query-optimization",
+      "rationale": "Balanced search trees and B-Trees directly determine disk page reads and range-query performance in PostgreSQL."
+    },
+    {
+      "cs_node": "cs-recursion-and-trees",
+      "engineering_node": "fe-dom-browser-js",
+      "rationale": "The browser DOM and React reconciliation operate as tree structures traversed and diffed recursively."
+    },
+    {
+      "cs_node": "cs-os-processes-concurrency",
+      "engineering_node": "db-transactions-acid-postgresql",
+      "rationale": "Locks, MVCC, and scheduling explain transaction isolation anomalies and deadlock prevention."
+    },
+    {
+      "cs_node": "cs-distributed-systems-fundamentals",
+      "engineering_node": "prod-sre-slos-resilience-chaos",
+      "rationale": "Partial failures, replication lag, and consensus trade-offs drive SLO error budgets and chaos experiments."
+    }
+  ]
+}

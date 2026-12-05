@@ -1,0 +1,90 @@
+topic:
+  id: arch-api-contracts-and-ai-apps
+  title: API Contracts (OpenAPI), 12-Factor Architecture & Production AI/LLM Systems
+  domain: 06-software-architecture
+  subdomain: contracts-and-ai-systems
+  pillar: B
+  tier: advanced
+  estimated_hours: 9
+  description: >
+    Bridging classic software architecture with modern AI-enabled systems: OpenAPI
+    contracts, backward-compatible API evolution, 12-Factor operational discipline,
+    and designing production LLM/RAG/agent features with evals, guardrails, and cost/latency budgets.
+  prerequisites:
+    mandatory:
+      - arch-modular-monolith-ddd-patterns
+      - prog-ai-assisted-engineering
+    recommended:
+      - be-realtime-webhooks-api-protocols
+      - sec-appsec-owasp-db-secrets
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain why schema-first contracts (OpenAPI), semantic versioning, and 12-Factor principles prevent cross-team integration breakage.
+    - id: lo-2
+      stage: engineer
+      statement: Architect an LLM/RAG feature behind clean Hexagonal ports with structured outputs, fallback/timeout handling, and cost telemetry.
+    - id: lo-3
+      stage: analyze
+      statement: Mitigate prompt injection, ungrounded hallucinations, and silent quality regressions using automated evals before deployment.
+  core_concepts:
+    - OpenAPI Contracts, Backward Compatibility & Deprecation Policy
+    - The 12-Factor App (Config, Stateless Processes, Backing Services, Logs)
+    - Production AI Architecture (RAG, Tool Calling, Structured Outputs, Evals)
+    - AI Safety Guardrails (Indirect Prompt Injection, PII Redaction, Token/Latency Budgets)
+  practical_connections:
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "External LLM APIs have high latency variance and rate limits requiring timeouts, fallbacks, and SLO budgets."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Treat retrieved RAG documents and tool outputs as untrusted data to block prompt injection."
+  common_misconceptions:
+    - "Breaking existing mobile/frontend clients by changing JSON field names or types without versioning or expand-period deprecation."
+    - "Deploying an LLM/RAG feature with zero automated evaluation dataset, hoping prompts behave identically after model updates."
+  content_provenance:
+    original_source:
+      - source_id: twelve-factor-app
+        license: MIT
+        section: "Factors I-XII"
+        notes: "Portable, cloud-native application architecture baseline."
+      - source_id: microsoft-ai-agents-for-beginners
+        license: MIT
+        section: "RAG, Tool Calling, Evaluation, Safety"
+        notes: "Architecting reliable AI-enabled software features."
+      - source_id: dair-ai-prompt-engineering-guide
+        license: MIT
+        section: "RAG & Context Engineering"
+        notes: "Grounding model outputs with retrieved domain evidence."
+    summarized_knowledge:
+      - source_id: domain-driven-hexagon
+        license: MIT
+        section: "Ports & Adapters"
+        notes: "Isolating external LLM providers behind swappable domain ports."
+    newly_authored:
+      - "OpenAPI contract evolution rules and LLM production guardrail checklist."
+    engineering_interpretation:
+      - "Treating LLM providers as unreliable external services inside Hexagonal Architecture."
+    supplementary_recommendation:
+      - "OpenAPI Specification; OWASP Top 10 for LLM Applications (Reference Only)."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: twelve-factor-app
+      url: https://github.com/adamwiggins/12factor
+      license: MIT
+      attribution: "Adam Wiggins / Heroku — The Twelve-Factor App"
+    - source_id: microsoft-ai-agents-for-beginners
+      url: https://github.com/microsoft/ai-agents-for-beginners
+      license: MIT
+      attribution: "Microsoft — AI Agents for Beginners"
+    - source_id: dair-ai-prompt-engineering-guide
+      url: https://github.com/dair-ai/Prompt-Engineering-Guide
+      license: MIT
+      attribution: "DAIR.AI — Prompt Engineering Guide"
+    - source_id: domain-driven-hexagon
+      url: https://github.com/Sairyss/domain-driven-hexagon
+      license: MIT
+      attribution: "Sairyss — Domain-Driven Hexagon"

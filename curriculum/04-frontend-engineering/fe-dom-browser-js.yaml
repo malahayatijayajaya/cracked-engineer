@@ -1,0 +1,73 @@
+topic:
+  id: fe-dom-browser-js
+  title: Browser Runtime, DOM Tree, Events, Forms & Web Fetch APIs
+  domain: 04-frontend-engineering
+  subdomain: dom-and-browser
+  pillar: B
+  tier: core
+  estimated_hours: 12
+  description: >
+    How browsers parse HTML/CSS into the DOM/CSSOM render tree, JS event loop and
+    event delegation, form validation, and asynchronous Fetch/AbortController requests.
+  prerequisites:
+    mandatory:
+      - fe-html-css-layout
+      - prog-oop-fp-modules
+    recommended:
+      - cs-recursion-and-trees
+      - cs-networking-fundamentals
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain critical rendering path (DOM, CSSOM, layout, paint), event bubbling/delegation, and microtask vs. macrotask queues.
+    - id: lo-2
+      stage: implement
+      statement: Build interactive UI widgets using DOM event delegation, accessible form handling, and cancellable Fetch calls.
+    - id: lo-3
+      stage: analyze
+      statement: Prevent layout thrashing, memory leaks from detached listeners, and XSS from innerHTML injection.
+  core_concepts:
+    - Browser rendering pipeline (parse -> style -> layout -> paint -> composite)
+    - DOM tree traversal, event bubbling/capturing, and event delegation
+    - Event loop (call stack, Promise microtasks, timer/I/O macrotasks)
+    - Fetch API, HTTP status checks (`res.ok`), `AbortController` timeouts/cancellation, and CORS
+  practical_connections:
+    - target_id: fe-react-nextjs-state
+      relationship: "Understanding manual DOM state updates and event bubbling explains why React introduced declarative state & reconciliation."
+    - target_id: cs-recursion-and-trees
+      relationship: "DOM querying and Virtual DOM diffing are practical tree traversals."
+  common_misconceptions:
+    - "Thinking `fetch()` rejects on HTTP 404/500 responses (it only rejects on network failure—always check `res.ok`)."
+    - "Inserting untrusted user text via `element.innerHTML` instead of `element.textContent` (XSS vulnerability)."
+  content_provenance:
+    original_source:
+      - source_id: mdn-learning-area
+        license: CC0-1.0
+        section: "javascript/building-blocks, javascript/apis, javascript/asynchronous"
+        notes: "MDN DOM events, async JS, and client-side APIs."
+    summarized_knowledge:
+      - source_id: mdn-curriculum
+        license: CC-BY-SA-2.5
+        section: "curriculum/3-core"
+        notes: "DOM manipulation and async web API objectives."
+    newly_authored:
+      - "AbortController fetch wrapper & XSS textContent contrast."
+    engineering_interpretation:
+      - "Bridging DOM tree costs to React reconciliation and rendering performance."
+    supplementary_recommendation:
+      - "MDN Critical Rendering Path & Event Loop docs."
+  exercises:
+    - exercises/tier-1-foundations-labs.md
+  projects:
+    - projects/tier-1-foundations-cli-and-layout.md
+  assessments:
+    - assessments/tier-1-assessment.md
+  sources:
+    - source_id: mdn-learning-area
+      url: https://github.com/mdn/learning-area
+      license: CC0-1.0
+      attribution: "Mozilla MDN Learning Area (CC0-1.0)"
+    - source_id: mdn-curriculum
+      url: https://github.com/mdn/curriculum
+      license: CC-BY-SA-2.5
+      attribution: "Mozilla MDN Front-End Curriculum"

@@ -1,0 +1,71 @@
+topic:
+  id: db-relational-sql-design
+  title: Relational Model, SQL, Normalization & Database Design
+  domain: 03-database-engineering
+  subdomain: data-modeling-and-sql
+  pillar: B
+  tier: core
+  estimated_hours: 12
+  description: >
+    Relational algebra, core SQL queries (JOINs, CTEs, window functions, aggregations),
+    normalization (1NF-3NF/BCNF), constraints, and schema design decisions.
+  prerequisites:
+    mandatory:
+      - prog-language-data-structures
+    recommended:
+      - cs-math-discrete-probability
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain tables, primary/foreign keys, 1NF/2NF/3NF normalization, and join semantics (INNER/LEFT/CROSS).
+    - id: lo-2
+      stage: implement
+      statement: Write parameterized SQL schemas with constraints, CTEs, GROUP BY/HAVING, and window functions.
+    - id: lo-3
+      stage: analyze
+      statement: Evaluate when to normalize for integrity vs. selectively denormalize or use PostgreSQL JSONB.
+  core_concepts:
+    - Relational tables, candidate/surrogate keys (UUIDv7 vs BIGINT), foreign keys & ON DELETE rules
+    - Normalization (1NF atomic values, 2NF full key dependency, 3NF no transitive dependency)
+    - Joins, subqueries, Common Table Expressions (CTEs), and window functions (ROW_NUMBER, SUM OVER)
+    - Constraints as last line of integrity (NOT NULL, CHECK, UNIQUE, EXCLUDE)
+  practical_connections:
+    - target_id: be-http-rest-api-architecture
+      relationship: "Clean normalized schemas map cleanly to API resources and DTO projections."
+    - target_id: sec-appsec-owasp-db-secrets
+      relationship: "Parameterized queries ($1, $2) and least-privilege DB roles prevent SQL injection."
+  common_misconceptions:
+    - "Omitting foreign-key constraints and relying solely on application code for referential integrity."
+    - "Using SELECT * in production code instead of explicit column projections."
+  content_provenance:
+    original_source:
+      - source_id: learn-postgresql
+        license: MIT
+        section: "LEARNING-PATH.md; exercises/beginner-exercises.md"
+        notes: "Progressive PostgreSQL query drills."
+    summarized_knowledge:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/database-architect/references/patterns.md"
+        notes: "Schema constraint and PostgreSQL modeling practices."
+    newly_authored:
+      - "Normalization walkthrough and window-function examples."
+    engineering_interpretation:
+      - "ADR-002 integration: PostgreSQL default vs. specialized NoSQL."
+    supplementary_recommendation:
+      - "PostgreSQL Official Docs (DDL & Window Functions); Designing Data-Intensive Applications Ch. 2."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: learn-postgresql
+      url: https://github.com/fahimahammed/learn-postgresql
+      license: MIT
+      attribution: "Fahim Ahammed — Learn PostgreSQL"
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"

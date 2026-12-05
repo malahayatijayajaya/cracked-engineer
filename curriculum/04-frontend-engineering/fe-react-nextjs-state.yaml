@@ -1,0 +1,71 @@
+topic:
+  id: fe-react-nextjs-state
+  title: React, Next.js, State Management & Data Fetching
+  domain: 04-frontend-engineering
+  subdomain: react-and-nextjs
+  pillar: B
+  tier: intermediate
+  estimated_hours: 16
+  description: >
+    Declarative UI architecture in React and Next.js App Router: component composition,
+    state ownership, hooks lifecycle, server vs. client boundaries, and cache-aware fetching.
+  prerequisites:
+    mandatory:
+      - fe-dom-browser-js
+    recommended:
+      - testing-fundamentals-unit
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain unidirectional data flow, keys in reconciliation, hooks rules, and Server vs. Client Components.
+    - id: lo-2
+      stage: implement
+      statement: Build modular React/Next.js views with derived state, clean effect cleanup, and query caching/error states.
+    - id: lo-3
+      stage: analyze
+      statement: Avoid prop drilling overload, derived-state synchronization bugs, and client-side waterfall fetches.
+  core_concepts:
+    - Declarative rendering (UI = f(state)), immutability, and stable list keys
+    - Local UI state vs. URL state vs. server-cache state (TanStack Query / Server Components)
+    - useEffect cleanup & race-free effects (only for external system synchronization)
+    - Next.js App Router (Server Components default, boundary push-down for interactive islands)
+  practical_connections:
+    - target_id: be-http-rest-api-architecture
+      relationship: "Frontend DTO contracts, pagination cursors, and optimistic error rollbacks."
+    - target_id: fe-a11y-perf-testing-security
+      relationship: "Component boundaries dictate bundle size, hydration cost, and accessible focus handling."
+  common_misconceptions:
+    - "Duplicating props into `useState` or using `useEffect` to compute derived values."
+    - "Adding Redux/global stores before separating URL state and server cache state."
+  content_provenance:
+    original_source:
+      - source_id: skills-for-antigravity
+        license: Apache-2.0
+        section: "skills/react-patterns; skills/nextjs-app-router"
+        notes: "React hook patterns, composition, and App Router server/client split."
+    summarized_knowledge:
+      - source_id: mdn-curriculum
+        license: CC-BY-SA-2.5
+        section: "curriculum/4-extensions"
+        notes: "Modern JS framework competency transition."
+    newly_authored:
+      - "State taxonomy (URL vs. Server Cache vs. Local UI) for Software Architects."
+    engineering_interpretation:
+      - "Minimizing client JS bundle and effect bugs via Server Components and derived state."
+    supplementary_recommendation:
+      - "Official React Docs (react.dev — You Might Not Need an Effect); Next.js App Router Docs."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: skills-for-antigravity
+      url: https://github.com/omer-metin/skills-for-antigravity
+      license: Apache-2.0
+      attribution: "Omer Metin / Vibeship — Skills for Antigravity"
+    - source_id: mdn-curriculum
+      url: https://github.com/mdn/curriculum
+      license: CC-BY-SA-2.5
+      attribution: "Mozilla MDN Front-End Curriculum"
