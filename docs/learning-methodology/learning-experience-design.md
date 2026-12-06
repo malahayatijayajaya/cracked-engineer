@@ -27,11 +27,15 @@ Completing reading material is **Stage A only**, not mastery. A topic is marked 
 
 1. **Prerequisite Validation Gate:** Before starting any topic, the learner answers 2 quick recall checks from its `mandatory` prerequisites. Gaps trigger targeted micro-review before advancing.
 2. **Academic-First Comprehension Gate (Before Practice):** Before asking the learner to write code, present the formal academic definition, a relatable everyday analogy, and a line-by-line annotated example—then wait for the learner's confirmation of readiness.
-3. **Periodic Flashcards & Short Quick-Checks:** Every **2–3 sub-topics** (roughly every 3–5 exchanges), run 1–2 low-pressure flashcards or quick-check prompts (definition recall, output prediction, or concept contrast)—frequent enough to strengthen memory, yet spaced enough to avoid fatigue.
-4. **Active Recall & Zero-Hint Quizzes:** Every topic closes with 3–4 zero-hint conceptual and bug-spotting questions containing plausible distractors (preventing *fluency illusion*).
+3. **3-Tier Evaluation & Report-Card Architecture (`KKM >= 77`):**
+   - **Daily Recall (*Flashcard Kilat*):** Every **2–3 sub-topics**, run 1–2 low-pressure zero-penalty flashcards to keep memory active.
+   - **Mid-Module / Session Checkpoint (*UTS Pilihan Ganda*):** Every 1–2 modules (or major checkpoint), run a 5–8 item multiple-choice quiz mixing conceptual traps, output prediction, and **Error Detective** (auditing realistic buggy code).
+   - **End-of-Block / Tier Exam (*UAS Komprehensif*):** Weighted evaluation combining **Pilihan Ganda (`30%`) + Essay (`30%`, reasoning, edge cases, trade-offs) + Project (`40%`, scratch implementation + tests + interleaved scenarios)**.
+   - **Report Card & Passing Gate (`KKM >= 77 / 100`):** A module or tier passes (`[x]`) only when the weighted report-card score is **`>= 77 / 100`**, no rubric metric (`M1–M5`) is `< 3.5`, and no exam section is `< 70`.
+4. **Smart Root-Cause Remedial (*Remedial Cerdas*):** Scores below `77` (or `< 3.5` on any metric) automatically enter `Remedial`. Instead of repeating identical memorized items, the tutor delivers a targeted 5–10 minute micro-drill on the exact gap and verifies mastery with **fresh variant questions**.
 5. **Adaptive Spaced Review:** Schedule review prompts at expanding intervals (`+1d -> +3d -> +7d -> +21d -> +60d`); failed recalls reset the topic interval to `+1d` and log the specific misconception.
 6. **Practical Reconstruction:** At `+14d` for core topics (e.g., binary search, LRU cache, SQL join/index diagnosis, REST auth middleware), the learner re-builds the core invariant from scratch rather than re-reading solutions.
-7. **Interleaved Mixed-Topic Challenges:** Weekly synthesis drills combine topics across pillars (e.g., *Graph BFS + Rate Limiting + Postgres Indexing*) so learners practice **problem recognition**, not chapter-title guessing.
+7. **Interleaved Mixed-Topic Challenges:** Weekly drills, UTS, and UAS combine topics across pillars (e.g., *Graph BFS + Rate Limiting + Postgres Indexing*) so learners practice **problem recognition**, not chapter-title guessing.
 
 ---
 

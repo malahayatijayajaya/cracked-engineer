@@ -1,6 +1,6 @@
 # Evaluasi Penguasaan & Pengingat Berkala (*Spaced Retention*)
 
-Sesuai [learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md), selesai membaca materi hanyalah **Stage A**. Setiap Tier ditutup dengan pertanyaan ingat tanpa contekan (*zero-hint recall*), bedah bug, perbandingan trade-off arsitektur, dan latihan tulis ulang dari file kosong di hari ke-14 yang dicatat di [spaced-repetition-tracker-template.json](file:///c:/Engineering%20Academy/assessments/spaced-repetition-tracker-template.json).
+Sesuai [learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md), selesai membaca materi hanyalah **Stage A**. Evaluasi berjalan dalam 3 lapis: **Flashcard Kilat harian**, **UTS Pilihan Ganda + Error Detective**, dan **UAS Komprehensif berbobot (`Pilihan Ganda 30% + Essay 30% + Project 40%`)** dengan standar lulus **minimal `77 / 100`** serta **Remedial Cerdas** berbasis akar masalah bila skor `< 77`. Setiap Tier ditutup dengan pertanyaan ingat tanpa contekan (*zero-hint recall*), bedah bug, perbandingan trade-off arsitektur, dan latihan tulis ulang dari file kosong di hari ke-14 yang dicatat di [spaced-repetition-tracker-template.json](file:///c:/Engineering%20Academy/assessments/spaced-repetition-tracker-template.json).
 
 | Tier | Evaluasi | Fokus Pengujian |
 | :--- | :--- | :--- |
