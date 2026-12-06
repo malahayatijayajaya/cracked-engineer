@@ -9,8 +9,9 @@
 - **Nama Pelajar:** `{{NAMA_PELAJAR}}`
 - **Level Awal (Hasil Kalibrasi):** `{{LEVEL_AWAL}}` *(contoh: Tier 0 Pemula Nol / Dasar HTML-JS / Early Intermediate)*
 - **Masalah Utama yang Ingin Diatasi:** `{{MASALAH_UTAMA}}`
-- **Mode Jalur Belajar:** `{{MODE_JALUR}}` *(Jalur Penuh Tier 0–4 / Jalur Fokus Topik Tertentu)*
-- **Bahasa Pemrograman Utama Awal:** `{{BAHASA_AWAL}}` *(JavaScript / Python)*
+- **Mode Jalur Belajar (*Track*):** `{{MODE_JALUR}}` *(Track A: Eren Mode Full-Stack -> AI Engineer | Track B: Fokus Peran/Bahasa)*
+- **Kenyamanan Matematika & Jembatan Nol:** `{{KENYAMANAN_MATEMATIKA}}` *(Aktifkan Jembatan Matematika dari Nol jika belum akrab dengan fungsi/logaritma/kalkulus)*
+- **Bahasa Pemrograman Utama Awal:** `{{BAHASA_AWAL}}` *(Eren Mode: HTML, CSS, JS, React, Python; atau opsi Go/Rust/C++/C#/Swift/Kotlin/PHP)*
 - **Tanggal Sinkronisasi Terakhir:** `{{TANGGAL_MULAI}}`
 - **Progress Keseluruhan:** `0 / 40` modul selesai
 - **Node Kurikulum Aktif:** `{{TOPIK_AKTIF}}`

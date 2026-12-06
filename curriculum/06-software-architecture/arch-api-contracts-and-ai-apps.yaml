@@ -30,8 +30,10 @@ topic:
   core_concepts:
     - OpenAPI Contracts, Backward Compatibility & Deprecation Policy
     - The 12-Factor App (Config, Stateless Processes, Backing Services, Logs)
-    - Production AI Architecture (RAG, Tool Calling, Structured Outputs, Evals)
-    - AI Safety Guardrails (Indirect Prompt Injection, PII Redaction, Token/Latency Budgets)
+    - Production AI Architecture (RAG, Hybrid Search, Tool Calling/MCP, Structured Outputs, Evals)
+    - Agent Harness Design, Cost/Latency Budgets & Model Routing
+    - AI Safety Guardrails (Indirect Prompt Injection, PII Redaction, Least-Privilege Tools)
+    - AI Math Foundations Bridge (Vectors/Embeddings, Gradients, Probabilistic Evals)
   practical_connections:
     - target_id: prod-sre-slos-resilience-chaos
       relationship: "External LLM APIs have high latency variance and rate limits requiring timeouts, fallbacks, and SLO budgets."
@@ -88,3 +90,23 @@ topic:
       url: https://github.com/Sairyss/domain-driven-hexagon
       license: MIT
       attribution: "Sairyss — Domain-Driven Hexagon"
+    - source_id: learn-harness-engineering
+      url: https://github.com/walkinglabs/learn-harness-engineering
+      license: MIT
+      attribution: "WalkingLabs — Learn Harness Engineering"
+    - source_id: ai-development-patterns
+      url: https://github.com/PaulDuvall/ai-development-patterns
+      license: MIT
+      attribution: "Paul Duvall — AI Development Patterns"
+    - source_id: ml-foundations-math
+      url: https://github.com/jonkrohn/ML-foundations
+      license: MIT
+      attribution: "Jon Krohn — Machine Learning Foundations"
+    - source_id: nn-zero-to-hero
+      url: https://github.com/karpathy/nn-zero-to-hero
+      license: MIT
+      attribution: "Andrej Karpathy — Neural Networks Zero to Hero"
+    - source_id: microsoft-ml-for-beginners
+      url: https://github.com/microsoft/ML-For-Beginners
+      license: MIT
+      attribution: "Microsoft — ML for Beginners"

@@ -7,7 +7,8 @@ Engineering Academy menyatukan **Pillar A (Fundamental Ilmu Komputer)** dan **Pi
 ## 1. Bahasa & Teknologi yang Dipelajari
 
 - **Tier 0 (Pemula Tanpa Basic IT):** Cara kerja komputer, terminal, browser, kamus istilah ([start-here-zero-to-one.md](file:///c:/Engineering%20Academy/docs/onboarding/start-here-zero-to-one.md)).
-- **Bahasa Utama:** `Python` + `JavaScript / TypeScript` + `SQL (PostgreSQL)` + `Shell (Linux/Git)`.
+- **Bahasa Utama (`Eren Mode`):** `HTML5`, `CSS`, `JavaScript / TypeScript`, `React / Next.js`, `Python`, `SQL (PostgreSQL)`, `Shell (Linux/Git)`.
+- **Jalur Peran & Bahasa Tambahan:** Tersedia pilihan peran (*Frontend, Backend, AI Engineer, DevOps/SRE, Cybersecurity, QA, Technical PM*), bahasa tambahan (*Go, Rust, C++, C#, Swift, Kotlin, PHP*), dan **Jembatan Matematika dari Nol** di [learning-tracks.md](file:///c:/Engineering%20Academy/docs/curriculum/learning-tracks.md).
 - **Fondasi Berpikir & Web Sebelum Framework:** `Cara Berpikir Sistematis` + `AI-Assisted Engineering Bernalar` + `HTML5 Semantik` + `CSS (Box Model, Flexbox, Grid)` + `DOM/Async` -> baru masuk `React & Next.js`.
 - **Arsitektur & Produksi:** `Modular Monolith -> DDD & Hexagonal -> OpenAPI & 12-Factor -> System Design -> Distributed Systems -> AI/RAG Safety -> SRE/Chaos`.
 

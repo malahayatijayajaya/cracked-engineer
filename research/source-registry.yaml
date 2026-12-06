@@ -2,7 +2,7 @@
 # Updated after Phase 2 acquisition of approved 6 repos and full Software Architect multi-repo audit.
 
 version: 1
-last_updated: "2026-12-03"
+last_updated: "2026-12-06"
 
 sources:
   # --- ACQUIRED SNAPSHOTS (PHASE 2A) ---
@@ -658,3 +658,371 @@ sources:
     acquisition_status: reference-only-no-clone
     commit_sha: null
     acquisition_date: "2026-12-05"
+
+  # --- AI-ASSISTED ENGINEERING, SPEC-DRIVEN, CONTEXT & HARNESS SOURCES (MIT, VERIFIED 2026-12-06) ---
+  - id: superpowers-agent-skills
+    name: Superpowers (Agentic Skills & Software Development Methodology)
+    owner: obra
+    url: https://github.com/obra/superpowers
+    pillar: B
+    role: agentic-workflow-and-tdd-methodology
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. Covers brainstorming intent, writing-plans, TDD, two-stage review, and git worktree workflows."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: addyosmani-agent-skills
+    name: Agent Skills for AI Coding Agents (Addy Osmani)
+    owner: addyosmani
+    url: https://github.com/addyosmani/agent-skills
+    pillar: B
+    role: senior-engineering-workflow-for-ai-agents
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT on GitHub repository. Encodes spec-before-code, atomic plans, tests as proof, review, and simplification workflows."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: github-spec-kit
+    name: GitHub Spec Kit (Spec-Driven Development Toolkit)
+    owner: github
+    url: https://github.com/github/spec-kit
+    pillar: B
+    role: spec-driven-development-toolkit
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "README states MIT license. Structured specification-first planning, task breakdown, and verification checkpoints."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: context-engineering-intro
+    name: Context Engineering Intro (Cole Medin)
+    owner: coleam00
+    url: https://github.com/coleam00/context-engineering-intro
+    pillar: B
+    role: context-engineering-and-prp-workflows
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2025 Cole Medin). Contrasts prompt engineering vs context engineering with rules, examples/, PRPs, and test loops."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: ai-development-patterns
+    name: AI Development Patterns (Paul Duvall)
+    owner: PaulDuvall
+    url: https://github.com/PaulDuvall/ai-development-patterns
+    pillar: B
+    role: ai-coding-patterns-and-anti-patterns
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT License verified on GitHub repository. Covers Plan Before You Code, AGENTS.md, Adversarial Evaluator, and tool security boundaries."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: learn-harness-engineering
+    name: Learn Harness Engineering (0 to 1)
+    owner: walkinglabs
+    url: https://github.com/walkinglabs/learn-harness-engineering
+    pillar: B
+    role: coding-agent-harness-architecture
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. Covers agent loop, instructions, tools, sandboxing, state compaction, and verification loops."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  # --- ZERO-TO-AI MATHEMATICS SOURCES (MIT, VERIFIED 2026-12-06) ---
+  - id: ossu-precollege-math
+    name: OSSU Pre-College Math
+    owner: ossu
+    url: https://github.com/ossu/precollege-math
+    pillar: A
+    role: foundational-algebra-functions-logs-math-bridge
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2025 Open Source Society University). Covers high-school algebra, functions, logarithms, and pre-calculus prerequisites."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: ml-foundations-math
+    name: Machine Learning Foundations (Linear Algebra, Calculus, Probability & Stats)
+    owner: jonkrohn
+    url: https://github.com/jonkrohn/ML-foundations
+    pillar: A
+    role: ai-engineer-linear-algebra-calculus-math
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. Visual and Python notebook lessons on linear algebra, limits/derivatives, partial derivatives, probability, and optimization."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: nn-zero-to-hero
+    name: Neural Networks Zero to Hero (Andrej Karpathy)
+    owner: karpathy
+    url: https://github.com/karpathy/nn-zero-to-hero
+    pillar: AB
+    role: backpropagation-gradients-and-llm-intuition
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. Teaches derivatives, gradients, backpropagation, and language models from scratch in Python."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: microsoft-ml-for-beginners
+    name: Machine Learning for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/ML-For-Beginners
+    pillar: B
+    role: classic-ml-foundations-curriculum
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. 12-week, 26-lesson beginner curriculum for classic machine learning in Python."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  # --- ROLE TRACKS: DEVOPS, SECURITY, QA, TECH PM (VERIFIED 2026-12-06) ---
+  - id: devops-roadmap-milanm
+    name: DevOps Roadmap (Milan Milanovic)
+    owner: milanm
+    url: https://github.com/milanm/DevOps-Roadmap
+    pillar: B
+    role: devops-role-roadmap-reference
+    classification: reference-only
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Apache-2.0 license verified on GitHub repository. Structured step-by-step DevOps engineer track across Linux, containers, IaC, CI/CD, and observability."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: devsecops-roadmap
+    name: DevSecOps Roadmap (Siddhant Bhattarai)
+    owner: siddhantbhattarai
+    url: https://github.com/siddhantbhattarai/DevSecOps-Roadmap
+    pillar: B
+    role: devsecops-role-labs-and-checklists
+    classification: reference-only
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Apache License 2.0 verified on GitHub repository. Includes 40 labs, pipeline examples, SBOM, Trivy, OPA/Rego, and security checklists."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: owasp-top10
+    name: OWASP Top 10 Document Repository
+    owner: OWASP
+    url: https://github.com/OWASP/Top10
+    pillar: B
+    role: cybersecurity-appsec-standard
+    classification: supplementary
+    identity_status: verified
+    license: CC-BY-SA-4.0
+    license_notes: "LICENSE verified CC-BY-SA-4.0. Canonical OWASP Top 10 web application security risks."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: playwright-testing
+    name: Playwright (End-to-End Web Testing & Automation)
+    owner: microsoft
+    url: https://github.com/microsoft/playwright
+    pillar: B
+    role: qa-e2e-browser-testing-reference
+    classification: supplementary
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "LICENSE verified Apache-2.0 (Microsoft Corporation). Cross-browser E2E testing and MCP automation for QA engineering track."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: awesome-engineering-team-management
+    name: Awesome Engineering Team Management
+    owner: kdeldycke
+    url: https://github.com/kdeldycke/awesome-engineering-team-management
+    pillar: B
+    role: engineering-manager-and-tech-lead-reference
+    classification: reference-only
+    identity_status: verified
+    license: CC0-1.0
+    license_notes: "CC0-1.0 license verified on GitHub repository. Transitioning from IC developer to engineering management and team leadership."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: elsewhen-project-guidelines
+    name: Project Guidelines (Elsewhen)
+    owner: elsewhencode
+    url: https://github.com/elsewhencode/project-guidelines
+    pillar: B
+    role: project-delivery-and-git-standards
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2018 Elsewhen). Best practices for documentation, Git PR hygiene, testing gates, and project structure."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: awesome-project-management
+    name: Awesome Project Management
+    owner: shahedbd
+    url: https://github.com/shahedbd/awesome-project-management
+    pillar: B
+    role: technical-pm-tools-and-methodologies
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT License verified on GitHub repository. Directory of agile/scrum workflows, estimation, and open-source PM tools."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  # --- OPTIONAL LANGUAGE EXPANSION TRACKS (MIT / APACHE-2.0, VERIFIED 2026-12-06) ---
+  - id: rustlings
+    name: Rustlings (Interactive Rust Exercises)
+    owner: rust-lang
+    url: https://github.com/rust-lang/rustlings
+    pillar: B
+    role: optional-language-track-rust
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2016 Carol Nichols). Small interactive compiler-guided Rust exercises."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: jetbrains-100-exercises-rust
+    name: 100 Exercises to Learn Rust
+    owner: JetBrains
+    url: https://github.com/JetBrains/100-exercises-to-learn-rust
+    pillar: B
+    role: optional-language-track-rust-structured
+    classification: reference-only
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Apache License 2.0 verified in README (based on Luca Palmieri course). Progressive ownership, traits, concurrency, and async Rust."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: learn-go-with-tests
+    name: Learn Go with Tests
+    owner: quii
+    url: https://github.com/quii/learn-go-with-tests
+    pillar: B
+    role: optional-language-track-go-tdd
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on GitHub repository. Idiomatic Go taught through Test-Driven Development."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-go
+    name: Exercism Go Track
+    owner: exercism
+    url: https://github.com/exercism/go
+    pillar: B
+    role: optional-language-track-go-exercises
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Practice exercises and tests for Go."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-cpp
+    name: Exercism C++ Track
+    owner: exercism
+    url: https://github.com/exercism/cpp
+    pillar: B
+    role: optional-language-track-cpp
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Practice exercises and CMake test suites for C++."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-csharp
+    name: Exercism C# Track
+    owner: exercism
+    url: https://github.com/exercism/csharp
+    pillar: B
+    role: optional-language-track-csharp
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Practice exercises and .NET test suites for C#."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-swift
+    name: Exercism Swift Track
+    owner: exercism
+    url: https://github.com/exercism/swift
+    pillar: B
+    role: optional-language-track-swift
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Practice exercises using swift-testing for Swift."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-kotlin
+    name: Exercism Kotlin Track
+    owner: exercism
+    url: https://github.com/exercism/kotlin
+    pillar: B
+    role: optional-language-track-kotlin
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Gradle-based exercises and test suites for Kotlin."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"
+
+  - id: exercism-php
+    name: Exercism PHP Track
+    owner: exercism
+    url: https://github.com/exercism/php
+    pillar: B
+    role: optional-language-track-php
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "LICENSE verified MIT (Copyright 2021 Exercism). Strict-typed exercises and Composer test suites for PHP."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-06"

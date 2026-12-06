@@ -27,6 +27,9 @@ topic:
       statement: Audit AI-generated code to catch hallucinations, missing edge cases, security flaws, and over-engineering.
   core_concepts:
     - Prompt Anatomy (Role/Context, Goal, Constraints, Examples, Verification)
+    - Context Engineering (Repo Rules, Golden Examples, Context Window Hygiene)
+    - Spec-Driven Development (Spec -> Atomic Plan -> Slice -> Test -> Review)
+    - Agent Harness & Verification Loops (Tools, State, Sandboxing, Audit)
     - Socratic & Rubber-Duck Prompting for Learning
     - AI-Assisted Engineering vs. Blind Vibe Coding
     - Verification Gate (Tests, Edge Cases, Dependency & Hallucination Checks)
@@ -78,3 +81,27 @@ topic:
       url: https://github.com/yugash007/edu-agent-skills
       license: MIT
       attribution: "edu-agent-skills contributors"
+    - source_id: superpowers-agent-skills
+      url: https://github.com/obra/superpowers
+      license: MIT
+      attribution: "obra — Superpowers"
+    - source_id: addyosmani-agent-skills
+      url: https://github.com/addyosmani/agent-skills
+      license: MIT
+      attribution: "Addy Osmani — Agent Skills"
+    - source_id: github-spec-kit
+      url: https://github.com/github/spec-kit
+      license: MIT
+      attribution: "GitHub — Spec Kit"
+    - source_id: context-engineering-intro
+      url: https://github.com/coleam00/context-engineering-intro
+      license: MIT
+      attribution: "Cole Medin — Context Engineering Intro"
+    - source_id: ai-development-patterns
+      url: https://github.com/PaulDuvall/ai-development-patterns
+      license: MIT
+      attribution: "Paul Duvall — AI Development Patterns"
+    - source_id: learn-harness-engineering
+      url: https://github.com/walkinglabs/learn-harness-engineering
+      license: MIT
+      attribution: "WalkingLabs — Learn Harness Engineering"

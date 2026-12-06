@@ -49,8 +49,22 @@ Berdasarkan `dair-ai/Prompt-Engineering-Guide` (`MIT`), prompt yang lemah mengha
 
 ---
 
-## 5. Sumber & Lisensi
+## 5. Level Berikutnya: Context Engineering, Spec-Driven Workflow & Harness
 
-- *Teknik prompting:* `dair-ai/Prompt-Engineering-Guide` (`MIT`) & `microsoft/generative-ai-for-beginners` (`MIT`).
+Setelah terbiasa menulis prompt yang jelas, engineer profesional menaikkan cara kerjanya dengan tiga disiplin berikut:
+
+1. **Context Engineering (`coleam00/context-engineering-intro`):** Kebanyakan kegagalan agent terjadi bukan karena modelnya bodoh, melainkan karena konteksnya miskin. Alih-alih mengulang-ulang instruksi di chat, susun konteks permanen: file aturan proyek (`AGENTS.md` / `.cursorrules`), contoh kode nyata (pola yang **boleh** dan **tidak boleh** ditiru), serta kriteria tes yang wajib lolos.
+2. **Spec-Driven Development (`github/spec-kit`, `addyosmani/agent-skills`, `obra/superpowers`):** Jangan langsung meminta kode fitur besar. Jalankan alur **Spec -> Plan -> Slice -> Test -> Review**:
+   - **Spec:** Tulis kontrak perilaku fitur, data input/output, dan kasus batas lebih dulu.
+   - **Plan:** Pecah menjadi tugas kecil atomik agar setiap perubahan bisa diaudit dalam 1–2 menit.
+   - **Verify & Review:** Wajibkan pengujian otomatis dan audit kode AI (mode *Error Detective*) untuk membuang kode berlebih (*over-engineering*) dan celah keamanan.
+3. **Memahami Agent Harness (`walkinglabs/learn-harness-engineering`, `PaulDuvall/ai-development-patterns`):** AI coding agent bekerja di dalam *harness* (instruksi sistem, alat baca/edit/terminal, pengelolaan memori/konteks, dan loop verifikasi). Memahami batasan *context window* dan *verification loop* membuatmu mampu mengarahkan agent dengan presisi.
+
+---
+
+## 6. Sumber & Lisensi
+
+- *Teknik prompting & LLM:* `dair-ai/Prompt-Engineering-Guide` (`MIT`) & `microsoft/generative-ai-for-beginners` (`MIT`).
+- *Spec-driven, context engineering & agentic workflows:* `obra/superpowers` (`MIT`), `addyosmani/agent-skills` (`MIT`), `github/spec-kit` (`MIT`), `coleam00/context-engineering-intro` (`MIT`), `PaulDuvall/ai-development-patterns` (`MIT`), & `walkinglabs/learn-harness-engineering` (`MIT`).
 - *Pedagogi Sokratik:* `yugash007/edu-agent-skills` (`MIT`).
 - *Prinsip kolaborasi engineering:* Addy Osmani — *Beyond Vibe Coding* (`Reference Only`); sintesis oleh Engineering Academy (`MIT`).

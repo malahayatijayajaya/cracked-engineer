@@ -73,3 +73,11 @@ topic:
       url: https://github.com/ossu/computer-science
       license: MIT
       attribution: "Open Source Society University"
+    - source_id: ossu-precollege-math
+      url: https://github.com/ossu/precollege-math
+      license: MIT
+      attribution: "Open Source Society University — Pre-College Math"
+    - source_id: ml-foundations-math
+      url: https://github.com/jonkrohn/ML-foundations
+      license: MIT
+      attribution: "Jon Krohn — Machine Learning Foundations"

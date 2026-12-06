@@ -21,8 +21,18 @@
 
 ---
 
-## 3. Sumber & Lisensi
+## 3. Arsitektur & Jembatan Praktis Menuju AI Engineer
+
+1. **Arsitektur RAG & Kualitas Pencarian:** Pisahkan tahap *ingestion* (pemecahan teks/*chunking*, pembuatan *embedding*), *retrieval* (gabungan pencarian kata kunci + vektor/*hybrid search*), dan *generation*. Pahami intuisi **vektor & *cosine similarity*** di Aljabar Linear agar tidak asal memilih ukuran *chunk* atau model *embedding*.
+2. **Structured Output, Tool Calling & MCP:** Paksa keluaran LLM mengikuti skema ketat (`Zod` / `Pydantic`), berikan izin minimal (*least privilege*) pada setiap *tool*, dan batasi jumlah langkah (*step budget*) agar agent tidak terjebak loop tanpa henti.
+3. **Evaluasi Otomatis (*Evals*) & Optimasi Biaya:** Jangan merilis prompt baru hanya berdasarkan perasaan ("tadi dites 2 kali bagus"). Bangun dataset uji berisi kasus normal dan kasus jebakan, ukur akurasi/latensi/biaya token, lalu pasang *caching* dan *routing* model (model ringan untuk tugas sederhana, model besar untuk penalaran kompleks).
+4. **Jembatan Matematika AI:** Gunakan `jonkrohn/ML-foundations` (`MIT`) dan `karpathy/nn-zero-to-hero` (`MIT`) untuk memahami vektor, matriks, limit/turunan (*gradient descent*), serta cara kerja *neural network* dari nol.
+
+---
+
+## 4. Sumber & Lisensi
 
 - *Metodologi cloud-native:* `adamwiggins/12factor` (`MIT`).
-- *Pola RAG, tool calling & evaluasi AI:* `microsoft/ai-agents-for-beginners` (`MIT`) & `dair-ai/Prompt-Engineering-Guide` (`MIT`).
+- *Pola RAG, tool calling, harness, evals & keamanan AI:* `microsoft/ai-agents-for-beginners` (`MIT`), `dair-ai/Prompt-Engineering-Guide` (`MIT`), `walkinglabs/learn-harness-engineering` (`MIT`), `PaulDuvall/ai-development-patterns` (`MIT`), & `coleam00/context-engineering-intro` (`MIT`).
+- *Matematika & fondasi ML menuju AI Engineer:* `jonkrohn/ML-foundations` (`MIT`), `karpathy/nn-zero-to-hero` (`MIT`), & `microsoft/ML-For-Beginners` (`MIT`).
 - *Batas arsitektur:* `Sairyss/domain-driven-hexagon` (`MIT`); sintesis oleh Engineering Academy (`MIT`).
