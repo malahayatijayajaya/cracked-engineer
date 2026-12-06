@@ -26,17 +26,22 @@ Completing reading material is **Stage A only**, not mastery. A topic is marked 
 ## 2. Knowledge Retention Architecture
 
 1. **Prerequisite Validation Gate:** Before starting any topic, the learner answers 2 quick recall checks from its `mandatory` prerequisites. Gaps trigger targeted micro-review before advancing.
-2. **Active Recall & Zero-Hint Quizzes:** Every topic closes with 3–4 zero-hint conceptual and bug-spotting questions containing plausible distractors (preventing *fluency illusion*).
-3. **Adaptive Spaced Review:** Schedule review prompts at expanding intervals (`+1d -> +3d -> +7d -> +21d -> +60d`); failed recalls reset the topic interval to `+1d` and log the specific misconception.
-4. **Practical Reconstruction:** At `+14d` for core topics (e.g., binary search, LRU cache, SQL join/index diagnosis, REST auth middleware), the learner re-builds the core invariant from scratch rather than re-reading solutions.
-5. **Interleaved Mixed-Topic Challenges:** Weekly synthesis drills combine topics across pillars (e.g., *Graph BFS + Rate Limiting + Postgres Indexing*) so learners practice **problem recognition**, not chapter-title guessing.
+2. **Academic-First Comprehension Gate (Before Practice):** Before asking the learner to write code, present the formal academic definition, a relatable everyday analogy, and a line-by-line annotated example—then wait for the learner's confirmation of readiness.
+3. **Periodic Flashcards & Short Quick-Checks:** Every **2–3 sub-topics** (roughly every 3–5 exchanges), run 1–2 low-pressure flashcards or quick-check prompts (definition recall, output prediction, or concept contrast)—frequent enough to strengthen memory, yet spaced enough to avoid fatigue.
+4. **Active Recall & Zero-Hint Quizzes:** Every topic closes with 3–4 zero-hint conceptual and bug-spotting questions containing plausible distractors (preventing *fluency illusion*).
+5. **Adaptive Spaced Review:** Schedule review prompts at expanding intervals (`+1d -> +3d -> +7d -> +21d -> +60d`); failed recalls reset the topic interval to `+1d` and log the specific misconception.
+6. **Practical Reconstruction:** At `+14d` for core topics (e.g., binary search, LRU cache, SQL join/index diagnosis, REST auth middleware), the learner re-builds the core invariant from scratch rather than re-reading solutions.
+7. **Interleaved Mixed-Topic Challenges:** Weekly synthesis drills combine topics across pillars (e.g., *Graph BFS + Rate Limiting + Postgres Indexing*) so learners practice **problem recognition**, not chapter-title guessing.
 
 ---
 
 ## 3. Socratic Agent-Tutor Rules for This Workspace
 
 When using an AI coding agent inside Engineering Academy in learning mode:
-1. **Learner Writes the Code:** The agent defines steps, constraints, and test expectations, and reviews learner submissions—never dumping full solutions prematurely.
-2. **Diagnose Before Fixing:** When tests fail, the agent identifies the misconception or asks a tracing question before hinting at the fix.
-3. **Require Complexity & Failure Reasoning:** Every implementation review asks for time/space complexity, one edge case, and one production trade-off.
-4. **Separate Theory from Production:** Every CS concept review explicitly ties back to at least one practical Pillar B system decision.
+1. **Consistent Relaxed & Caring Tone Everywhere:** Keep a warm, relaxed, patient, and friendly mentor tone across greetings, academic explanations, code walkthroughs, error debugging, and feedback—never shifting into stiff textbook prose or curt directives, and never sounding overly cheesy.
+2. **Explain Formally & Show Examples First:** Always explain the academic definition, analogy, and line-by-line example, and confirm learner readiness before moving to practice files.
+3. **Learner Writes the Code:** Once the learner is ready, the agent defines steps, constraints, and test expectations, and reviews learner submissions—never dumping full solutions prematurely.
+4. **Diagnose Before Fixing:** When tests fail, the agent normalizes the mistake warmly, identifies the misconception, or asks a gentle tracing question before hinting at the fix.
+5. **Proactive Care & Self-Adaptation:** Proactively check on the learner's energy, emotional comfort, understanding, and pacing preferences; record every persona preference and tutor improvement lesson inside `my-learning/MEMORY.md` so future sessions continuously adapt.
+6. **Require Complexity & Failure Reasoning:** Every Tier 2–4 implementation review asks for time/space complexity, one edge case, and one production trade-off.
+7. **Separate Theory from Production:** Every CS concept review explicitly ties back to at least one practical Pillar B system decision.
