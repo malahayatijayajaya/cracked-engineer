@@ -1,22 +1,22 @@
 # Tier 1 Labs — Pemrograman, HTML5/CSS, DOM, Unit Test & CLI
 
 - **Target Modul:** `prog-systematic-thinking`, `prog-fundamentals-core`, `prog-ai-assisted-engineering`, `prog-oop-fp-modules`, `prog-language-data-structures`, `prog-async-concurrency-patterns`, `fe-html-css-layout`, `fe-dom-browser-js`, `testing-fundamentals-unit`, `devops-linux-cli-git`
-- **File Starter Siap Jalan:** [exercises/starter/tier-1/](file:///c:/Engineering%20Academy/exercises/starter/tier-1/01-js-basics.js)
+- **File Starter Siap Jalan:** [exercises/starter/tier-1/](starter/tier-1/01-js-basics.js)
 
 ---
 
 ## Level 0 — Pemanasan Pemula (Wajib Coba Jika Belum Punya Basic IT)
 
 1. **Jalankan Tes Pertamamu (JavaScript):**
-   Buka file [01-js-basics.js](file:///c:/Engineering%20Academy/exercises/starter/tier-1/01-js-basics.js) dan tesnya [01-js-basics.test.js](file:///c:/Engineering%20Academy/exercises/starter/tier-1/01-js-basics.test.js), lalu jalankan di terminal:
+   Buka file [01-js-basics.js](starter/tier-1/01-js-basics.js) dan tesnya [01-js-basics.test.js](starter/tier-1/01-js-basics.test.js), lalu jalankan di terminal:
    ```bash
    node --test exercises/starter/tier-1/01-js-basics.test.js
    ```
    Perhatikan bahwa `Langkah 1` sudah hijau (`PASS`), sedangkan `Langkah 2 & 3` menunggu kode buatanmu sendiri. Isi fungsi `hitungHargaDiskon` dan `totalBelanjaPerUser` sampai semua tes hijau!
 2. **Eksperimen HTML & CSS di Browser:**
-   Buka [02-html-css-card.html](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.html) di browser, tambahkan 1 kartu `<article class="card">` baru, ubah warna tombol di [02-html-css-card.css](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.css), dan kecilkan lebar jendela browser untuk melihat **CSS Grid** otomatis menyesuaikan kolom.
+   Buka [02-html-css-card.html](starter/tier-1/02-html-css-card.html) di browser, tambahkan 1 kartu `<article class="card">` baru, ubah warna tombol di [02-html-css-card.css](starter/tier-1/02-html-css-card.css), dan kecilkan lebar jendela browser untuk melihat **CSS Grid** otomatis menyesuaikan kolom.
 3. **Coba Python Dasar:**
-   Buka [03-python-basics.py](file:///c:/Engineering%20Academy/exercises/starter/tier-1/03-python-basics.py) dan lengkapi `hitung_rata_rata` (jalankan di Python lokal jika sudah terpasang, atau di runner browser `codetrain`).
+   Buka [03-python-basics.py](starter/tier-1/03-python-basics.py) dan lengkapi `hitung_rata_rata` (jalankan dengan `python3` / `python` di terminal lokal, atau tempelkan ke Python/Pyodide REPL di browser jika belum menginstal Python).
 
 ---
 

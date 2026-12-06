@@ -19,7 +19,7 @@ Kalau kamu merasa belum akrab dengan istilah **fungsi**, **logaritma**, atau **l
 
 - **Apa Itu Fungsi $f(x)$?** Bayangkan `function f(x)` di JavaScript! Saat kamu menulis `f(x) = 2x + 1`, huruf $x$ hanyalah **parameter (input)**. Jika kamu memasukkan $x = 3$, mesinnya menghitung $2(3) + 1$ dan mengembalikan **output** `7`! Jadi fungsi matematika sama persis dengan `function ... { return ...; }` di pemrograman.
 - **Apa Itu Pangkat & Logaritma ($\log_2 n$)?** Pangkat ($2^3 = 8$) artinya menggandakan angka 2 sebanyak 3 kali ($2 \times 2 \times 2 = 8$). **Logaritma adalah kebalikannya**: $\log_2 8 = 3$ bertanya *"Angka 8 perlu dibagi dua berapa kali sampai habis menjadi 1?"* Jawabannya **3 kali**.
-- **Mau Latihan Pelan-Pelan dari Aljabar Dasar hingga Kalkulus?** Lihat [Jalur Belajar & Jembatan Matematika](file:///c:/Engineering%20Academy/docs/curriculum/learning-tracks.md) — mulai dari `ossu/precollege-math` (`MIT`) untuk fungsi & logaritma, lalu lanjut ke `jonkrohn/ML-foundations` (`MIT`) untuk limit, turunan (kalkulus), dan aljabar linear saat menuju jalur **AI Engineer**.
+- **Mau Latihan Pelan-Pelan dari Aljabar Dasar hingga Kalkulus?** Lihat [Jalur Belajar & Jembatan Matematika](../../docs/curriculum/learning-tracks.md) — mulai dari `ossu/precollege-math` (`MIT`) untuk fungsi & logaritma, lalu lanjut ke `jonkrohn/ML-foundations` (`MIT`) untuk limit, turunan (kalkulus), dan aljabar linear saat menuju jalur **AI Engineer**.
 
 ---
 

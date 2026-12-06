@@ -20,7 +20,7 @@
   - **LCP (Kecepatan Muncul Utama `< 2.5s`):** Prioritaskan gambar/hero utama.
   - **INP (Kelancaran Respons Klik `< 200ms`):** Pecah bundle JS besar agar *main thread* tidak macet.
   - **CLS (Kestabilan Tata Letak `< 0.1`):** Selalu beri ukuran `width`/`height` atau `aspect-ratio` pada gambar dan skeleton!
-- **Keamanan Frontend:** Hindari `dangerouslySetInnerHTML` untuk input user; gunakan cookie `HttpOnly` ([ADR-001](file:///c:/Engineering%20Academy/docs/decisions/ADR-001-authentication-sessions-vs-jwt.md)) dan header `CSP` ketat.
+- **Keamanan Frontend:** Hindari `dangerouslySetInnerHTML` untuk input user; gunakan cookie `HttpOnly` ([ADR-001](../../docs/decisions/ADR-001-authentication-sessions-vs-jwt.md)) dan header `CSP` ketat.
 
 ---
 

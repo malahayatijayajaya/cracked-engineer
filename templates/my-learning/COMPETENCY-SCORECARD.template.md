@@ -1,6 +1,6 @@
 # Rapor Kompetensi & Jadwal Ujian (`COMPETENCY-SCORECARD.md`)
 
-> File khusus penilaian kemampuan berdasarkan 5 metrik yang disepakati, selaras dengan model `Stage A–F` di [learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md). Peta materi & checklist kurikulum tersimpan di `my-learning/MEMORY.md`.
+> File khusus penilaian kemampuan berdasarkan 5 metrik yang disepakati, selaras dengan model `Stage A–F` di [learning-experience-design.md](../../docs/learning-methodology/learning-experience-design.md). Peta materi & checklist kurikulum tersimpan di `my-learning/MEMORY.md`.
 
 - **Nama Pelajar:** `{{NAMA_PELAJAR}}`
 - **Mode Jalur:** `{{MODE_JALUR}}`
@@ -55,19 +55,19 @@ Aturan evaluasi 3 lapis:
 | **UTS 2** | Modul 4–5 (`devops-linux-cli-git`, `prog-oop-fp-modules`) | Pilihan Ganda (`5–8` soal + *Error Detective*) | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 2** | Modul 4–6 (`devops-linux-cli-git`, `prog-oop-fp-modules`, `prog-language-data-structures`) | PG + Essay + CLI Pengelola Data Modular + Git | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 3** | Modul 7–10 (`prog-async-concurrency-patterns`, `fe-html-css-layout`, `fe-dom-browser-js`, `testing-fundamentals-unit`) | PG + Essay + Web Interaktif Tanpa Framework + Fetch Async & Unit Test | `-` | `-` | `-` | `-` | `Planned` |
-| **UAS Tier 1** | Seluruh fondasi Tier 1 | [Evaluasi Tier 1](file:///c:/Engineering%20Academy/assessments/tier-1-assessment.md) & [Proyek Tier 1](file:///c:/Engineering%20Academy/projects/tier-1-foundations-cli-and-layout.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
+| **UAS Tier 1** | Seluruh fondasi Tier 1 | [Evaluasi Tier 1](../../assessments/tier-1-assessment.md) & [Proyek Tier 1](../../projects/tier-1-foundations-cli-and-layout.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 4** | Modul 11–14 (`devops-shell-data-automation`, `cs-math`, `cs-architecture`, `cs-big-o`) | PG + Essay + Parser Log CLI & Benchmark Big-O | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 5** | Modul 15–17 (`cs-linear`, `cs-hash-tables`, `cs-trees`) | PG + Essay + Mesin Autocomplete (Trie) & Custom Hash Map | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 6** | Modul 18–20 (`cs-algorithms`, `cs-os-concurrency`, `cs-networking`) | PG + Essay + Simulasi Worker Queue Konkuren & Mini HTTP Client | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 7** | Modul 21–24 (`db-sql-design`, `db-indexing`, `db-acid`, `db-nosql-migrations`) | PG + Essay + Skema Buku Besar ACID + Rencana Migrasi | `-` | `-` | `-` | `-` | `Planned` |
-| **UAS Tier 2** | Seluruh CS Core & Database Tier 2 | [Evaluasi Tier 2](file:///c:/Engineering%20Academy/assessments/tier-2-assessment.md) & [Proyek Tier 2](file:///c:/Engineering%20Academy/projects/tier-2-cs-storage-and-query-engine.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
+| **UAS Tier 2** | Seluruh CS Core & Database Tier 2 | [Evaluasi Tier 2](../../assessments/tier-2-assessment.md) & [Proyek Tier 2](../../projects/tier-2-cs-storage-and-query-engine.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 8** | Modul 25–27 (`fe-react`, `fe-a11y`, `be-rest-api`) | PG + Essay + UI React Aksesibel + REST API Berlapis | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 9** | Modul 28–30 (`be-auth`, `be-caching`, `be-realtime-webhooks`) | PG + Essay + Layanan Auth + Rate Limiter + Webhook HMAC Receiver | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 10** | Modul 31–34 (`sec-threat-modeling`, `sec-owasp`, `testing-e2e`, `arch-ddd`) | PG + Essay + Audit OWASP + Refactor Modul ke Hexagonal/DDD | `-` | `-` | `-` | `-` | `Planned` |
-| **UAS Tier 3** | Seluruh Full-Stack, Security & DDD Tier 3 | [Evaluasi Tier 3](file:///c:/Engineering%20Academy/assessments/tier-3-assessment.md) & [Proyek Tier 3](file:///c:/Engineering%20Academy/projects/tier-3-modular-monolith-saas-api.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
+| **UAS Tier 3** | Seluruh Full-Stack, Security & DDD Tier 3 | [Evaluasi Tier 3](../../assessments/tier-3-assessment.md) & [Proyek Tier 3](../../projects/tier-3-modular-monolith-saas-api.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 11** | Modul 35–37 (`cs-distributed`, `arch-event-driven`, `arch-api-contracts-ai`) | PG + Essay + Spesifikasi OpenAPI + Transactional Outbox / Port AI + Eval | `-` | `-` | `-` | `-` | `Planned` |
 | **Mini-Project 12** | Modul 38–40 (`devops-containers`, `sec-incident`, `prod-sre-chaos`) | PG + Essay + Pipeline Docker + Nginx + Simulasi Insiden & Runbook SRE | `-` | `-` | `-` | `-` | `Planned` |
-| **UAS Tier 4** | Seluruh Distributed, AI Systems & SRE Tier 4 | [Evaluasi Tier 4](file:///c:/Engineering%20Academy/assessments/tier-4-assessment.md) & [Proyek Tier 4](file:///c:/Engineering%20Academy/projects/tier-4-distributed-resilient-architecture.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
+| **UAS Tier 4** | Seluruh Distributed, AI Systems & SRE Tier 4 | [Evaluasi Tier 4](../../assessments/tier-4-assessment.md) & [Proyek Tier 4](../../projects/tier-4-distributed-resilient-architecture.md) (PG + Essay + Capstone) | `-` | `-` | `-` | `-` | `Planned` |
 
 ---
 

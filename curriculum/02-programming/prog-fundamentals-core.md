@@ -1,8 +1,8 @@
 # Dasar Pemrograman: Variabel, Looping, Fungsi & Syntax Bersih (`prog-fundamentals-core`)
 
 - **ID Topik:** `prog-fundamentals-core` | **Domain:** `02-programming` | **Tier:** Foundational (Tier 1)
-- **Prasyarat:** Disarankan paham [Cara Berpikir Sistematis](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-systematic-thinking.md) (dan baca [Tier 0 Mulai dari Nol](file:///c:/Engineering%20Academy/docs/onboarding/start-here-zero-to-one.md) jika baru pertama kali menyentuh kode)
-- **Latihan Terkait:** [01-js-basics.js](file:///c:/Engineering%20Academy/exercises/starter/tier-1/01-js-basics.js) & [03-python-basics.py](file:///c:/Engineering%20Academy/exercises/starter/tier-1/03-python-basics.py)
+- **Prasyarat:** Disarankan paham [Cara Berpikir Sistematis](prog-systematic-thinking.md) (dan baca [Tier 0 Mulai dari Nol](../../docs/onboarding/start-here-zero-to-one.md) jika baru pertama kali menyentuh kode)
+- **Latihan Terkait:** [01-js-basics.js](../../exercises/starter/tier-1/01-js-basics.js) & [03-python-basics.py](../../exercises/starter/tier-1/03-python-basics.py)
 
 ---
 

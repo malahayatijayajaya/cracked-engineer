@@ -7,6 +7,6 @@
 
 | Order | Module | Tier | Anchor |
 | :--- | :--- | :--- | :--- |
-| 1 | [Linux, Command Line, Git & GitHub Workflows](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-linux-cli-git.md) | Foundational | Process/network/log CLI diagnostics, clean Git branching |
-| 2 | [Shell Scripting, Data Formats (`JSON`/`YAML`/`CSV`) & Regex](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-shell-data-automation.md) | Core | Pipes, exit codes, `.env`, structured parsing, ReDoS safety |
-| 3 | [Docker, Nginx, CI/CD, Cloud, IaC & Observability](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-containers-cicd-iac-cloud.md) | Intermediate | Multi-stage containers, Nginx TLS/proxy, [ADR-006](file:///c:/Engineering%20Academy/docs/decisions/ADR-006-deployment-single-node-containers-vs-kubernetes.md), OpenTelemetry |
+| 1 | [Linux, Command Line, Git & GitHub Workflows](devops-linux-cli-git.md) | Foundational | Process/network/log CLI diagnostics, clean Git branching |
+| 2 | [Shell Scripting, Data Formats (`JSON`/`YAML`/`CSV`) & Regex](devops-shell-data-automation.md) | Core | Pipes, exit codes, `.env`, structured parsing, ReDoS safety |
+| 3 | [Docker, Nginx, CI/CD, Cloud, IaC & Observability](devops-containers-cicd-iac-cloud.md) | Intermediate | Multi-stage containers, Nginx TLS/proxy, [ADR-006](../../docs/decisions/ADR-006-deployment-single-node-containers-vs-kubernetes.md), OpenTelemetry |

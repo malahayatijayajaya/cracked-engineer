@@ -2,7 +2,7 @@
 
 - **ID Topik:** `fe-html-css-layout` | **Domain:** `04-frontend-engineering` | **Tier:** Foundational (Tier 1)
 - **Prasyarat:** Tidak ada (Pintu masuk wajib sebelum DOM & React)
-- **Latihan Terkait:** [02-html-css-card.html](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.html) & [02-html-css-card.css](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.css)
+- **Latihan Terkait:** [02-html-css-card.html](../../exercises/starter/tier-1/02-html-css-card.html) & [02-html-css-card.css](../../exercises/starter/tier-1/02-html-css-card.css)
 
 ---
 

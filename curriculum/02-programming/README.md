@@ -8,9 +8,9 @@
 
 | Order | Module | Tier | Core Languages |
 | :--- | :--- | :--- | :--- |
-| 0 | [Systematic Thinking, Problem Decomposition & Debugging](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-systematic-thinking.md) | Foundational | Language-Agnostic -> Python & JS |
-| 1 | [Programming Core (Variables, Control Flow, Functions, Scope)](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-fundamentals-core.md) | Foundational | Python & JavaScript |
-| 2 | [Prompt Engineering & Critical AI-Assisted Engineering](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-ai-assisted-engineering.md) | Foundational | Python & JavaScript + AI |
-| 3 | [Error Handling, Modules, OOP & Functional Programming](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-oop-fp-modules.md) | Core | Python & JS/TS |
-| 4 | [Built-in Data Structures & Debugging](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-language-data-structures.md) | Core | Python & JS/TS |
-| 5 | [Asynchronous Programming, Promises, Async/Await & Event Loop](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-async-concurrency-patterns.md) | Core | JavaScript & Python |
+| 0 | [Systematic Thinking, Problem Decomposition & Debugging](prog-systematic-thinking.md) | Foundational | Language-Agnostic -> Python & JS |
+| 1 | [Programming Core (Variables, Control Flow, Functions, Scope)](prog-fundamentals-core.md) | Foundational | Python & JavaScript |
+| 2 | [Prompt Engineering & Critical AI-Assisted Engineering](prog-ai-assisted-engineering.md) | Foundational | Python & JavaScript + AI |
+| 3 | [Error Handling, Modules, OOP & Functional Programming](prog-oop-fp-modules.md) | Core | Python & JS/TS |
+| 4 | [Built-in Data Structures & Debugging](prog-language-data-structures.md) | Core | Python & JS/TS |
+| 5 | [Asynchronous Programming, Promises, Async/Await & Event Loop](prog-async-concurrency-patterns.md) | Core | JavaScript & Python |

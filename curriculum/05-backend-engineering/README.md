@@ -7,7 +7,7 @@
 
 | Order | Module | Tier | Architectural Links |
 | :--- | :--- | :--- | :--- |
-| 1 | [HTTP, REST API Design & Layered Server Architecture](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-http-rest-api-architecture.md) | Core | `cs-networking-fundamentals`, `db-relational-sql-design` |
-| 2 | [Authentication, Authorization, Validation & Error Handling](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-auth-validation-error-handling.md) | Intermediate | `ADR-001`, `sec-appsec-owasp-db-secrets` |
-| 3 | [Caching, Background Jobs, Rate Limiting & Backend Testing](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-caching-jobs-rate-limiting.md) | Intermediate | `cs-data-structures-hash-tables`, `db-indexing-and-query-optimization` |
-| 4 | [Real-Time Communication (`WebSockets`/`SSE`), Webhooks & API Protocols](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-realtime-webhooks-api-protocols.md) | Intermediate | `prog-async-concurrency-patterns`, HMAC security, REST vs GraphQL vs gRPC |
+| 1 | [HTTP, REST API Design & Layered Server Architecture](be-http-rest-api-architecture.md) | Core | `cs-networking-fundamentals`, `db-relational-sql-design` |
+| 2 | [Authentication, Authorization, Validation & Error Handling](be-auth-validation-error-handling.md) | Intermediate | `ADR-001`, `sec-appsec-owasp-db-secrets` |
+| 3 | [Caching, Background Jobs, Rate Limiting & Backend Testing](be-caching-jobs-rate-limiting.md) | Intermediate | `cs-data-structures-hash-tables`, `db-indexing-and-query-optimization` |
+| 4 | [Real-Time Communication (`WebSockets`/`SSE`), Webhooks & API Protocols](be-realtime-webhooks-api-protocols.md) | Intermediate | `prog-async-concurrency-patterns`, HMAC security, REST vs GraphQL vs gRPC |

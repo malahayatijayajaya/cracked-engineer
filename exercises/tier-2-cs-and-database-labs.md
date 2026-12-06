@@ -1,6 +1,7 @@
 # Tier 2 Labs — Algoritma CS & Internal PostgreSQL
 
 - **Target Modul:** `devops-shell-data-automation`, `cs-math-discrete-probability`, `cs-architecture-memory-basics`, `cs-algorithm-analysis-big-o`, `cs-data-structures-linear`, `cs-data-structures-hash-tables`, `cs-recursion-and-trees`, `cs-algorithms-sorting-graphs-dp`, `cs-os-processes-concurrency`, `db-relational-sql-design`, `db-indexing-and-query-optimization`, `db-transactions-acid-postgresql`, `db-nosql-search-migrations`
+- **File Starter Siap Jalan:** [01-ring-buffer.js](starter/tier-2/01-ring-buffer.js) (`node --test exercises/starter/tier-2/01-ring-buffer.test.js`)
 
 ---
 
@@ -8,7 +9,8 @@
 - **Tugas:** Buat skrip CLI kecil yang membaca log/CSV transaksi, menyaring baris error dengan Regex sederhana tanpa *nested quantifier* (anti-ReDoS), lalu mengeluarkan ringkasan `JSON` valid dengan *exit code* `0` jika sukses dan `1` jika file tidak ditemukan.
 
 ## Lab 2.1 — Ring Buffer & Linear-Probing Hash Table dari Nol (`Stage C`)
-- **Tugas:** Bangun `RingQueue(kapasitas)` dan `LinearHashTable` (mendukung `set`, `get`, penanda *tombstone* saat hapus, serta pembesaran ukuran di load factor `> 0.65`) di Python atau JS tanpa memakai `Map`/`dict` untuk penyimpanan inti.
+- **Starter Terpandu:** Lengkapi `enqueue()` dan `dequeue()` pada [01-ring-buffer.js](starter/tier-2/01-ring-buffer.js) hingga seluruh kasus uji di [01-ring-buffer.test.js](starter/tier-2/01-ring-buffer.test.js) lulus (`PASS`).
+- **Tugas Lanjutan:** Bangun `LinearHashTable` (mendukung `set`, `get`, penanda *tombstone* saat hapus, serta pembesaran ukuran di load factor `> 0.65`) di Python atau JS tanpa memakai `Map`/`dict` untuk penyimpanan inti.
 - **Verifikasi:** Jalankan tes acak membandingkan seluruh operasi terhadap `Map`/`dict` bawaan.
 
 ## Lab 2.2 — Binary Search Monotonik & Kahn DAG Sort (`Stage C -> D`)

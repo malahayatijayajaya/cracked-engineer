@@ -24,22 +24,22 @@ Kamu cukup menyiapkan 3 alat dasar:
 3. **Terminal (PowerShell / Command Prompt / Terminal):** Layar teks tempat kita memberi perintah langsung ke komputer tanpa klik mouse.
 
 ### Cek Alat di Komputer Kamu Sekarang
-Buka Terminal di folder `c:\Engineering Academy`, lalu ketik:
+Buka Terminal di folder hasil `git clone` repositori ini, lalu ketik:
 
 ```bash
 node --version
 git --version
 ```
 
-- Jika muncul angka versi (contoh `v24.20.0` dan `2.56.0`), artinya **JavaScript (Node.js) dan Git sudah siap dipakai!**
-- Untuk **Python**, kamu bisa mencoba latihan awal langsung di browser lewat runner `codetrain`, atau menginstal Python 3 dari `python.org` kapan saja saat siap.
+- Jika muncul angka versi Node.js (`v22+` disarankan) dan Git, artinya **JavaScript (Node.js) dan Git sudah siap dipakai!**
+- Untuk **Python**, instal Python 3 dari [python.org](https://www.python.org/downloads/) atau gunakan editor Python online (seperti Pyodide REPL / Python Sandbox di browser) jika belum memasangnya secara lokal.
 
 ---
 
 ## 3. Eksperimen Pertama Kamu (5 Menit Langsung Jadi)
 
 1. **Coba HTML & CSS di Browser:**
-   Buka file [02-html-css-card.html](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.html) di browser (klik dua kali dari File Explorer atau seret ke Chrome). Ubah satu kata di file itu, simpan (`Ctrl+S`), lalu tekan `Refresh` (`F5`)—kamu baru saja membangun tampilan web!
+   Buka file [02-html-css-card.html](../../exercises/starter/tier-1/02-html-css-card.html) di browser (klik dua kali dari File Explorer atau seret ke Chrome). Ubah satu kata di file itu, simpan (`Ctrl+S`), lalu tekan `Refresh` (`F5`)—kamu baru saja membangun tampilan web!
 2. **Coba Menjalankan Tes Kode Pertama (`node --test`):**
    Di terminal, jalankan:
    ```bash
@@ -70,4 +70,4 @@ git --version
 
 1. **Tulis Kode Sendiri:** Jangan sekadar membaca. Membaca kode tanpa menulis sendiri sama seperti membaca buku berenang tanpa menyentuh air.
 2. **Error Itu Sahabat, Bukan Tanda Gagal:** Pesan error merah justru memberi tahu *di baris mana* masalahnya terjadi.
-3. **Pahami Kenapa, Baru Hafal Cara:** Lanjut ke modul berikutnya di [curriculum-overview.md](file:///c:/Engineering%20Academy/docs/curriculum/curriculum-overview.md) jika kamu sudah bisa menjelaskan konsepnya dengan bahasamu sendiri.
+3. **Pahami Kenapa, Baru Hafal Cara:** Lanjut ke modul berikutnya di [curriculum-overview.md](../curriculum/curriculum-overview.md) jika kamu sudah bisa menjelaskan konsepnya dengan bahasamu sendiri.

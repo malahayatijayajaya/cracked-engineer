@@ -1,7 +1,7 @@
 """
 Tier 1 Guided Starter — Python Dasar
 Jalankan di terminal (jika Python 3 terpasang): python exercises/starter/tier-1/03-python-basics.py
-Atau tempelkan ke runner Pyodide / codetrain di browser.
+Jika belum memasang Python lokal, salin dan uji isinya di REPL Pyodide / Python online di browser.
 """
 
 

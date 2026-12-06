@@ -1,6 +1,6 @@
 # Jalur Belajar (*Learning Tracks*), Peran IT, Bahasa & Jembatan Matematika
 
-Dokumen ini memetakan pilihan jalur belajar saat pertama kali memulai Engineering Academy—**tanpa mengubah urutan `40` node inti** di [graph.json](file:///c:/Engineering%20Academy/knowledge-graph/graph.json). Seluruh jalur tetap memakai fondasi wajib (`prog-systematic-thinking`, `prog-fundamentals-core`) dan standar kelulusan **KKM `77 / 100`** ([learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md)).
+Dokumen ini memetakan pilihan jalur belajar saat pertama kali memulai Engineering Academy—**tanpa mengubah urutan `40` node inti** di [graph.json](../../knowledge-graph/graph.json). Seluruh jalur tetap memakai fondasi wajib (`prog-systematic-thinking`, `prog-fundamentals-core`) dan standar kelulusan **KKM `77 / 100`** ([learning-experience-design.md](../learning-methodology/learning-experience-design.md)).
 
 ---
 
@@ -18,7 +18,7 @@ Dokumen ini memetakan pilihan jalur belajar saat pertama kali memulai Engineerin
 
 Digunakan saat pelajar baru memilih jalur spesifik sesuai target kariernya. Modul di luar fokus ditandai *(Opsional / Di luar fokus saat ini)* di `my-learning/MEMORY.md`, sementara prasyarat fondasinya tetap wajib lulus `>= 77`.
 
-| Track Peran | Modul Inti di Kurikulum (`40` Node) | Sumber Eksternal Terkurasi ([source-registry.yaml](file:///c:/Engineering%20Academy/research/source-registry.yaml)) |
+| Track Peran | Modul Inti di Kurikulum (`40` Node) | Sumber Eksternal Terkurasi ([source-registry.yaml](../../research/source-registry.yaml)) |
 | :--- | :--- | :--- |
 | **Frontend Engineer** | `prog-*` (Tier 1), `fe-html-css-layout`, `fe-dom-browser-js`, `fe-react-nextjs-state`, `fe-a11y-perf-testing-security`, `testing-fundamentals-unit`, `be-http-rest-api-architecture` | `mdn-learning-area`, `mdn-curriculum`, `js-33-concepts`, `playwright-testing` |
 | **Backend Engineer** | `prog-*` (Tier 1), `cs-*` (Math, Big-O, Linear, Hash, Tree, OS, Net), `db-*` (semua), `be-*` (semua), `sec-appsec-*`, `arch-modular-monolith-ddd-patterns`, `testing-*` | `nodebestpractices`, `learn-postgresql`, `domain-driven-hexagon`, `system-design-primer` |

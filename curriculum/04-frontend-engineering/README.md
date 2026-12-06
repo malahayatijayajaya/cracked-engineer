@@ -8,7 +8,7 @@
 
 | Order | Module | Tier | Gate |
 | :--- | :--- | :--- | :--- |
-| 1 | [Semantic HTML5, CSS Box Model, Flexbox, Grid & Responsive Layout](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-html-css-layout.md) | Foundational | Entry point before JS DOM & React |
-| 2 | [Browser Runtime, DOM Tree, Events, Forms & Fetch](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-dom-browser-js.md) | Core | Unlocks React once tree/event mechanics are clear |
-| 3 | [React, Next.js, State Management & Data Fetching](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-react-nextjs-state.md) | Intermediate | Component composition, server/client boundaries |
-| 4 | [Accessibility (WCAG), Frontend Perf, Testing & XSS/CSP](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-a11y-perf-testing-security.md) | Intermediate | Production frontend quality & security |
+| 1 | [Semantic HTML5, CSS Box Model, Flexbox, Grid & Responsive Layout](fe-html-css-layout.md) | Foundational | Entry point before JS DOM & React |
+| 2 | [Browser Runtime, DOM Tree, Events, Forms & Fetch](fe-dom-browser-js.md) | Core | Unlocks React once tree/event mechanics are clear |
+| 3 | [React, Next.js, State Management & Data Fetching](fe-react-nextjs-state.md) | Intermediate | Component composition, server/client boundaries |
+| 4 | [Accessibility (WCAG), Frontend Perf, Testing & XSS/CSP](fe-a11y-perf-testing-security.md) | Intermediate | Production frontend quality & security |

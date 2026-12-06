@@ -22,91 +22,91 @@
 
 ## 2. Peta Kurikulum Lengkap (Centang `[x]` Setelah Lulus Stage A–E)
 
-> **Aturan Centang:** Sebuah modul dicentang `[x]` hanya jika sudah melewati **Stage A (Paham), B–C (Implementasi & Test Hijau), D (Analisis Edge Case/Trade-off)**, dan **Nilai Rapor** di [COMPETENCY-SCORECARD.md](file:///c:/Engineering%20Academy/assessments/README.md) *(saat menyalin ke `my-learning/MEMORY.md`, arahkan link ini ke `my-learning/COMPETENCY-SCORECARD.md`)* minimal **`77 / 100`** (tanpa metrik `M1–M5` di bawah `3.5` atau komponen di bawah `70`). Skor di bawah `77` wajib menuntaskan **Remedial Cerdas** terlebih dahulu. Untuk *Jalur Fokus Topik Tertentu*, tandai modul yang sengaja dilewati dengan catatan *(Opsional / Di luar fokus saat ini)* sambil tetap menyelesaikan prasyarat fondasi wajibnya.
+> **Aturan Centang:** Sebuah modul dicentang `[x]` hanya jika sudah melewati **Stage A (Paham), B–C (Implementasi & Test Hijau), D (Analisis Edge Case/Trade-off)**, dan **Nilai Rapor** di [COMPETENCY-SCORECARD.md](../../assessments/README.md) *(saat menyalin ke `my-learning/MEMORY.md`, ubah prefix link `../../` menjadi `../` dan arahkan link rapor ini ke `./COMPETENCY-SCORECARD.md`)* minimal **`77 / 100`** (tanpa metrik `M1–M5` di bawah `3.5` atau komponen di bawah `70`). Skor di bawah `77` wajib menuntaskan **Remedial Cerdas** terlebih dahulu. Untuk *Jalur Fokus Topik Tertentu*, tandai modul yang sengaja dilewati dengan catatan *(Opsional / Di luar fokus saat ini)* sambil tetap menyelesaikan prasyarat fondasi wajibnya.
 
 ### Tier 0 — Pemanasan (Zero-IT Onboarding)
-- [ ] **0.1 Orientasi Komputer, Web & Kamus Istilah:** [start-here-zero-to-one.md](file:///c:/Engineering%20Academy/docs/onboarding/start-here-zero-to-one.md)
-- [ ] **0.2 Cek Alat & Eksperimen Awal:** Jalankan tes pemanasan [01-js-basics.test.js](file:///c:/Engineering%20Academy/exercises/starter/tier-1/01-js-basics.test.js) & buka [02-html-css-card.html](file:///c:/Engineering%20Academy/exercises/starter/tier-1/02-html-css-card.html)
+- [ ] **0.1 Orientasi Komputer, Web & Kamus Istilah:** [start-here-zero-to-one.md](../../docs/onboarding/start-here-zero-to-one.md)
+- [ ] **0.2 Cek Alat & Eksperimen Awal:** Jalankan tes pemanasan [01-js-basics.test.js](../../exercises/starter/tier-1/01-js-basics.test.js) & buka [02-html-css-card.html](../../exercises/starter/tier-1/02-html-css-card.html)
 
 ---
 
 ### Tier 1 — Fondasi Engineering & Berpikir Sistematis (`10` Modul + `3` Mini-Project + `1` Ujian Tier)
 *Target: Berpikir sistematis, berkolaborasi dengan AI tanpa kehilangan nalar, menulis kode JS & Python teruji, membuat web HTML/CSS/DOM tanpa framework, serta memakai Git & CLI dasar.*
 
-- [ ] **1. `prog-systematic-thinking`** — [Cara Berpikir Sistematis, Dekomposisi & Debugging](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-systematic-thinking.md) | *Prasyarat: `-`*
-- [ ] **2. `prog-fundamentals-core`** — [Variabel, Tipe Data, Percabangan, Loop, Fungsi & Scope](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-fundamentals-core.md) | *Prasyarat: `-`*
-- [ ] **3. `prog-ai-assisted-engineering`** — [Prompting Efektif & Engineering dengan AI Bernalar Kritis](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-ai-assisted-engineering.md) | *Prasyarat: `prog-systematic-thinking`*
+- [ ] **1. `prog-systematic-thinking`** — [Cara Berpikir Sistematis, Dekomposisi & Debugging](../../curriculum/02-programming/prog-systematic-thinking.md) | *Prasyarat: `-`*
+- [ ] **2. `prog-fundamentals-core`** — [Variabel, Tipe Data, Percabangan, Loop, Fungsi & Scope](../../curriculum/02-programming/prog-fundamentals-core.md) | *Prasyarat: `-`*
+- [ ] **3. `prog-ai-assisted-engineering`** — [Prompting Efektif & Engineering dengan AI Bernalar Kritis](../../curriculum/02-programming/prog-ai-assisted-engineering.md) | *Prasyarat: `prog-systematic-thinking`*
 - [ ] **Mini-Project 1:** Aplikasi CLI Dasar (Kalkulator / Konverter) + Rencana IPO & Unit Test *(gabungan Modul 1–3)*
-- [ ] **4. `devops-linux-cli-git`** — [Linux, Terminal/CLI, Git & Alur Kerja GitHub](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-linux-cli-git.md) | *Prasyarat: `-`*
-- [ ] **5. `prog-oop-fp-modules`** — [Error Handling, Modul, OOP & Pemrograman Fungsional](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-oop-fp-modules.md) | *Prasyarat: `prog-fundamentals-core`*
-- [ ] **6. `prog-language-data-structures`** — [Struktur Data Bawaan (Array, Map, Set, Dict) & Debugging](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-language-data-structures.md) | *Prasyarat: `prog-fundamentals-core`*
+- [ ] **4. `devops-linux-cli-git`** — [Linux, Terminal/CLI, Git & Alur Kerja GitHub](../../curriculum/09-devops/devops-linux-cli-git.md) | *Prasyarat: `-`*
+- [ ] **5. `prog-oop-fp-modules`** — [Error Handling, Modul, OOP & Pemrograman Fungsional](../../curriculum/02-programming/prog-oop-fp-modules.md) | *Prasyarat: `prog-fundamentals-core`*
+- [ ] **6. `prog-language-data-structures`** — [Struktur Data Bawaan (Array, Map, Set, Dict) & Debugging](../../curriculum/02-programming/prog-language-data-structures.md) | *Prasyarat: `prog-fundamentals-core`*
 - [ ] **Mini-Project 2:** CLI Pengelola Data Modular + Git Branch & Commit Rapi *(gabungan Modul 4–6)*
-- [ ] **7. `prog-async-concurrency-patterns`** — [Pemrograman Asinkron, Promise, Async/Await & Event Loop](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-async-concurrency-patterns.md) | *Prasyarat: `prog-oop-fp-modules`*
-- [ ] **8. `fe-html-css-layout`** — [HTML5 Semantik, CSS Box Model, Flexbox, Grid & Responsif](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-html-css-layout.md) | *Prasyarat: `-`*
-- [ ] **9. `fe-dom-browser-js`** — [Browser Runtime, DOM Tree, Event, Form & Web Fetch API](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-dom-browser-js.md) | *Prasyarat: `fe-html-css-layout`, `prog-oop-fp-modules`*
-- [ ] **10. `testing-fundamentals-unit`** — [Dasar Pengujian & Unit Testing Otomatis](file:///c:/Engineering%20Academy/curriculum/08-testing/testing-fundamentals-unit.md) | *Prasyarat: `prog-oop-fp-modules`, `devops-linux-cli-git`*
+- [ ] **7. `prog-async-concurrency-patterns`** — [Pemrograman Asinkron, Promise, Async/Await & Event Loop](../../curriculum/02-programming/prog-async-concurrency-patterns.md) | *Prasyarat: `prog-oop-fp-modules`*
+- [ ] **8. `fe-html-css-layout`** — [HTML5 Semantik, CSS Box Model, Flexbox, Grid & Responsif](../../curriculum/04-frontend-engineering/fe-html-css-layout.md) | *Prasyarat: `-`*
+- [ ] **9. `fe-dom-browser-js`** — [Browser Runtime, DOM Tree, Event, Form & Web Fetch API](../../curriculum/04-frontend-engineering/fe-dom-browser-js.md) | *Prasyarat: `fe-html-css-layout`, `prog-oop-fp-modules`*
+- [ ] **10. `testing-fundamentals-unit`** — [Dasar Pengujian & Unit Testing Otomatis](../../curriculum/08-testing/testing-fundamentals-unit.md) | *Prasyarat: `prog-oop-fp-modules`, `devops-linux-cli-git`*
 - [ ] **Mini-Project 3:** Web Interaktif Tanpa Framework + Fetch Async & Unit Test *(gabungan Modul 7–10)*
-- [ ] **Ujian & Capstone Tier 1:** [Evaluasi Tier 1](file:///c:/Engineering%20Academy/assessments/tier-1-assessment.md) + [Proyek CLI Task Tracker & Web Viewer](file:///c:/Engineering%20Academy/projects/tier-1-foundations-cli-and-layout.md)
+- [ ] **Ujian & Capstone Tier 1:** [Evaluasi Tier 1](../../assessments/tier-1-assessment.md) + [Proyek CLI Task Tracker & Web Viewer](../../projects/tier-1-foundations-cli-and-layout.md)
 
 ---
 
 ### Tier 2 — Inti Computer Science, CLI Automation & Database (`14` Modul + `4` Mini-Project + `1` Ujian Tier)
 *Target: Menguasai Big-O, struktur data & algoritma inti, otomasi shell/data, cara kerja memori/OS/jaringan, serta desain SQL, Index B-Tree, NoSQL/Redis, dan transaksi ACID PostgreSQL.*
 
-- [ ] **11. `devops-shell-data-automation`** — [Shell Scripting, Format Data (`JSON`/`YAML`/`CSV`) & Regex](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-shell-data-automation.md) | *Prasyarat: `devops-linux-cli-git`, `prog-fundamentals-core`*
-- [ ] **12. `cs-math-discrete-probability`** — [Matematika CS (Logika Diskrit, Kombinatorika, Probabilitas)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-math-discrete-probability.md) | *Prasyarat: `prog-fundamentals-core`*
-- [ ] **13. `cs-architecture-memory-basics`** — [Arsitektur Komputer, Memori, Cache, Bitwise & Encoding](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-architecture-memory-basics.md) | *Prasyarat: `prog-fundamentals-core`*
-- [ ] **14. `cs-algorithm-analysis-big-o`** — [Analisis Algoritma & Kompleksitas Asimtotik (Big-O)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-algorithm-analysis-big-o.md) | *Prasyarat: `prog-fundamentals-core`, `cs-math-discrete-probability`*
+- [ ] **11. `devops-shell-data-automation`** — [Shell Scripting, Format Data (`JSON`/`YAML`/`CSV`) & Regex](../../curriculum/09-devops/devops-shell-data-automation.md) | *Prasyarat: `devops-linux-cli-git`, `prog-fundamentals-core`*
+- [ ] **12. `cs-math-discrete-probability`** — [Matematika CS (Logika Diskrit, Kombinatorika, Probabilitas)](../../curriculum/01-computer-science/cs-math-discrete-probability.md) | *Prasyarat: `prog-fundamentals-core`*
+- [ ] **13. `cs-architecture-memory-basics`** — [Arsitektur Komputer, Memori, Cache, Bitwise & Encoding](../../curriculum/01-computer-science/cs-architecture-memory-basics.md) | *Prasyarat: `prog-fundamentals-core`*
+- [ ] **14. `cs-algorithm-analysis-big-o`** — [Analisis Algoritma & Kompleksitas Asimtotik (Big-O)](../../curriculum/01-computer-science/cs-algorithm-analysis-big-o.md) | *Prasyarat: `prog-fundamentals-core`, `cs-math-discrete-probability`*
 - [ ] **Mini-Project 4:** Parser Log CLI & Benchmark Big-O *(gabungan Modul 11–14)*
-- [ ] **15. `cs-data-structures-linear`** — [Struktur Data Linear (Array, Linked List, Stack, Queue)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-data-structures-linear.md) | *Prasyarat: `prog-language-data-structures`, `cs-architecture-memory-basics`, `cs-algorithm-analysis-big-o`*
-- [ ] **16. `cs-data-structures-hash-tables`** — [Hash Tables & Resolusi Tabrakan (*Collision Resolution*)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-data-structures-hash-tables.md) | *Prasyarat: `cs-data-structures-linear`*
-- [ ] **17. `cs-recursion-and-trees`** — [Rekursi, Binary Search, Tree, BST, Heap & Trie](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-recursion-and-trees.md) | *Prasyarat: `cs-data-structures-linear`*
+- [ ] **15. `cs-data-structures-linear`** — [Struktur Data Linear (Array, Linked List, Stack, Queue)](../../curriculum/01-computer-science/cs-data-structures-linear.md) | *Prasyarat: `prog-language-data-structures`, `cs-architecture-memory-basics`, `cs-algorithm-analysis-big-o`*
+- [ ] **16. `cs-data-structures-hash-tables`** — [Hash Tables & Resolusi Tabrakan (*Collision Resolution*)](../../curriculum/01-computer-science/cs-data-structures-hash-tables.md) | *Prasyarat: `cs-data-structures-linear`*
+- [ ] **17. `cs-recursion-and-trees`** — [Rekursi, Binary Search, Tree, BST, Heap & Trie](../../curriculum/01-computer-science/cs-recursion-and-trees.md) | *Prasyarat: `cs-data-structures-linear`*
 - [ ] **Mini-Project 5:** Mesin Autocomplete (Trie) & Custom Hash Map *(gabungan Modul 15–17)*
-- [ ] **18. `cs-algorithms-sorting-graphs-dp`** — [Sorting, Graph (BFS/DFS), Dynamic Programming & NP-Completeness](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-algorithms-sorting-graphs-dp.md) | *Prasyarat: `cs-recursion-and-trees`, `cs-data-structures-hash-tables`*
-- [ ] **19. `cs-os-processes-concurrency`** — [Sistem Operasi, Proses, Thread, Lock & Concurrency](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-os-processes-concurrency.md) | *Prasyarat: `cs-architecture-memory-basics`, `cs-data-structures-linear`*
-- [ ] **20. `cs-networking-fundamentals`** — [Jaringan Komputer (TCP/IP, DNS, HTTP, Dasar TLS)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-networking-fundamentals.md) | *Prasyarat: `cs-os-processes-concurrency`*
+- [ ] **18. `cs-algorithms-sorting-graphs-dp`** — [Sorting, Graph (BFS/DFS), Dynamic Programming & NP-Completeness](../../curriculum/01-computer-science/cs-algorithms-sorting-graphs-dp.md) | *Prasyarat: `cs-recursion-and-trees`, `cs-data-structures-hash-tables`*
+- [ ] **19. `cs-os-processes-concurrency`** — [Sistem Operasi, Proses, Thread, Lock & Concurrency](../../curriculum/01-computer-science/cs-os-processes-concurrency.md) | *Prasyarat: `cs-architecture-memory-basics`, `cs-data-structures-linear`*
+- [ ] **20. `cs-networking-fundamentals`** — [Jaringan Komputer (TCP/IP, DNS, HTTP, Dasar TLS)](../../curriculum/01-computer-science/cs-networking-fundamentals.md) | *Prasyarat: `cs-os-processes-concurrency`*
 - [ ] **Mini-Project 6:** Simulasi Worker Queue Konkuren & Mini HTTP Client *(gabungan Modul 18–20)*
-- [ ] **21. `db-relational-sql-design`** — [Model Relasional, SQL, Normalisasi & Desain Database](file:///c:/Engineering%20Academy/curriculum/03-database-engineering/db-relational-sql-design.md) | *Prasyarat: `prog-language-data-structures`*
-- [ ] **22. `db-indexing-and-query-optimization`** — [B-Tree/Hash Index, Query Plan (`EXPLAIN`) & Tuning Performa](file:///c:/Engineering%20Academy/curriculum/03-database-engineering/db-indexing-and-query-optimization.md) | *Prasyarat: `db-relational-sql-design`, `cs-recursion-and-trees`, `cs-data-structures-hash-tables`*
-- [ ] **23. `db-transactions-acid-postgresql`** — [Transaksi, ACID, Isolation Level, PostgreSQL & Backup](file:///c:/Engineering%20Academy/curriculum/03-database-engineering/db-transactions-acid-postgresql.md) | *Prasyarat: `db-indexing-and-query-optimization`, `cs-os-processes-concurrency`*
-- [ ] **24. `db-nosql-search-migrations`** — [NoSQL, Redis, Full-Text Search & Migrasi Zero-Downtime](file:///c:/Engineering%20Academy/curriculum/03-database-engineering/db-nosql-search-migrations.md) | *Prasyarat: `db-relational-sql-design`*
+- [ ] **21. `db-relational-sql-design`** — [Model Relasional, SQL, Normalisasi & Desain Database](../../curriculum/03-database-engineering/db-relational-sql-design.md) | *Prasyarat: `prog-language-data-structures`*
+- [ ] **22. `db-indexing-and-query-optimization`** — [B-Tree/Hash Index, Query Plan (`EXPLAIN`) & Tuning Performa](../../curriculum/03-database-engineering/db-indexing-and-query-optimization.md) | *Prasyarat: `db-relational-sql-design`, `cs-recursion-and-trees`, `cs-data-structures-hash-tables`*
+- [ ] **23. `db-transactions-acid-postgresql`** — [Transaksi, ACID, Isolation Level, PostgreSQL & Backup](../../curriculum/03-database-engineering/db-transactions-acid-postgresql.md) | *Prasyarat: `db-indexing-and-query-optimization`, `cs-os-processes-concurrency`*
+- [ ] **24. `db-nosql-search-migrations`** — [NoSQL, Redis, Full-Text Search & Migrasi Zero-Downtime](../../curriculum/03-database-engineering/db-nosql-search-migrations.md) | *Prasyarat: `db-relational-sql-design`*
 - [ ] **Mini-Project 7:** Skema Buku Besar ACID + Rencana Migrasi Expand-and-Contract *(gabungan Modul 21–24)*
-- [ ] **Ujian & Capstone Tier 2:** [Evaluasi Tier 2](file:///c:/Engineering%20Academy/assessments/tier-2-assessment.md) + [Proyek Custom LRU Engine & Buku Besar PostgreSQL](file:///c:/Engineering%20Academy/projects/tier-2-cs-storage-and-query-engine.md)
+- [ ] **Ujian & Capstone Tier 2:** [Evaluasi Tier 2](../../assessments/tier-2-assessment.md) + [Proyek Custom LRU Engine & Buku Besar PostgreSQL](../../projects/tier-2-cs-storage-and-query-engine.md)
 
 ---
 
 ### Tier 3 — Sistem Full-Stack, Protokol Modern, Kualitas & Keamanan (`10` Modul + `3` Mini-Project + `1` Ujian Tier)
 *Target: Membangun sistem Full-Stack aman & idempotent (React/Next.js + REST/SSE/Webhooks), tes DB nyata, pertahanan OWASP, dan arsitektur Modular Monolith DDD.*
 
-- [ ] **25. `fe-react-nextjs-state`** — [React, Next.js, State Management & Data Fetching](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-react-nextjs-state.md) | *Prasyarat: `fe-dom-browser-js`*
-- [ ] **26. `fe-a11y-perf-testing-security`** — [Aksesibilitas (WCAG), Performa Frontend, Testing & XSS/CSP](file:///c:/Engineering%20Academy/curriculum/04-frontend-engineering/fe-a11y-perf-testing-security.md) | *Prasyarat: `fe-react-nextjs-state`, `testing-fundamentals-unit`*
-- [ ] **27. `be-http-rest-api-architecture`** — [HTTP, Desain REST API, Routing/Service/Repository Berlapis](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-http-rest-api-architecture.md) | *Prasyarat: `prog-oop-fp-modules`, `cs-networking-fundamentals`, `db-relational-sql-design`*
+- [ ] **25. `fe-react-nextjs-state`** — [React, Next.js, State Management & Data Fetching](../../curriculum/04-frontend-engineering/fe-react-nextjs-state.md) | *Prasyarat: `fe-dom-browser-js`*
+- [ ] **26. `fe-a11y-perf-testing-security`** — [Aksesibilitas (WCAG), Performa Frontend, Testing & XSS/CSP](../../curriculum/04-frontend-engineering/fe-a11y-perf-testing-security.md) | *Prasyarat: `fe-react-nextjs-state`, `testing-fundamentals-unit`*
+- [ ] **27. `be-http-rest-api-architecture`** — [HTTP, Desain REST API, Routing/Service/Repository Berlapis](../../curriculum/05-backend-engineering/be-http-rest-api-architecture.md) | *Prasyarat: `prog-oop-fp-modules`, `cs-networking-fundamentals`, `db-relational-sql-design`*
 - [ ] **Mini-Project 8:** UI React Aksesibel + REST API Berlapis *(gabungan Modul 25–27)*
-- [ ] **28. `be-auth-validation-error-handling`** — [Autentikasi, Otorisasi, Sesi, Validasi & Error Handling](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-auth-validation-error-handling.md) | *Prasyarat: `be-http-rest-api-architecture`*
-- [ ] **29. `be-caching-jobs-rate-limiting`** — [Caching, Background Jobs, Rate Limiting & Backend Testing](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-caching-jobs-rate-limiting.md) | *Prasyarat: `be-auth-validation-error-handling`, `db-indexing-and-query-optimization`, `cs-data-structures-hash-tables`*
-- [ ] **30. `be-realtime-webhooks-api-protocols`** — [WebSockets, SSE, Webhooks Aman & REST/GraphQL/gRPC](file:///c:/Engineering%20Academy/curriculum/05-backend-engineering/be-realtime-webhooks-api-protocols.md) | *Prasyarat: `be-http-rest-api-architecture`, `prog-async-concurrency-patterns`*
+- [ ] **28. `be-auth-validation-error-handling`** — [Autentikasi, Otorisasi, Sesi, Validasi & Error Handling](../../curriculum/05-backend-engineering/be-auth-validation-error-handling.md) | *Prasyarat: `be-http-rest-api-architecture`*
+- [ ] **29. `be-caching-jobs-rate-limiting`** — [Caching, Background Jobs, Rate Limiting & Backend Testing](../../curriculum/05-backend-engineering/be-caching-jobs-rate-limiting.md) | *Prasyarat: `be-auth-validation-error-handling`, `db-indexing-and-query-optimization`, `cs-data-structures-hash-tables`*
+- [ ] **30. `be-realtime-webhooks-api-protocols`** — [WebSockets, SSE, Webhooks Aman & REST/GraphQL/gRPC](../../curriculum/05-backend-engineering/be-realtime-webhooks-api-protocols.md) | *Prasyarat: `be-http-rest-api-architecture`, `prog-async-concurrency-patterns`*
 - [ ] **Mini-Project 9:** Layanan Auth + Rate Limiter + Webhook HMAC Receiver *(gabungan Modul 28–30)*
-- [ ] **31. `sec-fundamentals-threat-modeling`** — [Dasar Keamanan, Kriptografi Praktis & Threat Modeling (STRIDE)](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-fundamentals-threat-modeling.md) | *Prasyarat: `cs-networking-fundamentals`*
-- [ ] **32. `sec-appsec-owasp-db-secrets`** — [OWASP AppSec, Keamanan Auth/DB, Secrets & Audit Dependensi](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-appsec-owasp-db-secrets.md) | *Prasyarat: `sec-fundamentals-threat-modeling`, `be-auth-validation-error-handling`, `db-transactions-acid-postgresql`*
-- [ ] **33. `testing-integration-e2e-perf-review`** — [Integration, API, DB, E2E, Load Testing & Code Review](file:///c:/Engineering%20Academy/curriculum/08-testing/testing-integration-e2e-perf-review.md) | *Prasyarat: `testing-fundamentals-unit`, `be-http-rest-api-architecture`*
-- [ ] **34. `arch-modular-monolith-ddd-patterns`** — [Modular Monolith, Hexagonal, DDD, SOLID & Design Patterns](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-modular-monolith-ddd-patterns.md) | *Prasyarat: `be-caching-jobs-rate-limiting`, `cs-algorithms-sorting-graphs-dp`*
+- [ ] **31. `sec-fundamentals-threat-modeling`** — [Dasar Keamanan, Kriptografi Praktis & Threat Modeling (STRIDE)](../../curriculum/07-security-engineering/sec-fundamentals-threat-modeling.md) | *Prasyarat: `cs-networking-fundamentals`*
+- [ ] **32. `sec-appsec-owasp-db-secrets`** — [OWASP AppSec, Keamanan Auth/DB, Secrets & Audit Dependensi](../../curriculum/07-security-engineering/sec-appsec-owasp-db-secrets.md) | *Prasyarat: `sec-fundamentals-threat-modeling`, `be-auth-validation-error-handling`, `db-transactions-acid-postgresql`*
+- [ ] **33. `testing-integration-e2e-perf-review`** — [Integration, API, DB, E2E, Load Testing & Code Review](../../curriculum/08-testing/testing-integration-e2e-perf-review.md) | *Prasyarat: `testing-fundamentals-unit`, `be-http-rest-api-architecture`*
+- [ ] **34. `arch-modular-monolith-ddd-patterns`** — [Modular Monolith, Hexagonal, DDD, SOLID & Design Patterns](../../curriculum/06-software-architecture/arch-modular-monolith-ddd-patterns.md) | *Prasyarat: `be-caching-jobs-rate-limiting`, `cs-algorithms-sorting-graphs-dp`*
 - [ ] **Mini-Project 10:** Audit OWASP + Refactor Modul ke Hexagonal/DDD *(gabungan Modul 31–34)*
-- [ ] **Ujian & Capstone Tier 3:** [Evaluasi Tier 3](file:///c:/Engineering%20Academy/assessments/tier-3-assessment.md) + [Proyek SaaS Modular Monolith Multi-Tenant](file:///c:/Engineering%20Academy/projects/tier-3-modular-monolith-saas-api.md)
+- [ ] **Ujian & Capstone Tier 3:** [Evaluasi Tier 3](../../assessments/tier-3-assessment.md) + [Proyek SaaS Modular Monolith Multi-Tenant](../../projects/tier-3-modular-monolith-saas-api.md)
 
 ---
 
 ### Tier 4 — Software Architect, Sistem AI & Produksi (`6` Modul + `2` Mini-Project + `1` Ujian Akhir)
 *Target: Merancang sistem terdistribusi tahan banting, kontrak OpenAPI, 12-Factor, arsitektur AI/RAG terukur, menulis ADR, container/CI-CD aman, serta menjaga SLO/Chaos produksi.*
 
-- [ ] **35. `cs-distributed-systems-fundamentals`** — [Sistem Terdistribusi (Konsensus, Replikasi, CAP/PACELC)](file:///c:/Engineering%20Academy/curriculum/01-computer-science/cs-distributed-systems-fundamentals.md) | *Prasyarat: `cs-networking-fundamentals`, `db-transactions-acid-postgresql`, `cs-algorithms-sorting-graphs-dp`*
-- [ ] **36. `arch-system-design-event-driven`** — [System Design, Arsitektur Event-Driven, Queue & Trade-Offs](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-system-design-event-driven.md) | *Prasyarat: `arch-modular-monolith-ddd-patterns`, `cs-distributed-systems-fundamentals`*
-- [ ] **37. `arch-api-contracts-and-ai-apps`** — [Kontrak OpenAPI, 12-Factor & Arsitektur Sistem AI/RAG Produksi](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-api-contracts-and-ai-apps.md) | *Prasyarat: `arch-modular-monolith-ddd-patterns`, `prog-ai-assisted-engineering`*
+- [ ] **35. `cs-distributed-systems-fundamentals`** — [Sistem Terdistribusi (Konsensus, Replikasi, CAP/PACELC)](../../curriculum/01-computer-science/cs-distributed-systems-fundamentals.md) | *Prasyarat: `cs-networking-fundamentals`, `db-transactions-acid-postgresql`, `cs-algorithms-sorting-graphs-dp`*
+- [ ] **36. `arch-system-design-event-driven`** — [System Design, Arsitektur Event-Driven, Queue & Trade-Offs](../../curriculum/06-software-architecture/arch-system-design-event-driven.md) | *Prasyarat: `arch-modular-monolith-ddd-patterns`, `cs-distributed-systems-fundamentals`*
+- [ ] **37. `arch-api-contracts-and-ai-apps`** — [Kontrak OpenAPI, 12-Factor & Arsitektur Sistem AI/RAG Produksi](../../curriculum/06-software-architecture/arch-api-contracts-and-ai-apps.md) | *Prasyarat: `arch-modular-monolith-ddd-patterns`, `prog-ai-assisted-engineering`*
 - [ ] **Mini-Project 11:** Spesifikasi OpenAPI + Transactional Outbox / Port AI + Eval *(gabungan Modul 35–37)*
-- [ ] **38. `devops-containers-cicd-iac-cloud`** — [Docker, Nginx, CI/CD, Infrastruktur Cloud, IaC & Observability](file:///c:/Engineering%20Academy/curriculum/09-devops/devops-containers-cicd-iac-cloud.md) | *Prasyarat: `devops-linux-cli-git`, `be-http-rest-api-architecture`, `testing-integration-e2e-perf-review`*
-- [ ] **39. `sec-infra-incident-response`** — [Keamanan Infrastruktur & Respons Insiden Keamanan](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-infra-incident-response.md) | *Prasyarat: `sec-appsec-owasp-db-secrets`, `devops-containers-cicd-iac-cloud`*
-- [ ] **40. `prod-sre-slos-resilience-chaos`** — [SRE, SLO/Error Budget, Fault Tolerance, Chaos Engineering & Tracing](file:///c:/Engineering%20Academy/curriculum/10-production-engineering/prod-sre-slos-resilience-chaos.md) | *Prasyarat: `arch-system-design-event-driven`, `devops-containers-cicd-iac-cloud`*
+- [ ] **38. `devops-containers-cicd-iac-cloud`** — [Docker, Nginx, CI/CD, Infrastruktur Cloud, IaC & Observability](../../curriculum/09-devops/devops-containers-cicd-iac-cloud.md) | *Prasyarat: `devops-linux-cli-git`, `be-http-rest-api-architecture`, `testing-integration-e2e-perf-review`*
+- [ ] **39. `sec-infra-incident-response`** — [Keamanan Infrastruktur & Respons Insiden Keamanan](../../curriculum/07-security-engineering/sec-infra-incident-response.md) | *Prasyarat: `sec-appsec-owasp-db-secrets`, `devops-containers-cicd-iac-cloud`*
+- [ ] **40. `prod-sre-slos-resilience-chaos`** — [SRE, SLO/Error Budget, Fault Tolerance, Chaos Engineering & Tracing](../../curriculum/10-production-engineering/prod-sre-slos-resilience-chaos.md) | *Prasyarat: `arch-system-design-event-driven`, `devops-containers-cicd-iac-cloud`*
 - [ ] **Mini-Project 12:** Pipeline Docker + Nginx + Simulasi Insiden & Runbook SRE *(gabungan Modul 38–40)*
-- [ ] **Ujian & Capstone Akhir Tier 4:** [Evaluasi Tier 4](file:///c:/Engineering%20Academy/assessments/tier-4-assessment.md) + [Proyek Platform Event-Driven & Paket SRE](file:///c:/Engineering%20Academy/projects/tier-4-distributed-resilient-architecture.md)
+- [ ] **Ujian & Capstone Akhir Tier 4:** [Evaluasi Tier 4](../../assessments/tier-4-assessment.md) + [Proyek Platform Event-Driven & Paket SRE](../../projects/tier-4-distributed-resilient-architecture.md)
 
 ---
 
@@ -151,7 +151,7 @@
 
 ## 7. Antrean Ulasan Berkala (*Spaced Retention*)
 
-Mengikuti interval `1 -> 3 -> 7 -> 14 -> 21 -> 60` hari dari [learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md). Jika gagal *zero-hint recall*, interval di-reset ke `1` hari.
+Mengikuti interval `1 -> 3 -> 7 -> 14 -> 21 -> 60` hari dari [learning-experience-design.md](../../docs/learning-methodology/learning-experience-design.md). Jika gagal *zero-hint recall*, interval di-reset ke `1` hari.
 
 | Topik (`topic_id`) | Tahap (`A–F`) | Terakhir Diuji | Jadwal Ulasan Berikutnya | Interval (Hari) | Catatan |
 | :--- | :---: | :---: | :---: | :---: | :--- |

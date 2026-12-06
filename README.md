@@ -25,7 +25,7 @@ Supaya ekspektasimu realistis sejak awal, ada dua hal di luar jangkauan repo gra
 ## Cara mulai dalam 30 detik
 
 1. **Mulai bersama AI mentor (disarankan):** Buka chat AI di folder proyek ini dan tulis `"Halo, saya baru clone repo ini dan mau belajar"`. Mengikuti aturan [AGENTS.md](AGENTS.md), mentor akan melakukan asesmen singkat mengenai gaya belajar, pengalaman, kenyamanan matematika dasar (fungsi, logaritma, limit, kalkulus), serta target kariermu. Kamu bebas memilih **Track A (`Eren Mode`)** untuk jalur penuh Full-Stack (`HTML, CSS, JS, React, Python`) hingga Software Architect dan AI Engineer, atau **Track B** untuk fokus peran (Frontend, Backend, DevOps, Cybersecurity, QA, Technical PM, AI Engineer) maupun bahasa lain (`Go, Rust, C++, C#, Swift, Kotlin, PHP`) seperti dipetakan di [daftar jalur belajar](docs/curriculum/learning-tracks.md). Setelah memilih, AI otomatis menyiapkan ruang pribadimu di `my-learning/` dari [templates/my-learning/](templates/my-learning/MEMORY.template.md), yang dikecualikan di [.gitignore](.gitignore) agar progresmu tetap pribadi.
-2. **Mulai mandiri tanpa AI:** Untuk pemula nol IT, baca [panduan Tier 0](docs/onboarding/start-here-zero-to-one.md), jalankan `node --test exercises/starter/tier-1/01-js-basics.test.js`, dan buka [02-html-css-card.html](exercises/starter/tier-1/02-html-css-card.html). Peta utuhnya ada di [gambaran kurikulum](docs/curriculum/curriculum-overview.md) dan [graf ketergantungan materi](docs/architecture/knowledge-dependency-graph.md).
+2. **Mulai mandiri tanpa AI:** Pastikan `Node.js >= 22` sudah terpasang (`node --version`), baca [panduan Tier 0](docs/onboarding/start-here-zero-to-one.md), jalankan `node --test exercises/starter/tier-1/01-js-basics.test.js` (atau starter Tier 2 di [exercises/README.md](exercises/README.md)), dan buka [02-html-css-card.html](exercises/starter/tier-1/02-html-css-card.html). Peta utuhnya ada di [gambaran kurikulum](docs/curriculum/curriculum-overview.md) dan [graf ketergantungan materi](docs/architecture/knowledge-dependency-graph.md).
 
 ## Peta kurikulum menuju Software Architect
 
@@ -53,20 +53,20 @@ Di [learning-experience-design.md](docs/learning-methodology/learning-experience
 3. UAS gabungan Pilihan Ganda (`30%`), Essay penalaran dan *edge case* (`30%`), serta Project mandiri dari nol (`40%`) lintas topik.
 4. Nilai di bawah 77 (atau metrik `M1-M5` di bawah `3.5`) otomatis masuk jalur **Remedial Cerdas**: mentor membedah akar kekeliruan, memberi latihan mikro lima menit di bagian lemah, lalu menguji ulang dengan soal variasi baru.
 
-Panduan di `curriculum/` sengaja dibuat ringkas agar sesi belajar berjalan aktif di [exercises/](exercises/README.md), [projects/](projects/README.md), dan [assessments/](assessments/README.md).
+Panduan di `curriculum/` sengaja dibuat ringkas agar sesi belajar berjalan aktif di [exercises/](exercises/README.md), [projects/](projects/README.md), dan [assessments/](assessments/README.md). Flashcard harian, kuis UTS Pilihan Ganda, soal variasi Remedial Cerdas, dan detail *12 mini-project* dibuat secara dinamis oleh AI mentor selama sesi belajar sesuai profilmu, sementara mode mandiri tetap dapat mengikuti modul ringkas, starter code Tier 1–2, dan panduan proyek serta evaluasi per Tier di repositori.
 
 ## Saran praktis dan pesan untukmu
 
 - Kejar paham tuntas sampai tembus nilai 77 pada satu modul daripada melompati banyak bab dengan ingatan rapuh.
 - Tulis rencana Input, Process, Output, dan *edge case* dua menit sebelum menyentuh editor kode.
 - Anggap semua kode saran AI sebagai draf awal yang wajib diuji di terminal (pelajari prinsipnya di [AI-Assisted Engineering Bernalar Kritis](curriculum/02-programming/prog-ai-assisted-engineering.md)).
-- Jika memakai agent pendukung *skills*, pasang `ponytail`, `humanizer`, dan `i-have-adhd` supaya penjelasan mentor tetap ringkas, natural, dan bebas kode berlebihan.
+- Jika memakai IDE AI yang mendukung sistem *skills* opsional (seperti `ponytail`, `humanizer`, dan `i-have-adhd` pada Antigravity), aturan di [AGENTS.md](AGENTS.md) tetap berjalan tanpa mewajibkan skill tambahan tersebut terpasang.
 
 Setiap engineer senior yang terlihat tenang membaca log rumit hari ini pernah bingung melihat program pertamanya error. Kamu tidak tertinggal. Ambil ritme yang manusiawi, istirahat saat kepala penuh, lalu lanjutkan lagi satu langkah kecil saat siap.
 
 ## Validasi dan lisensi
 
-Untuk berkontribusi, baca [CONTRIBUTING.md](CONTRIBUTING.md) lalu jalankan validator tanpa library eksternal:
+Untuk berkontribusi, baca [CONTRIBUTING.md](CONTRIBUTING.md) lalu jalankan validator tanpa library eksternal (`Node.js >= 22`, atau `node scripts/validate.mjs --with-snapshots` jika kamu meng-clone snapshot lokal):
 
 ```bash
 node scripts/validate.mjs

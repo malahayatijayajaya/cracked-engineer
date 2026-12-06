@@ -1,7 +1,7 @@
 # License Compliance & Provenance Report (Phase 10)
 
-- **Audit Date:** 2026-12-03
-- **Total Cataloged Sources:** `39` in [source-registry.yaml](file:///c:/Engineering%20Academy/research/source-registry.yaml) (`21` acquired locally in gitignored snapshots, `14` `reference-only`, `4` `rejected`).
+- **Last Updated:** 2026-12-06
+- **Total Cataloged Sources:** `70` in [source-registry.yaml](../../research/source-registry.yaml) (`21` acquired locally in gitignored snapshots, `46` `reference-only-no-clone`, `3` `blocked-unresolved`; representative license classes summarized below).
 
 ---
 
@@ -21,5 +21,5 @@
 
 ## 2. Repository Licensing Structure
 
-- Original Engineering Academy curriculum structure, newly authored explanations, validation tooling, exercises, projects, and ADRs are licensed under **MIT** ([LICENSE](file:///c:/Engineering%20Academy/LICENSE)).
+- Original Engineering Academy curriculum structure, newly authored explanations, validation tooling, exercises, projects, and ADRs are licensed under **MIT** ([LICENSE](../../LICENSE)).
 - Every curriculum topic YAML records `content_provenance` separating `original_source`, `summarized_knowledge`, `newly_authored`, `engineering_interpretation`, and `supplementary_recommendation`.

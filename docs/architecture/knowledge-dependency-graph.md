@@ -1,6 +1,6 @@
 # Knowledge Dependency Graph (Phase 5 + Phase 11 Expansion)
 
-- **Machine-Readable Source of Truth:** [graph.json](file:///c:/Engineering%20Academy/knowledge-graph/graph.json)
+- **Machine-Readable Source of Truth:** [graph.json](../../knowledge-graph/graph.json)
 - **Domains Covered:** 10 domains (`40` competency nodes, `6` explicit Pillar A <-> Pillar B bridges)
 - **Invariants:** Strictly acyclic (DAG), zero circular prerequisites, explicit distinction between **mandatory** (`-->`) and **recommended** (`-.->`) prerequisites.
 

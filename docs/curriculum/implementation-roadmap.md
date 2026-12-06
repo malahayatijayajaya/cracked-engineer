@@ -7,12 +7,13 @@
 | **M3 — Architecture & Pedagogy** | Phase 3–7 templates, 10-domain DAG (`33` nodes, `6` bridges), 6-stage learning model, 6 ADRs | Zero circular dependencies; all ADRs backed by primary docs | **Complete** |
 | **M4 — Unified Curriculum & Labs** | Phase 8 complete `curriculum/` (`33` YAML + `33` MD + `10` indices), `exercises/`, `projects/`, `assessments/` | Every graph node mapped 1:1; provenance & licenses separated | **Complete** |
 | **M5 — Automated QA & Root Docs** | Phase 9–10 extended validator (`scripts/validate.mjs`), QA report, `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `LICENSE` | `node scripts/validate.mjs` passes with `0 errors` | **Complete** |
-| **M6 — Shareable Tutor & SWE Expansion** | Phase 11 warm interactive onboarding (`templates/my-learning/`), `5` verified MIT sources (`44` total), `7` new SWE/AI modules (`40` total), zero-to-design depth & synced labs | `validate.mjs` `0 errors`, 1:1 parity across `graph.json`, `docs/`, `exercises/`, `assessments/` | **Complete** |
+| **M6 — Shareable Tutor & Multi-Track Expansion** | Warm interactive onboarding (`templates/my-learning/`), `70` verified sources in `source-registry.yaml`, `40` SWE/CS/AI modules, `learning-tracks.md`, zero-to-design depth & synced labs | `validate.mjs` `0 errors`, 1:1 parity across `graph.json`, `docs/`, `exercises/`, `assessments/` | **Complete** |
+| **M7 — Public Portability & Tier 2 Starter** | Relative links everywhere, clean-clone `validate.mjs`, `package.json` (Node `>= 22`), and runnable Tier 2 starter lab | Clean-room `node scripts/validate.mjs` passes with `0 errors` without local gitignored folders | **Complete** |
 
 ---
 
 ## Ongoing Learner & Maintainer Cadence
 
-1. **Daily Study Loop:** Follow [learning-experience-design.md](file:///c:/Engineering%20Academy/docs/learning-methodology/learning-experience-design.md) (`Prerequisite Gate -> Stage A-E Implementation -> Stage F Recall`).
+1. **Daily Study Loop:** Follow [learning-experience-design.md](../learning-methodology/learning-experience-design.md) (`Prerequisite Gate -> Stage A-E Implementation -> Stage F Recall`).
 2. **Spaced Review:** Update `assessments/spaced-repetition-tracker-template.json` locally as concepts clear `+1d -> +3d -> +7d -> +21d`.
-3. **Upstream Refresh:** When re-syncing any snapshot in `research/repository-snapshots/`, inspect diffs and `LICENSE` changes before updating [source-registry.yaml](file:///c:/Engineering%20Academy/research/source-registry.yaml).
+3. **Upstream Refresh:** When re-syncing any snapshot in `research/repository-snapshots/`, inspect diffs and `LICENSE` changes before updating [source-registry.yaml](../../research/source-registry.yaml).

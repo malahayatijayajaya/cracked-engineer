@@ -1,7 +1,7 @@
 # NoSQL, Redis, Full-Text Search & Migrasi Skema Zero-Downtime (`db-nosql-search-migrations`)
 
 - **ID Topik:** `db-nosql-search-migrations` | **Domain:** `03-database-engineering` | **Tier:** Intermediate (Tier 2–3)
-- **Prasyarat:** `db-relational-sql-design` (terkait erat dengan [ADR-002](file:///c:/Engineering%20Academy/docs/decisions/ADR-002-sql-vs-nosql-data-modeling.md))
+- **Prasyarat:** `db-relational-sql-design` (terkait erat dengan [ADR-002](../../docs/decisions/ADR-002-sql-vs-nosql-data-modeling.md))
 
 ---
 

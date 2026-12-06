@@ -11,7 +11,8 @@ topic:
     operators, branching, loops, functions, lexical scope, closures, and clean naming.
   prerequisites:
     mandatory: []
-    recommended: []
+    recommended:
+      - prog-systematic-thinking
   learning_objectives:
     - id: lo-1
       stage: understand

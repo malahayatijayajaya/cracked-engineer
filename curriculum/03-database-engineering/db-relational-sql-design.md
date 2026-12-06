@@ -95,7 +95,7 @@ WITH urut AS (
 SELECT id, customer_id, total_rp FROM urut WHERE nomor <= 3;
 ```
 
-**Aturan Emas:** Selalu taruh validasi inti (`NOT NULL`, `UNIQUE`, `CHECK`, `REFERENCES`) di **database**, bukan cuma di kode aplikasi! Dan pahami SQL mentah dulu sebelum memakai ORM ([ADR-004](file:///c:/Engineering%20Academy/docs/decisions/ADR-004-orm-vs-raw-sql-and-query-builders.md)) serta alasan memakai SQL secara default ([ADR-002](file:///c:/Engineering%20Academy/docs/decisions/ADR-002-sql-vs-nosql-data-modeling.md)).
+**Aturan Emas:** Selalu taruh validasi inti (`NOT NULL`, `UNIQUE`, `CHECK`, `REFERENCES`) di **database**, bukan cuma di kode aplikasi! Dan pahami SQL mentah dulu sebelum memakai ORM ([ADR-004](../../docs/decisions/ADR-004-orm-vs-raw-sql-and-query-builders.md)) serta alasan memakai SQL secara default ([ADR-002](../../docs/decisions/ADR-002-sql-vs-nosql-data-modeling.md)).
 
 ---
 

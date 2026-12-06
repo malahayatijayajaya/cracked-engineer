@@ -7,7 +7,7 @@
 
 ## 1. Tujuan Belajar
 
-1. **Mengerti dari Nol:** Paham beda **Authentication** (*siapa kamu?*) vs **Authorization** (*apa yang boleh kamu sentuh?*), serta cara kerja **Cookie Sesi** dan **Token JWT** ([ADR-001](file:///c:/Engineering%20Academy/docs/decisions/ADR-001-authentication-sessions-vs-jwt.md)).
+1. **Mengerti dari Nol:** Paham beda **Authentication** (*siapa kamu?*) vs **Authorization** (*apa yang boleh kamu sentuh?*), serta cara kerja **Cookie Sesi** dan **Token JWT** ([ADR-001](../../docs/decisions/ADR-001-authentication-sessions-vs-jwt.md)).
 2. **Praktik Aman:** Mengamankan password dengan **Argon2id**, memvalidasi seluruh input di pintu masuk server, dan menyaring pesan error terpusat.
 3. **Cegah Bug Kritis (BOLA/IDOR):** Mencegah user A mengintip data user B hanya dengan mengganti angka `:id` di URL!
 

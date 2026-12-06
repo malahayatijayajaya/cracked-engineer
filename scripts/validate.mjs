@@ -3,12 +3,13 @@
  * Engineering Academy repository validator (zero third-party dependencies).
  * Verifies:
  *  1. Required root, doc, template, exercise, project, and assessment files exist.
- *  2. All Markdown file:/// links across the entire repository resolve on disk.
+ *  2. Zero hardcoded file:/// links and all relative Markdown links resolve inside the repo.
  *  3. JSON files parse cleanly (knowledge-graph/graph.json, spaced-repetition tracker).
- *  4. research/source-registry.yaml uniqueness, required keys, 40-char SHAs, and local snapshots.
+ *  4. research/source-registry.yaml uniqueness, required keys, 40-char SHAs, and optional local snapshots (--with-snapshots).
  *  5. knowledge-graph/graph.json DAG acyclicity (DFS), valid domains, and Pillar A <-> B bridges.
- *  6. 1:1 Curriculum coverage: every domain has README.md, every graph node has .yaml + .md,
- *     zero duplicate topic IDs, valid source_id references, and existing practice paths.
+ *  6. 1:1 Curriculum coverage & parity: every domain has README.md, every graph node has .yaml + .md,
+ *     matching tier/pillar/prerequisites, zero duplicate topic IDs, valid source_id references, and existing practice paths.
+ *  7. Syntax check (--check) on validator and all starter JS files.
  */
 
 import fs from "node:fs";
@@ -18,6 +19,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
+const withSnapshots = process.argv.includes("--with-snapshots");
 
 let errors = 0;
 
@@ -36,13 +38,16 @@ const requiredFiles = [
   "CONTRIBUTING.md",
   "LICENSE",
   ".gitignore",
+  "package.json",
   "docs/research/initial-project-audit.md",
   "docs/research/source-repository-audit.md",
   "docs/research/license-compliance-report.md",
+  "docs/research/quality-assurance-report.md",
   "docs/architecture/knowledge-dependency-graph.md",
   "docs/architecture/repository-architecture.md",
   "docs/curriculum/curriculum-overview.md",
   "docs/curriculum/implementation-roadmap.md",
+  "docs/curriculum/learning-tracks.md",
   "docs/learning-methodology/learning-experience-design.md",
   "docs/onboarding/start-here-zero-to-one.md",
   "docs/decisions/README.md",
@@ -57,6 +62,8 @@ const requiredFiles = [
   "exercises/starter/tier-1/02-html-css-card.html",
   "exercises/starter/tier-1/02-html-css-card.css",
   "exercises/starter/tier-1/03-python-basics.py",
+  "exercises/starter/tier-2/01-ring-buffer.js",
+  "exercises/starter/tier-2/01-ring-buffer.test.js",
   "projects/README.md",
   "assessments/README.md",
   "assessments/spaced-repetition-tracker-template.json",
@@ -68,13 +75,14 @@ for (const rel of requiredFiles) {
   }
 }
 
-// Recursively collect Markdown files outside research/repository-snapshots and .git
+// Recursively collect files outside gitignored/personal folders
+const IGNORED_DIRS = new Set([".git", "repository-snapshots", "my-learning", "node_modules"]);
 function collectFiles(dirRel, ext) {
   const full = path.join(ROOT, dirRel);
   if (!fs.existsSync(full)) return [];
   const results = [];
   for (const entry of fs.readdirSync(full, { withFileTypes: true })) {
-    if (entry.name === ".git" || entry.name === "repository-snapshots") continue;
+    if (IGNORED_DIRS.has(entry.name)) continue;
     const childRel = dirRel === "." ? entry.name : path.join(dirRel, entry.name);
     if (entry.isDirectory()) {
       results.push(...collectFiles(childRel, ext));
@@ -85,19 +93,35 @@ function collectFiles(dirRel, ext) {
   return results;
 }
 
+function stripCodeForLinkCheck(markdown) {
+  return markdown.replace(/^```[\s\S]*?^```/gm, "").replace(/`[^`\r\n]*?`/g, "");
+}
+
 const mdFiles = collectFiles(".", ".md");
 let checkedLinks = 0;
 for (const rel of mdFiles) {
-  const text = fs.readFileSync(path.join(ROOT, rel), "utf8");
-  for (const match of text.matchAll(/\(file:\/\/\/([^)#]+)(?:#[^)]*)?\)/g)) {
+  const raw = fs.readFileSync(path.join(ROOT, rel), "utf8");
+  const text = stripCodeForLinkCheck(raw);
+
+  for (const badMatch of text.matchAll(/\]\((file:\/\/\/[^)]+)\)/gi)) {
+    fail(`Hardcoded file:/// link forbidden in ${rel} -> ${badMatch[1]}`);
+  }
+
+  for (const match of text.matchAll(/!?\[[^\]]*\]\(([^)]+)\)/g)) {
+    const rawTarget = match[1].trim().split(/\s+/)[0];
+    if (/^(https?:|mailto:|#)/i.test(rawTarget) || /^file:\/\/\//i.test(rawTarget)) continue;
+    const cleanPath = rawTarget.split("#")[0].split("?")[0];
+    if (!cleanPath) continue;
     checkedLinks += 1;
-    const target = decodeURIComponent(match[1]).replace(/\//g, path.sep);
-    if (!fs.existsSync(target)) {
-      fail(`Broken file:/// link in ${rel} -> ${target}`);
+    const resolved = path.resolve(path.dirname(path.join(ROOT, rel)), decodeURIComponent(cleanPath));
+    if (resolved !== ROOT && !resolved.startsWith(ROOT + path.sep)) {
+      fail(`Relative link escapes repository root in ${rel} -> ${rawTarget}`);
+    } else if (!fs.existsSync(resolved)) {
+      fail(`Broken relative link in ${rel} -> ${rawTarget}`);
     }
   }
 }
-ok(`Checked ${mdFiles.length} Markdown files (${checkedLinks} file:/// links resolved)`);
+ok(`Checked ${mdFiles.length} Markdown files (${checkedLinks} relative links resolved, 0 file:/// links)`);
 
 // Validate spaced repetition JSON
 try {
@@ -144,12 +168,15 @@ if (fs.existsSync(registryPath)) {
       const snapMatch = block.match(/^\s{4}snapshot_path:\s+(.+)$/m);
       const shaMatch = block.match(/^\s{4}commit_sha:\s+"?([0-9a-f]{40})"?/m);
       if (!shaMatch) fail(`Acquired source '${id}' lacks valid 40-char commit_sha`);
-      if (!snapMatch || !fs.existsSync(path.join(ROOT, snapMatch[1].trim()))) {
-        fail(`Acquired source '${id}' snapshot directory missing: ${snapMatch?.[1] ?? "unset"}`);
+      if (!snapMatch) {
+        fail(`Acquired source '${id}' lacks snapshot_path`);
+      } else if (withSnapshots && !fs.existsSync(path.join(ROOT, snapMatch[1].trim()))) {
+        fail(`Acquired source '${id}' snapshot directory missing: ${snapMatch[1].trim()}`);
       }
     }
   }
-  ok(`Validated ${registryIds.size} source entries in research/source-registry.yaml`);
+  const snapNote = withSnapshots ? "local snapshot directories verified" : "local snapshots skipped; pass --with-snapshots to verify";
+  ok(`Validated ${registryIds.size} source entries in research/source-registry.yaml (${snapNote})`);
 }
 
 // Validate knowledge-graph/graph.json & 1:1 curriculum coverage
@@ -235,6 +262,8 @@ if (fs.existsSync(graphPath)) {
 
       const idMatch = yTxt.match(/^\s{2}id:\s+([a-z0-9-]+)\s*$/m);
       const domMatch = yTxt.match(/^\s{2}domain:\s+([a-z0-9-]+)\s*$/m);
+      const pillarMatch = yTxt.match(/^\s{2}pillar:\s+([A-Z]+)\s*$/m);
+      const tierMatch = yTxt.match(/^\s{2}tier:\s+([a-z0-9-]+)\s*$/m);
       if (!idMatch || idMatch[1] !== node.id) {
         fail(`Topic id mismatch in ${yamlRel} (expected ${node.id}, got ${idMatch?.[1]})`);
       } else if (topicIdsSeen.has(idMatch[1])) {
@@ -245,6 +274,33 @@ if (fs.existsSync(graphPath)) {
 
       if (!domMatch || domMatch[1] !== node.domain) {
         fail(`Domain mismatch in ${yamlRel} (expected ${node.domain}, got ${domMatch?.[1]})`);
+      }
+      if (!pillarMatch || pillarMatch[1] !== node.pillar) {
+        fail(`Pillar mismatch in ${yamlRel} (expected ${node.pillar}, got ${pillarMatch?.[1]})`);
+      }
+      if (!tierMatch || tierMatch[1] !== node.tier) {
+        fail(`Tier mismatch in ${yamlRel} (expected ${node.tier}, got ${tierMatch?.[1]})`);
+      }
+
+      const prereqBlock = yTxt.match(/^\s{2}prerequisites:\r?\n([\s\S]*?)(?=^\s{2}[a-z_]+:)/m)?.[1] ?? "";
+      const parsePrereq = (key) => {
+        const inline = prereqBlock.match(new RegExp(`^\\s{4}${key}:\\s*\\[(.*)\\]`, "m"));
+        if (inline) {
+          const inner = inline[1].trim();
+          return inner ? inner.split(",").map((s) => s.trim().replace(/^["']|["']$/g, "")).sort() : [];
+        }
+        const multi = prereqBlock.match(new RegExp(`^\\s{4}${key}:\\s*\\r?\\n((?:\\s{6}-\\s+.*\\r?\\n?)*)`, "m"));
+        return multi ? [...multi[1].matchAll(/^\s{6}-\s+([a-z0-9-]+)/gm)].map((m) => m[1]).sort() : [];
+      };
+      const yamlMand = parsePrereq("mandatory");
+      const yamlRec = parsePrereq("recommended");
+      const graphMand = [...(node.mandatory_prerequisites || [])].sort();
+      const graphRec = [...(node.recommended_prerequisites || [])].sort();
+      if (JSON.stringify(yamlMand) !== JSON.stringify(graphMand)) {
+        fail(`mandatory_prerequisites mismatch in ${yamlRel} (graph=${JSON.stringify(graphMand)}, yaml=${JSON.stringify(yamlMand)})`);
+      }
+      if (JSON.stringify(yamlRec) !== JSON.stringify(graphRec)) {
+        fail(`recommended_prerequisites mismatch in ${yamlRel} (graph=${JSON.stringify(graphRec)}, yaml=${JSON.stringify(yamlRec)})`);
       }
 
       for (const reqKey of ["learning_objectives:", "content_provenance:", "original_source:", "newly_authored:", "sources:"]) {
@@ -279,17 +335,19 @@ if (fs.existsSync(graphPath)) {
   }
 }
 
-// Check syntax of JS starter files via node --check
-for (const jsStarter of ["exercises/starter/tier-1/01-js-basics.js", "exercises/starter/tier-1/01-js-basics.test.js"]) {
-  const full = path.join(ROOT, jsStarter);
+// Check syntax of validator and all JS starter files via node --check
+const jsFilesToCheck = ["scripts/validate.mjs", ...collectFiles("exercises/starter", ".js")];
+for (const jsFile of jsFilesToCheck) {
+  const full = path.join(ROOT, jsFile);
   if (fs.existsSync(full)) {
     try {
       execFileSync(process.execPath, ["--check", full], { stdio: "pipe" });
     } catch (err) {
-      fail(`JS syntax check failed for ${jsStarter}: ${err.message}`);
+      fail(`JS syntax check failed for ${jsFile}: ${err.message}`);
     }
   }
 }
+ok(`Checked JS syntax for ${jsFilesToCheck.length} files`);
 
 if (errors > 0) {
   console.error(`\nValidation FAILED with ${errors} error(s).`);

@@ -7,4 +7,4 @@
 
 | Order | Module | Tier | Anchor |
 | :--- | :--- | :--- | :--- |
-| 1 | [SRE, SLOs, Fault Tolerance, Chaos Engineering, Tracing & Production Debugging](file:///c:/Engineering%20Academy/curriculum/10-production-engineering/prod-sre-slos-resilience-chaos.md) | Specialization | Google SRE Four Golden Signals, Error Budgets, Chaos Monkey, OpenTelemetry |
+| 1 | [SRE, SLOs, Fault Tolerance, Chaos Engineering, Tracing & Production Debugging](prod-sre-slos-resilience-chaos.md) | Specialization | Google SRE Four Golden Signals, Error Budgets, Chaos Monkey, OpenTelemetry |

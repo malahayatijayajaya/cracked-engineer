@@ -1,0 +1,15 @@
+{
+  "name": "engineering-academy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Structured Software Engineering and Software Architect learning workspace from zero to production.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:snapshots": "node scripts/validate.mjs --with-snapshots"
+  },
+  "license": "MIT"
+}

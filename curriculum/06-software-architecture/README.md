@@ -8,6 +8,6 @@
 
 | Order | Module | Tier | Core Anchor |
 | :--- | :--- | :--- | :--- |
-| 1 | [Modular Monolith, Layered Architecture, DDD, SOLID & Design Patterns](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-modular-monolith-ddd-patterns.md) | Intermediate | `domain-driven-hexagon`, `design-patterns-for-humans`, [ADR-003](file:///c:/Engineering%20Academy/docs/decisions/ADR-003-modular-monolith-vs-microservices.md) |
-| 2 | [System Design, Event-Driven Architecture, Queues & Trade-offs](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-system-design-event-driven.md) | Advanced | `system-design-primer`, `cs-distributed-systems-fundamentals` |
-| 3 | [API Contracts (`OpenAPI`), 12-Factor & Production AI/LLM Systems](file:///c:/Engineering%20Academy/curriculum/06-software-architecture/arch-api-contracts-and-ai-apps.md) | Advanced | `twelve-factor-app`, `microsoft-ai-agents-for-beginners`, RAG/Eval safety |
+| 1 | [Modular Monolith, Layered Architecture, DDD, SOLID & Design Patterns](arch-modular-monolith-ddd-patterns.md) | Intermediate | `domain-driven-hexagon`, `design-patterns-for-humans`, [ADR-003](../../docs/decisions/ADR-003-modular-monolith-vs-microservices.md) |
+| 2 | [System Design, Event-Driven Architecture, Queues & Trade-offs](arch-system-design-event-driven.md) | Advanced | `system-design-primer`, `cs-distributed-systems-fundamentals` |
+| 3 | [API Contracts (`OpenAPI`), 12-Factor & Production AI/LLM Systems](arch-api-contracts-and-ai-apps.md) | Advanced | `twelve-factor-app`, `microsoft-ai-agents-for-beginners`, RAG/Eval safety |

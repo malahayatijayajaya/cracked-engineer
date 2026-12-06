@@ -9,7 +9,7 @@
 
 1. **Mengerti dari Nol:** Paham apa masalah *"di laptopku jalan kok, kenapa di server error?"*, apa itu **Container Docker**, **Reverse Proxy Nginx**, dan **Pipeline CI/CD**.
 2. **Praktik Aman:** Menulis `Dockerfile` *multi-stage* non-root, menyambungkan aplikasi + PostgreSQL dengan `compose.yaml` ber-*healthcheck*, dan membuat workflow tes otomatis.
-3. **Kebijaksanaan Skala:** Menerapkan [ADR-006](file:///c:/Engineering%20Academy/docs/decisions/ADR-006-deployment-single-node-containers-vs-kubernetes.md)—pakai container sederhana terlebih dulu sebelum memaksakan kerumitan Kubernetes.
+3. **Kebijaksanaan Skala:** Menerapkan [ADR-006](../../docs/decisions/ADR-006-deployment-single-node-containers-vs-kubernetes.md)—pakai container sederhana terlebih dulu sebelum memaksakan kerumitan Kubernetes.
 
 ---
 

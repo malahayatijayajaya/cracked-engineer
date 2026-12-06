@@ -8,7 +8,7 @@
 - **Tugas:** Buat fungsi simpan pesanan + insert `outbox_events` dalam satu transaksi DB atomik, plus worker pengirim yang mengecek tabel deduplikasi idempotent dan memakai jeda *full-jitter exponential backoff*.
 
 ## Lab 4.2 — Estimasi Kapasitas & ADR System Design (`Stage D -> E`)
-- **Tugas:** Rancang layanan pemendek URL atau pengiriman webhook untuk `50 juta` request/hari: hitung QPS rata-rata/puncak, ukuran disk 5 tahun, kunci partisi, dan tulis `1` ADR lengkap yang membandingkan Modular Monolith vs pemisahan worker ([ADR-003](file:///c:/Engineering%20Academy/docs/decisions/ADR-003-modular-monolith-vs-microservices.md)).
+- **Tugas:** Rancang layanan pemendek URL atau pengiriman webhook untuk `50 juta` request/hari: hitung QPS rata-rata/puncak, ukuran disk 5 tahun, kunci partisi, dan tulis `1` ADR lengkap yang membandingkan Modular Monolith vs pemisahan worker ([ADR-003](../docs/decisions/ADR-003-modular-monolith-vs-microservices.md)).
 
 ## Lab 4.3 — Audit Hardening Docker & Pipeline CI (`Stage C -> D`)
 - **Tugas:** Perbaiki sebuah `Dockerfile` dan workflow GitHub Actions yang bermasalah dengan mengubah ke user non-root, memin SHA action, menambah `/healthz`, dan membuang secret yang bocor di image.

@@ -11,7 +11,7 @@
 
 `c:\Engineering Academy` was audited prior to creating or modifying any project files. The directory was completely empty (`0` filesystem entries, no `.git` repository, no documentation, no curriculum modules, and no prior research artifacts). Engineering Academy is therefore a **greenfield repository** with no legacy structure to migrate, no duplicated materials to reconcile, and no conflicting local conventions.
 
-Because no local project history exists on disk, unlinked Pillar B source names (`Agent Tutor`, `Chiron`, `edu-agent-skills`, `Code Teacher`, `CodeTrain`) could not be resolved from prior repository records and required external verification in Phase 1 (documented in [source-repository-audit.md](file:///c:/Engineering%20Academy/docs/research/source-repository-audit.md)).
+Because no local project history exists on disk, unlinked Pillar B source names (`Agent Tutor`, `Chiron`, `edu-agent-skills`, `Code Teacher`, `CodeTrain`) could not be resolved from prior repository records and required external verification in Phase 1 (documented in [source-repository-audit.md](source-repository-audit.md)).
 
 ---
 
@@ -44,7 +44,7 @@ Because no local project history exists on disk, unlinked Pillar B source names 
 
 To achieve the Engineering Academy mission, the following core components must be built incrementally after source auditing and approval:
 
-1. **Governance & Provenance Layer:** [source-registry.yaml](file:///c:/Engineering%20Academy/research/source-registry.yaml), license compliance boundaries, and source attribution rules.
+1. **Governance & Provenance Layer:** [source-registry.yaml](../../research/source-registry.yaml), license compliance boundaries, and source attribution rules.
 2. **Curriculum Architecture:** Modular 10-domain structure connecting Pillar A (CS fundamentals) to Pillar B (practical engineering).
 3. **Knowledge Dependency Graph:** Acyclic prerequisite graph (`docs/architecture/knowledge-dependency-graph.md` + machine-readable JSON) separating mandatory vs. recommended prerequisites.
 4. **Learning Experience & Retention System:** 6-stage competency progression (`Understand -> Apply -> Implement -> Analyze -> Engineer -> Retain`) with active recall and spaced repetition.

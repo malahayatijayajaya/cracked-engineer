@@ -140,7 +140,7 @@
 
 ### 4.2 Verified Open-Source Gap-Filling Repositories (Recommended for Approval)
 
-To make this workspace a complete learning environment across all 10 domains, the following repositories were audited via `raw.githubusercontent.com` / GitHub API and cataloged in [source-registry.yaml](file:///c:/Engineering%20Academy/research/source-registry.yaml):
+To make this workspace a complete learning environment across all 10 domains, the following repositories were audited via `raw.githubusercontent.com` / GitHub API and cataloged in [source-registry.yaml](../../research/source-registry.yaml):
 
 | Candidate Repository | Verified License | Adoption / Currency | Gap Filled | Recommendation |
 | :--- | :--- | :--- | :--- | :--- |

@@ -9,7 +9,7 @@
 
 1. **Paham Konsep:** Mengerti **Modular Monolith**, **Hexagonal Architecture (Ports & Adapters)**, **Domain-Driven Design (Bounded Context & Aggregate)**, **SOLID**, dan Design Patterns inti.
 2. **Praktik:** Menulis modul bisnis vertikal (`billing/`, `orders/`) yang inti domainnya bersih `100%` dari kode HTTP/SQL.
-3. **Penilaian Software Architect:** Memakai [ADR-003](file:///c:/Engineering%20Academy/docs/decisions/ADR-003-modular-monolith-vs-microservices.md) untuk menjaga sistem tetap sederhana dalam Modular Monolith sebelum memecah Microservices, serta menghindari over-engineering Design Patterns.
+3. **Penilaian Software Architect:** Memakai [ADR-003](../../docs/decisions/ADR-003-modular-monolith-vs-microservices.md) untuk menjaga sistem tetap sederhana dalam Modular Monolith sebelum memecah Microservices, serta menghindari over-engineering Design Patterns.
 
 ---
 

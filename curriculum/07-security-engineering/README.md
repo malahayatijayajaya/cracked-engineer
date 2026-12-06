@@ -8,6 +8,6 @@
 
 | Order | Module | Tier | Anchor |
 | :--- | :--- | :--- | :--- |
-| 1 | [Security Fundamentals, Cryptography Basics & Threat Modeling](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-fundamentals-threat-modeling.md) | Intermediate | `threat-modeling`, `crypto-audit` |
-| 2 | [OWASP AppSec, Auth/DB Security, Secrets & Dependency Auditing](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-appsec-owasp-db-secrets.md) | Intermediate | `owasp-audit`, `iam-audit`, `secrets-audit`, `dependency-audit` |
-| 3 | [Infrastructure Security & Security Incident Response](file:///c:/Engineering%20Academy/curriculum/07-security-engineering/sec-infra-incident-response.md) | Specialization | `container-audit`, `cicd-security`, `cloud-audit`, `incident-triage` |
+| 1 | [Security Fundamentals, Cryptography Basics & Threat Modeling](sec-fundamentals-threat-modeling.md) | Intermediate | `threat-modeling`, `crypto-audit` |
+| 2 | [OWASP AppSec, Auth/DB Security, Secrets & Dependency Auditing](sec-appsec-owasp-db-secrets.md) | Intermediate | `owasp-audit`, `iam-audit`, `secrets-audit`, `dependency-audit` |
+| 3 | [Infrastructure Security & Security Incident Response](sec-infra-incident-response.md) | Specialization | `container-audit`, `cicd-security`, `cloud-audit`, `incident-triage` |

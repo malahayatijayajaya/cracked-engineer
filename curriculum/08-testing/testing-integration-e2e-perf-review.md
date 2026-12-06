@@ -7,7 +7,7 @@
 
 ## 1. Tujuan Belajar
 
-1. **Paham Strategi:** Menerapkan **Testing Trophy** ([ADR-005](file:///c:/Engineering%20Academy/docs/decisions/ADR-005-testing-strategy-pyramid-vs-trophy.md)) agar tidak tertipu tes yang semuanya di-*mock*.
+1. **Paham Strategi:** Menerapkan **Testing Trophy** ([ADR-005](../../docs/decisions/ADR-005-testing-strategy-pyramid-vs-trophy.md)) agar tidak tertipu tes yang semuanya di-*mock*.
 2. **Praktik:** Menulis tes integrasi HTTP yang langsung menyentuh PostgreSQL uji coba (menguji *constraint*, transaksi, dan tolak akses `401/403`).
 3. **Kualitas Menyeluruh:** Menjalankan cek statis otomatis (linter, tipe, dependency), tes beban (*load test*), dan review kode lintas ketergantungan (`1-hop blast radius`).
 

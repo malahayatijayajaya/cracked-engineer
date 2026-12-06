@@ -17,7 +17,7 @@
 
 | Kebiasaan | *Vibe Coding* (Berbahaya untuk Karier) | *AI-Assisted Engineering* (Standar Engineer) |
 | :--- | :--- | :--- |
-| **Sebelum Prompt** | Langsung minta *"Buatkan aplikasi toko online"* tanpa rencana | Pecah masalah dulu pakai [Cara Berpikir Sistematis](file:///c:/Engineering%20Academy/curriculum/02-programming/prog-systematic-thinking.md) |
+| **Sebelum Prompt** | Langsung minta *"Buatkan aplikasi toko online"* tanpa rencana | Pecah masalah dulu pakai [Cara Berpikir Sistematis](prog-systematic-thinking.md) |
 | **Saat AI Menjawab** | Langsung copy-paste semua tanpa baca | Baca alur fungsi, tanya baris yang belum paham |
 | **Saat Ada Bug** | Paste error bolak-balik sambil berharap AI menebak benar | Baca pesan error, cek hipotesis sendiri, minta AI berdiskusi |
 | **Penentu Selesai** | *"Kelihatannya jalan di layar saya"* | Unit test hijau, edge case aman, & bisa dijelaskan ulang tanpa AI |
