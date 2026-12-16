@@ -22,7 +22,7 @@
 
 ## 2. Peta Kurikulum Lengkap (Centang `[x]` Setelah Lulus Stage A–E)
 
-> **Aturan Centang:** Sebuah modul dicentang `[x]` hanya jika sudah melewati **Stage A (Paham), B–C (Implementasi & Test Hijau), D (Analisis Edge Case/Trade-off)**, dan **Nilai Rapor** di [COMPETENCY-SCORECARD.md](../../assessments/README.md) *(saat menyalin ke `my-learning/MEMORY.md`, ubah prefix link `../../` menjadi `../` dan arahkan link rapor ini ke `./COMPETENCY-SCORECARD.md`)* minimal **`77 / 100`** (tanpa metrik `M1–M5` di bawah `3.5` atau komponen di bawah `70`). Skor di bawah `77` wajib menuntaskan **Remedial Cerdas** terlebih dahulu. Untuk *Jalur Fokus Topik Tertentu*, tandai modul yang sengaja dilewati dengan catatan *(Opsional / Di luar fokus saat ini)* sambil tetap menyelesaikan prasyarat fondasi wajibnya.
+> **Aturan Centang:** Sebuah modul dicentang `[x]` hanya jika sudah melewati **Stage A (Paham), B–C (Implementasi & Test Hijau), D (Analisis Edge Case/Trade-off)**, dan **Nilai Rapor** di [COMPETENCY-SCORECARD.md](../../assessments/README.md) *(saat menyalin ke `my-learning/MEMORY.md`, ubah prefix link `../../` menjadi `../` dan arahkan link rapor ini ke `./COMPETENCY-SCORECARD.md`)* minimal **`85 / 100`** (tanpa metrik `M1–M5` di bawah `3.5` atau komponen di bawah `70`). Skor di bawah `85` wajib menuntaskan **Remedial Cerdas** terlebih dahulu. Untuk *Jalur Fokus Topik Tertentu*, tandai modul yang sengaja dilewati dengan catatan *(Opsional / Di luar fokus saat ini)* sambil tetap menyelesaikan prasyarat fondasi wajibnya.
 
 ### Tier 0 — Pemanasan (Zero-IT Onboarding)
 - [ ] **0.1 Orientasi Komputer, Web & Kamus Istilah:** [start-here-zero-to-one.md](../../docs/onboarding/start-here-zero-to-one.md)
@@ -134,10 +134,12 @@
 
 - **Sapaan yang Disukai:** `{{NAMA_PELAJAR}}` *(gunakan nama panggilan saja tanpa julukan yang tidak diminta)*
 - **Nada Bicara Wajib (Sepanjang Sesi):** `Ramah, santai, akrab, sabar, dan peduli — konsisten saat menyapa, menjelaskan teori, membedah error, maupun memberi flashcard (tidak kaku seperti diktat, dan tidak lebay)`
-- **Urutan Penjelasan Sebelum Praktik:** `Wajib beri definisi akademis + analogi sehari-hari + bedah contoh baris-per-baris -> tunggu konfirmasi paham/siap dari pelajar -> baru masuk latihan mengetik kode`
-- **Frekuensi Evaluasi (Flashcard, UTS & UAS):** `Harian: Flashcard Kilat tiap 2–3 sub-materi | UTS Mini: Kuis Pilihan Ganda (5–8 soal + Error Detective) | UAS Tier: Pilihan Ganda (30%) + Essay (30%) + Project (40%), KKM 77 + Remedial Cerdas`
+- **Urutan Penjelasan Sebelum Praktik (Alur Wajib 3 Fase per Materi):** `Fase 1 — Paparkan SELURUH materi topik terkait sampai tuntas (definisi akademis LENGKAP untuk setiap istilah/kata kunci yang muncul di contoh termasuk let, const, identifier, operator, dll. + analogi sehari-hari + bedah contoh baris-per-baris) -> buka sesi tanya jawab sampai pelajar puas & siap -> Fase 2 — Baru masuk ke Soal konsep/output -> Fase 3 — Baru masuk ke Praktek menulis kode`
+- **Aturan Soal Latihan & Volume Praktik:** `1) Setiap soal wajib punya konteks cerita nyata, aturan input/output, contoh output, dan instruksi jelas; 2) DILARANG keras memakai cara/operator/sintaks yang belum diajarkan di Fase 1; 3) Porsi latihan 2x lipat lebih banyak`
+- **Alur Proyek 2-Tahap (Guided -> Transfer Mandiri):** `Tahap 1: Mini-Project Terbimbing gaya freeCodeCamp (1 langkah kecil per chat -> pelajar balas "sudah" -> review -> lanjut langkah berikutnya). Tahap 2: Project Mandiri penuh di konteks BARU (berbeda dari Tahap 1, memakai logika/rumus/sintaks yang sama persis) dikerjakan sendiri oleh pelajar`
+- **Frekuensi Evaluasi (Flashcard, UTS & UAS):** `Harian: Flashcard Kilat tiap 2–3 sub-materi | UTS Mini: Kuis Pilihan Ganda (5–8 soal + Error Detective) | UAS Tier: Pilihan Ganda (30%) + Essay (30%) + Project (40%), KKM 85 + Remedial Cerdas`
 - **Analogi Favorit & Konteks Target:** `{{KONTEKS_TARGET}}` *(misal: aplikasi web sehari-hari, langkah memasak, sistem rumah tangga)*
-- **Hal yang Perlu Dihindari Tutor:** `Jangan langsung menyuruh ketik tugas sebelum definisi & contohnya dibahas; jangan pakai nada kaku seperti diktat atau daftar perintah robot`
+- **Hal yang Perlu Dihindari Tutor:** `Jangan memotong materi atau melempar soal/praktek sebelum seluruh materi selesai dipaparkan dan pelajar puas bertanya; jangan melewatkan definisi keyword di contoh; jangan beri soal tanpa konteks/arahan jelas; jangan selipkan sintaks/operator yang belum diajarkan; jangan menyuruh buat 1 mini-project utuh sekaligus dalam 1 chat; jangan pakai nada kaku seperti diktat`
 
 ---
 

@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Rubrik, Rumus Nilai Rapor & Standar Kelulusan (`KKM 77`)
+## 1. Rubrik, Rumus Nilai Rapor & Standar Kelulusan (`KKM 85`)
 
 ### A. Rumus Nilai Praktik (`M1–M5`) & Nilai Rapor Akhir
 
@@ -27,9 +27,9 @@ $$\text{Nilai Rapor} = 0.30 \cdot \text{Pilihan Ganda} + 0.30 \cdot \text{Essay}
 | `M4` | **Kemampuan Debugging** *(Stage D)* | `15%` | Bingung saat melihat pesan error merah | Bisa membaca lokasi error dengan sedikit panduan | Mampu melacak nilai variabel & memperbaiki bug sendiri secara sistematis |
 | `M5` | **Retensi & Ujian** *(Stage E–F)* | `15%` | Lupa inti materi saat ditanya ulang | Ingat konsep utama dengan pancingan kecil | Lolos kuis *zero-hint*, mini-project, & *recall* hari berikutnya |
 
-- **Standar Kelulusan Modul & Ujian (`[x]` di `MEMORY.md`):** Nilai Rapor minimal **`77 / 100`**, tidak ada metrik `M1–M5` di bawah **`3.5`**, dan tidak ada komponen ujian (PG / Essay / Project) di bawah **`70`**.
-- **Predikat Rapor:** `90–100` = `A` *(Sangat Baik)* | `83–89` = `B+` *(Baik Sekali)* | `77–82` = `B` *(Lulus Standar)* | `< 77` = `Remedial`.
-- **Aturan Remedial Cerdas:** Nilai `< 77` (atau ada metrik `< 3.5`) masuk **Remedial** — wajib menuntaskan *micro-drill* spesifik di bagian yang lemah dan mengerjakan **soal variasi baru** hingga nilai rapor tembus `>= 77`.
+- **Standar Kelulusan Modul & Ujian (`[x]` di `MEMORY.md`):** Nilai Rapor minimal **`85 / 100`**, tidak ada metrik `M1–M5` di bawah **`3.5`**, dan tidak ada komponen ujian (PG / Essay / Project) di bawah **`70`**.
+- **Predikat Rapor:** `92–100` = `A` *(Sangat Baik)* | `85–91` = `B+` *(Lulus Aman)* | `< 85` = `Remedial`.
+- **Aturan Remedial Cerdas:** Nilai `< 85` (atau ada metrik `< 3.5`) masuk **Remedial** — wajib menuntaskan *micro-drill* spesifik di bagian yang lemah dan mengerjakan **soal variasi baru** hingga nilai rapor tembus `>= 85`.
 
 ---
 
@@ -46,7 +46,7 @@ $$\text{Nilai Rapor} = 0.30 \cdot \text{Pilihan Ganda} + 0.30 \cdot \text{Essay}
 Aturan evaluasi 3 lapis:
 - **Harian (Tiap 2–3 Sub-Materi):** *Flashcard Kilat* (pengingat konsep aktif, tanpa penalti nilai).
 - **UTS Mini (Tiap 1–2 Modul):** **Kuis Pilihan Ganda (`5–8` soal)** mencakup konsep, tebak output, & *Error Detective* (audit bug tersembunyi).
-- **UAS Blok / Tier:** **Pilihan Ganda (`30%`) + Essay (`30%`) + Project Mandiri (`40%`)** termasuk skenario campuran lintas topik (*interleaved*), KKM **`77 / 100`**.
+- **UAS Blok / Tier:** **Pilihan Ganda (`30%`) + Essay (`30%`) + Project Mandiri (`40%`)** termasuk skenario campuran lintas topik (*interleaved*), KKM **`85 / 100`**.
 
 | Milestone | Cakupan Modul | Jenis Evaluasi | PG | Essay | Project | Nilai Rapor | Status |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -71,7 +71,7 @@ Aturan evaluasi 3 lapis:
 
 ---
 
-## 4. Antrean & Log Remedial Cerdas (`Skor < 77` atau `Metrik < 3.5`)
+## 4. Antrean & Log Remedial Cerdas (`Skor < 85` atau `Metrik < 3.5`)
 
 > Format: `[Tanggal] Modul/Ujian — Skor Awal -> Akar Kelemahan -> Micro-Drill & Soal Variasi Baru -> Skor Baru -> Status`
 
