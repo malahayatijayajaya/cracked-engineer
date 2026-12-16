@@ -1,7 +1,7 @@
 # Knowledge Dependency Graph (Phase 5 + Phase 11 Expansion)
 
 - **Machine-Readable Source of Truth:** [graph.json](../../knowledge-graph/graph.json)
-- **Domains Covered:** 10 domains (`40` competency nodes, `6` explicit Pillar A <-> Pillar B bridges)
+- **Domains Covered:** 11 domains (`46` competency nodes, `8` explicit Pillar A <-> Pillar B bridges)
 - **Invariants:** Strictly acyclic (DAG), zero circular prerequisites, explicit distinction between **mandatory** (`-->`) and **recommended** (`-.->`) prerequisites.
 
 ---
@@ -61,6 +61,14 @@ flowchart TD
     AR2["OpenAPI Contracts, 12-Factor & AI Apps"]
     OPS0["Docker, Nginx, CI/CD, IaC & Telemetry"]
     PROD0["SRE, SLOs, Chaos & Prod Debugging"]
+
+    %% AI Engineering Track (Domain 11)
+    AI1["AI Math & Data Foundations"]
+    AI2["Classical ML & Evaluation"]
+    AI3["Deep Learning & Transformers"]
+    AI4["RAG & Vector Retrieval"]
+    AI5["AI Agents, Tools & MCP"]
+    AI6["AI Evals, LLMOps & Safety"]
 
     %% Core Edges
     ST -.-> P0

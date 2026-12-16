@@ -1,0 +1,71 @@
+topic:
+  id: ai-classical-ml-and-evaluation
+  title: Classical Machine Learning, Bias-Variance Trade-offs & Model Evaluation
+  domain: 11-ai-engineering
+  subdomain: classical-ml
+  pillar: B
+  tier: intermediate
+  estimated_hours: 12
+  description: >
+    Building strong machine learning problem-solving before deep learning: supervised vs.
+    unsupervised workflows, regression, classification, decision trees and ensembles,
+    bias-variance trade-offs, cross-validation, and choosing the right metric (Precision, Recall, F1, ROC-AUC).
+  prerequisites:
+    mandatory:
+      - ai-math-and-data-foundations
+      - prog-language-data-structures
+    recommended: []
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Distinguish when a problem needs deterministic rules, classical tabular ML, or an LLM.
+    - id: lo-2
+      stage: engineer
+      statement: Train, cross-validate, and evaluate regression and classification baselines with Scikit-learn.
+    - id: lo-3
+      stage: analyze
+      statement: Diagnose underfitting vs. overfitting using train/validation learning curves and class-imbalance metrics.
+  core_concepts:
+    - Supervised vs. Unsupervised Learning & Problem Framing
+    - Linear/Logistic Regression, Decision Trees & Random Forests
+    - Bias-Variance Trade-off, Regularization & Cross-Validation
+    - Evaluation Metrics (MAE/RMSE, Precision, Recall, F1, Confusion Matrix)
+    - Baseline-First Engineering Discipline (Rules -> Classical ML -> LLM)
+  practical_connections:
+    - target_id: ai-evals-llmops-and-safety
+      relationship: "Precision, recall, and confusion-matrix reasoning directly carry over to RAG retrieval and guardrail evaluation."
+  common_misconceptions:
+    - "Using accuracy on a 99%-negative fraud dataset and thinking a model that always predicts negative is 99% accurate."
+    - "Jumping straight to an expensive LLM when a 5-millisecond logistic regression or gradient-boosted tree solves the task better."
+  content_provenance:
+    original_source:
+      - source_id: microsoft-ml-for-beginners
+        license: MIT
+        section: "Regression, Classification, Clustering & Evaluation"
+        notes: "26-lesson classic machine learning curriculum in Python."
+    summarized_knowledge:
+      - source_id: microsoft-data-science-for-beginners
+        license: MIT
+        section: "Data Visualization & Exploratory Modeling"
+        notes: "Inspecting feature distributions and errors."
+    newly_authored:
+      - "Baseline-first decision rubric (Deterministic -> Classical ML -> LLM)."
+    engineering_interpretation:
+      - "Treating evaluation metrics as product contracts tied to false-positive vs. false-negative business costs."
+    supplementary_recommendation:
+      - "Stanford CS229 lecture notes; Leo Breiman Random Forests paper."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: microsoft-ml-for-beginners
+      url: https://github.com/microsoft/ML-For-Beginners
+      license: MIT
+      attribution: "Microsoft — Machine Learning for Beginners"
+    - source_id: microsoft-data-science-for-beginners
+      url: https://github.com/microsoft/data-science-for-beginners
+      license: MIT
+      attribution: "Microsoft — Data Science for Beginners"

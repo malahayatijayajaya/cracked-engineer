@@ -1,0 +1,88 @@
+topic:
+  id: ai-agents-tools-and-mcp
+  title: AI Agents, Structured Outputs, Tool Calling, ReAct & Model Context Protocol (MCP)
+  domain: 11-ai-engineering
+  subdomain: agents-tools-mcp
+  pillar: B
+  tier: advanced
+  estimated_hours: 14
+  description: >
+    Engineering deterministic, controllable agentic workflows: strict JSON schemas
+    (Zod/Pydantic), function/tool calling contracts, ReAct reasoning-acting loops,
+    reflection and planning patterns, bounded step budgets, agent memory, and MCP servers/clients.
+  prerequisites:
+    mandatory:
+      - ai-rag-and-vector-retrieval
+      - be-http-rest-api-architecture
+    recommended:
+      - prog-async-concurrency-patterns
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Contrast fixed deterministic workflows vs. autonomous agent loops and explain why workflows are preferred when steps are predictable.
+    - id: lo-2
+      stage: engineer
+      statement: Build a tool-calling agent or MCP server with strict input/output schema validation, timeouts, and step limits.
+    - id: lo-3
+      stage: analyze
+      statement: Identify runaway loop, tool-ambiguity, and privilege-escalation risks in multi-step agent systems.
+  core_concepts:
+    - Workflows vs. Autonomous Agents (Anthropic & Microsoft Design Patterns)
+    - Structured Outputs & Schema Validation (Zod / Pydantic)
+    - ReAct Loops, Planning, Reflection & Multi-Agent Coordination
+    - Agent Memory Architectures (Short-Term Context vs. Persistent Episodic/Semantic Memory)
+    - Model Context Protocol (MCP) Tools, Resources, Auth & RBAC
+  practical_connections:
+    - target_id: be-auth-validation-error-handling
+      relationship: "Every tool exposed to an agent requires strict input validation, idempotency, and least-privilege authorization."
+  common_misconceptions:
+    - "Building a complex multi-agent swarm when a deterministic 3-step pipeline with structured output is faster, cheaper, and more reliable."
+    - "Letting an agent call write/delete tools without human approval or bounded retry/step caps."
+  content_provenance:
+    original_source:
+      - source_id: microsoft-ai-agents-for-beginners
+        license: MIT
+        section: "Lessons 01-18"
+        notes: "Agentic frameworks, tool use, planning, memory, and trustworthy agents."
+      - source_id: microsoft-mcp-for-beginners
+        license: MIT
+        section: "Modules 0-12"
+        notes: "MCP servers, clients, RBAC auth, and database integration."
+    summarized_knowledge:
+      - source_id: learn-harness-engineering
+        license: MIT
+        section: "Agent Harness & Verification Loops"
+        notes: "Bounding context, tools, and verification steps."
+      - source_id: ai-development-patterns
+        license: MIT
+        section: "Agentic Coding & Tooling Patterns"
+        notes: "Repeatable engineering patterns for AI workflows."
+    newly_authored:
+      - "Workflow-first vs. Agent-loop decision rubric and step-budget guardrail checklist."
+    engineering_interpretation:
+      - "Treating MCP tools as public API endpoints consumed by an untrusted probabilistic caller."
+    supplementary_recommendation:
+      - "ReAct (2022), Toolformer, MemGPT, SWE-agent, & Anthropic Building Effective Agents."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: microsoft-ai-agents-for-beginners
+      url: https://github.com/microsoft/ai-agents-for-beginners
+      license: MIT
+      attribution: "Microsoft — AI Agents for Beginners"
+    - source_id: microsoft-mcp-for-beginners
+      url: https://github.com/microsoft/mcp-for-beginners
+      license: MIT
+      attribution: "Microsoft — MCP for Beginners"
+    - source_id: learn-harness-engineering
+      url: https://github.com/walkinglabs/learn-harness-engineering
+      license: MIT
+      attribution: "WalkingLabs — Learn Harness Engineering"
+    - source_id: ai-development-patterns
+      url: https://github.com/PaulDuvall/ai-development-patterns
+      license: MIT
+      attribution: "Paul Duvall — AI Development Patterns"

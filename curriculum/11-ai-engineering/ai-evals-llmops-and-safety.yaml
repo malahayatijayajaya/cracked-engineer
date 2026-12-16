@@ -1,0 +1,89 @@
+topic:
+  id: ai-evals-llmops-and-safety
+  title: Automated AI Evals, Inference Optimization, LLMOps & OWASP LLM Security
+  domain: 11-ai-engineering
+  subdomain: evals-llmops-safety
+  pillar: B
+  tier: specialization
+  estimated_hours: 14
+  description: >
+    Running AI systems reliably and safely in production: golden evaluation datasets,
+    deterministic assertions + LLM-as-a-Judge, RAG evaluation metrics, inference cost/latency
+    optimization (quantization, KV cache, model routing, semantic caching), observability,
+    and defending against OWASP Top 10 for LLM & GenAI risks.
+  prerequisites:
+    mandatory:
+      - ai-agents-tools-and-mcp
+      - sec-appsec-owasp-db-secrets
+    recommended:
+      - prod-sre-slos-resilience-chaos
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain why prompt and model changes require automated eval suites just like code changes require unit and integration tests.
+    - id: lo-2
+      stage: engineer
+      statement: Build a repeatable eval harness measuring accuracy, groundedness, latency, and token cost across normal and adversarial test cases.
+    - id: lo-3
+      stage: analyze
+      statement: Mitigate indirect prompt injection, sensitive data leakage, and excessive agency following OWASP Top 10 for LLM and GenAI Applications.
+  core_concepts:
+    - Offline & Online Evals (Deterministic Checks, Golden Sets, LLM-as-a-Judge Bias)
+    - RAG Evaluation (Context Precision/Recall, Faithfulness, Answer Relevance)
+    - Inference Systems & Cost Engineering (Quantization, vLLM/PagedAttention, Model Routing, Caching)
+    - LLMOps Observability (Trace Spans, Token/Latency Budgets, Prompt Versioning)
+    - AI Security & Guardrails (OWASP LLM Top 10, Indirect Prompt Injection, Red Teaming)
+  practical_connections:
+    - target_id: prod-sre-slos-resilience-chaos
+      relationship: "AI systems need latency/cost SLOs, fallback models, and circuit breakers when upstream inference providers degrade."
+  common_misconceptions:
+    - "Testing a prompt on 2 happy-path examples and shipping it to production without regression evals."
+    - "Assuming a system prompt instruction ('never reveal secrets') stops indirect prompt injection without architectural isolation."
+  content_provenance:
+    original_source:
+      - source_id: owasp-llm-top10-genai
+        license: CC-BY-SA-4.0
+        section: "LLM01-LLM10 Security Risks"
+        notes: "Canonical threat catalog for prompt injection, data disclosure, and excessive agency."
+      - source_id: microsoft-edgeai-for-beginners
+        license: MIT
+        section: "SLM Optimization & Local Inference"
+        notes: "Balancing latency, privacy, and hardware budgets with smaller models."
+    summarized_knowledge:
+      - source_id: stanford-cs336-llm-scratch
+        license: Proprietary
+        section: "Inference & Alignment Systems"
+        notes: "Conceptual systems framing (Reference Only)."
+      - source_id: microsoft-ai-agents-for-beginners
+        license: MIT
+        section: "Trustworthy, Production & Securing AI Agents"
+        notes: "Production guardrails and evaluation workflows."
+    newly_authored:
+      - "Production AI pre-release gate combining eval pass rates, cost budgets, and OWASP checks."
+    engineering_interpretation:
+      - "Treating eval datasets as CI quality gates equivalent to automated test suites."
+    supplementary_recommendation:
+      - "RAGAS (2023), vLLM/PagedAttention (2023), Speculative Decoding, & Anthropic Sleeper Agents / Interpretability."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: owasp-llm-top10-genai
+      url: https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/
+      license: CC-BY-SA-4.0
+      attribution: "OWASP GenAI Security Project — Top 10 for LLM and GenAI Applications"
+    - source_id: microsoft-edgeai-for-beginners
+      url: https://github.com/microsoft/edgeai-for-beginners
+      license: MIT
+      attribution: "Microsoft — EdgeAI for Beginners"
+    - source_id: microsoft-ai-agents-for-beginners
+      url: https://github.com/microsoft/ai-agents-for-beginners
+      license: MIT
+      attribution: "Microsoft — AI Agents for Beginners"
+    - source_id: stanford-cs336-llm-scratch
+      url: https://cs336.stanford.edu/
+      license: Proprietary
+      attribution: "Stanford University — CS336 Language Modeling from Scratch (Reference Only)"

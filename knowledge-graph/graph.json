@@ -11,7 +11,8 @@
     { "id": "07-security-engineering", "name": "Security Engineering", "pillar": "B" },
     { "id": "08-testing", "name": "Software Quality and Testing", "pillar": "B" },
     { "id": "09-devops", "name": "DevOps and Infrastructure", "pillar": "B" },
-    { "id": "10-production-engineering", "name": "Production Engineering", "pillar": "B" }
+    { "id": "10-production-engineering", "name": "Production Engineering", "pillar": "B" },
+    { "id": "11-ai-engineering", "name": "AI Engineering & Applied Machine Learning", "pillar": "AB" }
   ],
   "nodes": [
     {
@@ -373,6 +374,60 @@
       "tier": "specialization",
       "mandatory_prerequisites": ["arch-system-design-event-driven", "devops-containers-cicd-iac-cloud"],
       "recommended_prerequisites": ["sec-infra-incident-response"]
+    },
+    {
+      "id": "ai-math-and-data-foundations",
+      "title": "AI Math Foundations (Linear Algebra, Calculus, Probability) & Data Preparation",
+      "domain": "11-ai-engineering",
+      "pillar": "A",
+      "tier": "core",
+      "mandatory_prerequisites": ["cs-math-discrete-probability", "devops-shell-data-automation"],
+      "recommended_prerequisites": ["cs-algorithm-analysis-big-o"]
+    },
+    {
+      "id": "ai-classical-ml-and-evaluation",
+      "title": "Classical Machine Learning, Bias-Variance Trade-offs & Model Evaluation",
+      "domain": "11-ai-engineering",
+      "pillar": "B",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["ai-math-and-data-foundations", "prog-language-data-structures"],
+      "recommended_prerequisites": []
+    },
+    {
+      "id": "ai-deep-learning-and-transformers",
+      "title": "Neural Networks, Backpropagation, Embeddings & Transformer Architecture",
+      "domain": "11-ai-engineering",
+      "pillar": "A",
+      "tier": "intermediate",
+      "mandatory_prerequisites": ["ai-classical-ml-and-evaluation"],
+      "recommended_prerequisites": ["cs-architecture-memory-basics"]
+    },
+    {
+      "id": "ai-rag-and-vector-retrieval",
+      "title": "RAG Pipelines, Vector Search, Hybrid Retrieval & Long-Context Limits",
+      "domain": "11-ai-engineering",
+      "pillar": "B",
+      "tier": "advanced",
+      "mandatory_prerequisites": ["ai-deep-learning-and-transformers", "db-nosql-search-migrations"],
+      "recommended_prerequisites": ["arch-api-contracts-and-ai-apps"]
+    },
+    {
+      "id": "ai-agents-tools-and-mcp",
+      "title": "AI Agents, Structured Outputs, Tool Calling, ReAct & Model Context Protocol (MCP)",
+      "domain": "11-ai-engineering",
+      "pillar": "B",
+      "tier": "advanced",
+      "mandatory_prerequisites": ["ai-rag-and-vector-retrieval", "be-http-rest-api-architecture"],
+      "recommended_prerequisites": ["prog-async-concurrency-patterns"]
+    },
+    {
+      "id": "ai-evals-llmops-and-safety",
+      "title": "Automated AI Evals, Inference Optimization, LLMOps & OWASP LLM Security",
+      "domain": "11-ai-engineering",
+      "pillar": "B",
+      "tier": "specialization",
+      "mandatory_prerequisites": ["ai-agents-tools-and-mcp", "sec-appsec-owasp-db-secrets"],
+      "recommended_prerequisites": ["prod-sre-slos-resilience-chaos"]
     }
   ],
   "pillar_bridges": [
@@ -405,6 +460,16 @@
       "cs_node": "cs-distributed-systems-fundamentals",
       "engineering_node": "prod-sre-slos-resilience-chaos",
       "rationale": "Partial failures, replication lag, and consensus trade-offs drive SLO error budgets and chaos experiments."
+    },
+    {
+      "cs_node": "ai-math-and-data-foundations",
+      "engineering_node": "ai-rag-and-vector-retrieval",
+      "rationale": "Vector dot products, cosine similarity, and matrix projections directly govern embedding search and reranking quality."
+    },
+    {
+      "cs_node": "ai-deep-learning-and-transformers",
+      "engineering_node": "ai-evals-llmops-and-safety",
+      "rationale": "Self-attention quadratic scaling, KV-cache memory, and tokenization mechanics explain inference latency and cost optimization."
     }
   ]
 }

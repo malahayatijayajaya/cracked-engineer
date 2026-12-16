@@ -1,6 +1,6 @@
 # Memori & Peta Kurikulum Lengkap (`MEMORY.md`)
 
-> File utama (*master memory*) tutor lintas sesi chat. Menyimpan profil belajar personalmu, seluruh peta kurikulum (**Tier 0–4: `40` modul kompetensi + mini-project + ujian**) dalam bentuk checklist, hal yang belum dipahami, log miskonsepsi, dan antrean *spaced review*. Diperbarui otomatis (*write-through*) di setiap milestone.
+> File utama (*master memory*) tutor lintas sesi chat. Menyimpan profil belajar personalmu, seluruh peta kurikulum (**Tier 0–5: `46` modul kompetensi + mini-project + ujian**) dalam bentuk checklist, hal yang belum dipahami, log miskonsepsi, dan antrean *spaced review*. Diperbarui otomatis (*write-through*) di setiap milestone.
 
 ---
 
@@ -13,7 +13,7 @@
 - **Kenyamanan Matematika & Jembatan Nol:** `{{KENYAMANAN_MATEMATIKA}}` *(Aktifkan Jembatan Matematika dari Nol jika belum akrab dengan fungsi/logaritma/kalkulus)*
 - **Bahasa Pemrograman Utama Awal:** `{{BAHASA_AWAL}}` *(Eren Mode: HTML, CSS, JS, React, Python; atau opsi Go/Rust/C++/C#/Swift/Kotlin/PHP)*
 - **Tanggal Sinkronisasi Terakhir:** `{{TANGGAL_MULAI}}`
-- **Progress Keseluruhan:** `0 / 40` modul selesai
+- **Progress Keseluruhan:** `0 / 46` modul selesai
 - **Node Kurikulum Aktif:** `{{TOPIK_AKTIF}}`
 - **Tahap Kompetensi Saat Ini (`Stage A–F`):** `Stage A (Baru Mulai)`
 - **Proyek Praktik Aktif:** `my-learning/projects/01-.../`
@@ -107,6 +107,18 @@
 - [ ] **40. `prod-sre-slos-resilience-chaos`** — [SRE, SLO/Error Budget, Fault Tolerance, Chaos Engineering & Tracing](../../curriculum/10-production-engineering/prod-sre-slos-resilience-chaos.md) | *Prasyarat: `arch-system-design-event-driven`, `devops-containers-cicd-iac-cloud`*
 - [ ] **Mini-Project 12:** Pipeline Docker + Nginx + Simulasi Insiden & Runbook SRE *(gabungan Modul 38–40)*
 - [ ] **Ujian & Capstone Akhir Tier 4:** [Evaluasi Tier 4](../../assessments/tier-4-assessment.md) + [Proyek Platform Event-Driven & Paket SRE](../../projects/tier-4-distributed-resilient-architecture.md)
+
+---
+
+### Tier 5 — Spesialisasi AI Engineer (`6` Modul Inti Domain `11-ai-engineering`)
+*Target: Menguasai matematika AI, classical ML, Neural Networks & Transformers, RAG hibrida, AI Agents/MCP, serta Evals, LLMOps & keamanan AI (`OWASP LLM`), didampingi [Perpustakaan AI Engineer (`164` Referensi)](../../docs/curriculum/ai-engineer/README.md).*
+
+- [ ] **41. `ai-math-and-data-foundations`** — [Matematika AI (Aljabar Linear, Kalkulus, Probabilitas) & Persiapan Data](../../curriculum/11-ai-engineering/ai-math-and-data-foundations.md) | *Prasyarat: `cs-math-discrete-probability`, `devops-shell-data-automation`*
+- [ ] **42. `ai-classical-ml-and-evaluation`** — [Classical Machine Learning, Bias-Variance & Evaluasi Model](../../curriculum/11-ai-engineering/ai-classical-ml-and-evaluation.md) | *Prasyarat: `ai-math-and-data-foundations`, `prog-language-data-structures`*
+- [ ] **43. `ai-deep-learning-and-transformers`** — [Neural Networks, Backpropagation, Embeddings & Transformer](../../curriculum/11-ai-engineering/ai-deep-learning-and-transformers.md) | *Prasyarat: `ai-classical-ml-and-evaluation`*
+- [ ] **44. `ai-rag-and-vector-retrieval`** — [RAG Pipelines, Vector Search, Hybrid Retrieval & Batas Konteks](../../curriculum/11-ai-engineering/ai-rag-and-vector-retrieval.md) | *Prasyarat: `ai-deep-learning-and-transformers`, `db-nosql-search-migrations`*
+- [ ] **45. `ai-agents-tools-and-mcp`** — [AI Agents, Structured Outputs, Tool Calling, ReAct & MCP](../../curriculum/11-ai-engineering/ai-agents-tools-and-mcp.md) | *Prasyarat: `ai-rag-and-vector-retrieval`, `be-http-rest-api-architecture`*
+- [ ] **46. `ai-evals-llmops-and-safety`** — [Automated AI Evals, Optimasi Inferensi, LLMOps & Keamanan AI](../../curriculum/11-ai-engineering/ai-evals-llmops-and-safety.md) | *Prasyarat: `ai-agents-tools-and-mcp`, `sec-appsec-owasp-db-secrets`*
 
 ---
 

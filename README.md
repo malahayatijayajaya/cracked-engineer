@@ -1,6 +1,6 @@
 # Engineering Academy
 
-Belajar rekayasa perangkat lunak saat ini sering bikin kewalahan karena materi terpecah-pecah dan muncul kecemasan baru akibat AI. Engineering Academy dibuat untuk menemani siapa saja yang ingin belajar dengan tenang dari nol sampai mampu merancang arsitektur produksi, lewat 10 domain dan 40 modul kompetensi yang disarikan dari sumber terbuka (`MIT`, `Apache-2.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC0-1.0`) serta praktik industri (`Google SRE`, `Netflix`, `Stripe`, `Cloudflare`).
+Belajar rekayasa perangkat lunak saat ini sering bikin kewalahan karena materi terpecah-pecah dan muncul kecemasan baru akibat AI. Engineering Academy dibuat untuk menemani siapa saja yang ingin belajar dengan tenang dari nol sampai mampu merancang arsitektur produksi dan sistem AI, lewat 11 domain dan 46 modul kompetensi yang disarikan dari sumber terbuka (`MIT`, `Apache-2.0`, `CC-BY-4.0`, `CC-BY-SA-4.0`, `CC0-1.0`) serta praktik industri (`Google SRE`, `Netflix`, `Stripe`, `Cloudflare`) dan [Perpustakaan AI Engineer (`164` sumber terverifikasi)](docs/curriculum/ai-engineer/README.md).
 
 ## Coding di era AI dan posisi repo ini
 
@@ -43,6 +43,7 @@ Pillar A meminjam fondasi Computer Science dari [Coding Interview University](ht
 | [06 - Software Architecture](curriculum/06-software-architecture/README.md) | Modular Monolith, DDD, Hexagonal, design patterns, system design, sistem AI/RAG, ADR | Tier 3 & 4 |
 | [07 - Security Engineering](curriculum/07-security-engineering/README.md) | Threat modeling STRIDE, kriptografi praktis, OWASP Top 10, secrets, keamanan container | Tier 3 & 4 |
 | [10 - Production Engineering dan SRE](curriculum/10-production-engineering/README.md) | SLI/SLO, Error Budget, Four Golden Signals, Circuit Breaker, Chaos Engineering | Tier 4 |
+| [11 - AI Engineering & Applied ML](curriculum/11-ai-engineering/README.md) | Matematika AI, Classical ML, Neural Nets/Transformers, RAG/Vector DB, Agents/MCP, Evals & Keamanan AI | Tier 2–5 |
 
 ## Sistem evaluasi, nilai rapor, dan KKM 77
 
@@ -72,4 +73,4 @@ Untuk berkontribusi, baca [CONTRIBUTING.md](CONTRIBUTING.md) lalu jalankan valid
 node scripts/validate.mjs
 ```
 
-Seluruh 70 sumber tercatat di [source-registry.yaml](research/source-registry.yaml), diaudit di [source-repository-audit.md](docs/research/source-repository-audit.md), dan diperiksa lisensinya di [license-compliance-report.md](docs/research/license-compliance-report.md). Karya orisinal repositori ini berlisensi [MIT](LICENSE) dengan menghormati lisensi `CC-BY-SA-4.0`, `CC-BY-4.0`, `Apache-2.0`, dan `CC0-1.0` pada masing-masing sumber.
+Seluruh 80 sumber resmi tercatat di [source-registry.yaml](research/source-registry.yaml) (didampingi [164 referensi terverifikasi AI Engineer](docs/curriculum/ai-engineer/README.md)), diaudit di [source-repository-audit.md](docs/research/source-repository-audit.md), dan diperiksa lisensinya di [license-compliance-report.md](docs/research/license-compliance-report.md). Karya orisinal repositori ini berlisensi [MIT](LICENSE) dengan menghormati lisensi `CC-BY-SA-4.0`, `CC-BY-4.0`, `Apache-2.0`, dan `CC0-1.0` pada masing-masing sumber.

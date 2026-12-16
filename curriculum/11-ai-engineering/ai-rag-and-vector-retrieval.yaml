@@ -1,0 +1,84 @@
+topic:
+  id: ai-rag-and-vector-retrieval
+  title: RAG Pipelines, Vector Search, Hybrid Retrieval & Long-Context Limits
+  domain: 11-ai-engineering
+  subdomain: rag-and-retrieval
+  pillar: B
+  tier: advanced
+  estimated_hours: 12
+  description: >
+    Designing accurate Retrieval-Augmented Generation (RAG) systems: document parsing and
+    semantic chunking, dense embeddings, vector indexes (pgvector/HNSW), hybrid search
+    (BM25 + vector + RRF), reranking, Lost-in-the-Middle mitigations, and GraphRAG trade-offs.
+  prerequisites:
+    mandatory:
+      - ai-deep-learning-and-transformers
+      - db-nosql-search-migrations
+    recommended:
+      - arch-api-contracts-and-ai-apps
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain dense vector retrieval, sparse BM25 lexical matching, and why hybrid search with reciprocal rank fusion outperforms either alone.
+    - id: lo-2
+      stage: engineer
+      statement: Build a clean ingestion and hybrid retrieval pipeline with metadata filtering, citations, and bounded context budgets.
+    - id: lo-3
+      stage: analyze
+      statement: Diagnose retrieval failures vs. generation hallucinations and decide between standard vector RAG, HyDE, reranking, or GraphRAG.
+  core_concepts:
+    - Document Ingestion, Chunking Strategies & Overlap Trade-offs
+    - Dense Embeddings, Vector Databases & HNSW Approximate Nearest Neighbors
+    - Hybrid Search (BM25 + Vector), Reciprocal Rank Fusion & Cross-Encoder Reranking
+    - Context Engineering, Citation Grounding & Lost-in-the-Middle Mitigation
+    - Advanced Patterns (HyDE, ColBERT Late Interaction, GraphRAG)
+  practical_connections:
+    - target_id: db-indexing-and-query-optimization
+      relationship: "Vector indexes (HNSW/IVFFlat) trade recall accuracy for sub-linear query latency just like relational index choices."
+  common_misconceptions:
+    - "Thinking large context windows eliminate the need for retrieval, ignoring cost, latency, and Lost-in-the-Middle degradation."
+    - "Blaming the LLM prompt when the real failure is poor chunking or missing relevant passages in top-k retrieval."
+  content_provenance:
+    original_source:
+      - source_id: dair-ai-prompt-engineering-guide
+        license: MIT
+        section: "Retrieval-Augmented Generation & Grounding"
+        notes: "Prompt grounding and citation patterns."
+      - source_id: microsoft-generative-ai-for-beginners
+        license: MIT
+        section: "Building Search & RAG Applications"
+        notes: "End-to-end vector search and RAG lessons."
+      - source_id: context-engineering-intro
+        license: MIT
+        section: "Context Structuring"
+        notes: "Feeding high-signal retrieved evidence to LLMs."
+    summarized_knowledge:
+      - source_id: domain-driven-hexagon
+        license: MIT
+        section: "Ports & Adapters"
+        notes: "Separating ingestion, retrieval, and generation behind swappable ports."
+    newly_authored:
+      - "Retrieval-vs-Generation fault isolation checklist for production RAG debugging."
+    engineering_interpretation:
+      - "Treating RAG as a search engineering problem first and an LLM prompting problem second."
+    supplementary_recommendation:
+      - "Lewis et al. (RAG 2020), Lost in the Middle (TACL 2024), ColBERT, HyDE, & Microsoft GraphRAG papers."
+  exercises:
+    - exercises/tier-4-architect-and-sre-labs.md
+  projects:
+    - projects/tier-4-distributed-resilient-architecture.md
+  assessments:
+    - assessments/tier-4-assessment.md
+  sources:
+    - source_id: microsoft-generative-ai-for-beginners
+      url: https://github.com/microsoft/generative-ai-for-beginners
+      license: MIT
+      attribution: "Microsoft — Generative AI for Beginners"
+    - source_id: dair-ai-prompt-engineering-guide
+      url: https://github.com/dair-ai/Prompt-Engineering-Guide
+      license: MIT
+      attribution: "DAIR.AI — Prompt Engineering Guide"
+    - source_id: context-engineering-intro
+      url: https://github.com/coleam00/context-engineering-intro
+      license: MIT
+      attribution: "Cole Medin — Context Engineering Intro"

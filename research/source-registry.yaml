@@ -1026,3 +1026,144 @@ sources:
     acquisition_status: reference-only-no-clone
     commit_sha: null
     acquisition_date: "2026-12-06"
+
+  # --- AI ENGINEERING TRACK EXPANSION (VERIFIED 2026-12-16) ---
+  - id: microsoft-ai-for-beginners
+    name: Artificial Intelligence for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/ai-for-beginners
+    pillar: AB
+    role: ai-deep-learning-and-neural-nets-curriculum
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified in repository. 12-week, 24-lesson curriculum covering symbolic AI, neural networks, TensorFlow, PyTorch, and AI ethics."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: microsoft-data-science-for-beginners
+    name: Data Science for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/data-science-for-beginners
+    pillar: AB
+    role: ai-data-science-stats-and-pandas-foundations
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified in repository. 10-week, 20-lesson curriculum covering statistics, probability, SQL/NoSQL, Python Pandas, and visualization."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: microsoft-mcp-for-beginners
+    name: Model Context Protocol (MCP) for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/mcp-for-beginners
+    pillar: B
+    role: ai-agentic-protocol-and-tool-integration
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified in repository. Modules 0-12 covering MCP servers/clients, security/RBAC auth, PostgreSQL MCP integration, and multi-language examples."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: microsoft-edgeai-for-beginners
+    name: EdgeAI for Beginners (Microsoft)
+    owner: microsoft
+    url: https://github.com/microsoft/edgeai-for-beginners
+    pillar: B
+    role: ai-slm-local-inference-and-edge-deployment
+    classification: reference-only
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified in repository. 8-module curriculum for Small Language Models (SLMs) and local edge inference."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: mit-6s191-deep-learning
+    name: MIT 6.S191 Introduction to Deep Learning
+    owner: MITDeepLearning
+    url: https://introtodeeplearning.com/
+    pillar: AB
+    role: university-deep-learning-and-genai-foundations
+    classification: supplementary
+    identity_status: verified
+    license: MIT
+    license_notes: "MIT license verified on introtodeeplearning.com. 9 lectures with slides and PyTorch/TensorFlow labs."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: huggingface-llm-course
+    name: Hugging Face LLM Course
+    owner: huggingface
+    url: https://huggingface.co/learn/llm-course
+    pillar: B
+    role: transformers-tokenizers-finetuning-and-evals
+    classification: reference-only
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Open course by Hugging Face (Apache-2.0 course repo). Covers Transformers, Datasets, Tokenizers, Fine-tuning, and Reasoning."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: raschka-llms-from-scratch
+    name: Build a Large Language Model (From Scratch)
+    owner: rasbt
+    url: https://github.com/rasbt/LLMs-from-scratch
+    pillar: AB
+    role: transformer-and-gpt-architecture-from-scratch
+    classification: supplementary
+    identity_status: verified
+    license: Apache-2.0
+    license_notes: "Apache-2.0 license verified on GitHub repository. Step-by-step PyTorch implementation of tokenization, attention, pretraining, and instruction fine-tuning."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: stanford-cs336-llm-scratch
+    name: Stanford CS336 Language Modeling from Scratch
+    owner: Stanford
+    url: https://cs336.stanford.edu/
+    pillar: AB
+    role: llm-systems-scaling-and-alignment-reference
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "Public university course site and assignment repos (Reference Only; never copied verbatim)."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: udl-understanding-deep-learning
+    name: Understanding Deep Learning (Simon J.D. Prince)
+    owner: udlbook
+    url: https://udlbook.github.io/udlbook/
+    pillar: A
+    role: modern-deep-learning-math-and-transformers-textbook
+    classification: reference-only
+    identity_status: verified
+    license: Proprietary
+    license_notes: "MIT Press open-access textbook online (Reference Only; concepts summarized with attribution)."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"
+
+  - id: owasp-llm-top10-genai
+    name: OWASP Top 10 for LLM and GenAI Applications
+    owner: GenAI-Security-Project
+    url: https://genai.owasp.org/initiatives/top-10-for-llm-and-genai/
+    pillar: B
+    role: ai-security-prompt-injection-and-guardrails-standard
+    classification: supplementary
+    identity_status: verified
+    license: CC-BY-SA-4.0
+    license_notes: "OWASP GenAI Security Project (CC-BY-SA-4.0). Active 2026 specification for LLM prompt injection, data leakage, and agentic risks."
+    acquisition_status: reference-only-no-clone
+    commit_sha: null
+    acquisition_date: "2026-12-16"

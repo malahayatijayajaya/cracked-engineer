@@ -1,0 +1,95 @@
+topic:
+  id: ai-deep-learning-and-transformers
+  title: Neural Networks, Backpropagation, Embeddings & Transformer Architecture
+  domain: 11-ai-engineering
+  subdomain: deep-learning-transformers
+  pillar: A
+  tier: intermediate
+  estimated_hours: 15
+  description: >
+    Understanding how modern neural networks and Large Language Models actually work from
+    scratch: autograd and backpropagation, optimizers (SGD/Adam), regularization (Dropout,
+    LayerNorm), tokenization (BPE), embeddings, causal self-attention (Q/K/V), and pretraining vs. fine-tuning.
+  prerequisites:
+    mandatory:
+      - ai-classical-ml-and-evaluation
+    recommended:
+      - cs-architecture-memory-basics
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Trace a forward pass and backpropagation gradient update through a minimal multi-layer neural network.
+    - id: lo-2
+      stage: engineer
+      statement: Implement tokenized text batching and inspect attention weights and next-token probability distributions in PyTorch.
+    - id: lo-3
+      stage: analyze
+      statement: Explain why self-attention scales quadratically with context length and how KV caching and LoRA address compute/memory limits.
+  core_concepts:
+    - Perceptrons, Activation Functions & Backpropagation (Autograd)
+    - Optimizers (SGD, Adam), Dropout & Normalization (BatchNorm/LayerNorm)
+    - Tokenization (BPE), Word/Token Embeddings & Positional Encodings
+    - Self-Attention (Query, Key, Value), Multi-Head Attention & Decoder-Only Transformers
+    - Pretraining, Supervised Fine-Tuning (SFT), LoRA & Alignment (RLHF/DPO)
+  practical_connections:
+    - target_id: ai-evals-llmops-and-safety
+      relationship: "Tokenization, KV-cache memory growth, and quadratic attention explain real-world LLM latency and token pricing."
+  common_misconceptions:
+    - "Believing LLMs retrieve memorized paragraphs verbatim instead of predicting probability distributions over subword tokens."
+    - "Fine-tuning a model when the actual problem is missing external knowledge (which belongs to RAG, not weight updates)."
+  content_provenance:
+    original_source:
+      - source_id: nn-zero-to-hero
+        license: MIT
+        section: "Micrograd, Makemore & GPT from Scratch"
+        notes: "Building backpropagation and GPT step-by-step in Python."
+      - source_id: microsoft-ai-for-beginners
+        license: MIT
+        section: "Neural Networks, NLP & Attention"
+        notes: "Beginner PyTorch and neural architecture lessons."
+      - source_id: raschka-llms-from-scratch
+        license: Apache-2.0
+        section: "Chapters 1-7"
+        notes: "From-scratch GPT architecture and fine-tuning."
+    summarized_knowledge:
+      - source_id: mit-6s191-deep-learning
+        license: MIT
+        section: "Deep Learning & Transformers"
+        notes: "Conceptual lecture framing."
+    newly_authored:
+      - "RAG vs. Fine-tuning decision matrix grounded in weight-memory vs. context-memory."
+    engineering_interpretation:
+      - "Connecting attention matrix dimensions directly to GPU VRAM and latency budgets."
+    supplementary_recommendation:
+      - "Attention Is All You Need (2017); Understanding Deep Learning; Hugging Face LLM Course."
+  exercises:
+    - exercises/tier-3-backend-and-architecture-labs.md
+  projects:
+    - projects/tier-3-modular-monolith-saas-api.md
+  assessments:
+    - assessments/tier-3-assessment.md
+  sources:
+    - source_id: nn-zero-to-hero
+      url: https://github.com/karpathy/nn-zero-to-hero
+      license: MIT
+      attribution: "Andrej Karpathy — Neural Networks Zero to Hero"
+    - source_id: microsoft-ai-for-beginners
+      url: https://github.com/microsoft/ai-for-beginners
+      license: MIT
+      attribution: "Microsoft — Artificial Intelligence for Beginners"
+    - source_id: raschka-llms-from-scratch
+      url: https://github.com/rasbt/LLMs-from-scratch
+      license: Apache-2.0
+      attribution: "Sebastian Raschka — Build a Large Language Model (From Scratch)"
+    - source_id: mit-6s191-deep-learning
+      url: https://introtodeeplearning.com/
+      license: MIT
+      attribution: "MIT — 6.S191 Introduction to Deep Learning"
+    - source_id: huggingface-llm-course
+      url: https://huggingface.co/learn/llm-course
+      license: Apache-2.0
+      attribution: "Hugging Face — LLM Course"
+    - source_id: udl-understanding-deep-learning
+      url: https://udlbook.github.io/udlbook/
+      license: Proprietary
+      attribution: "Simon J.D. Prince — Understanding Deep Learning (Reference Only)"

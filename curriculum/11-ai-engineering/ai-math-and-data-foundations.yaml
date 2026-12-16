@@ -1,0 +1,80 @@
+topic:
+  id: ai-math-and-data-foundations
+  title: AI Math Foundations (Linear Algebra, Calculus, Probability) & Data Preparation
+  domain: 11-ai-engineering
+  subdomain: math-and-data-foundations
+  pillar: A
+  tier: core
+  estimated_hours: 12
+  description: >
+    Bridging Software Engineering fundamentals into AI/ML math from zero: vectors,
+    matrices, dot products, cosine similarity, derivatives/chain rule intuition for
+    gradient descent, probability distributions, and clean data preparation with NumPy and Pandas.
+  prerequisites:
+    mandatory:
+      - cs-math-discrete-probability
+      - devops-shell-data-automation
+    recommended:
+      - cs-algorithm-analysis-big-o
+  learning_objectives:
+    - id: lo-1
+      stage: understand
+      statement: Explain vectors, matrices, dot products, and cosine similarity intuitively as geometric and array operations powering embeddings.
+    - id: lo-2
+      stage: engineer
+      statement: Clean, normalize, and inspect tabular datasets in Python without data leakage before model training.
+    - id: lo-3
+      stage: analyze
+      statement: Trace how derivatives and partial gradients guide gradient descent to minimize a loss function.
+  core_concepts:
+    - Vectors, Matrices, Dot Product & Cosine Similarity
+    - Functions f(x), Slopes, Derivatives & Chain Rule Intuition
+    - Gradient Descent Optimization & Loss Landscapes
+    - Probability Distributions, Variance, Bayes Intuition & Sampling
+    - Tabular Data Preparation, Missing Values & Feature Scaling (NumPy/Pandas)
+  practical_connections:
+    - target_id: ai-rag-and-vector-retrieval
+      relationship: "Vector dot products and cosine similarity directly determine semantic embedding retrieval quality."
+  common_misconceptions:
+    - "Thinking AI math requires memorizing proofs instead of understanding geometric and code intuition behind vectors and gradients."
+    - "Computing scaling statistics (mean/std) on the entire dataset before train/test splitting, causing silent data leakage."
+  content_provenance:
+    original_source:
+      - source_id: ml-foundations-math
+        license: MIT
+        section: "Linear Algebra, Calculus, Probability"
+        notes: "Visual Python intuition for tensors, derivatives, and optimization."
+      - source_id: microsoft-data-science-for-beginners
+        license: MIT
+        section: "Statistics, Probability & Data Preparation"
+        notes: "Hands-on data cleaning and exploratory analysis."
+    summarized_knowledge:
+      - source_id: ossu-precollege-math
+        license: MIT
+        section: "Functions, Exponents & Logarithms"
+        notes: "Algebraic prerequisites for log-loss and scaling."
+    newly_authored:
+      - "Array-to-vector mental model for JS/Python programmers and data-leakage checklist."
+    engineering_interpretation:
+      - "Treating linear algebra operations as typed array transformations with explicit shape checks."
+    supplementary_recommendation:
+      - "3Blue1Brown Essence of Linear Algebra & Calculus; Math-from-Zero Bridge."
+  exercises:
+    - exercises/tier-2-cs-and-database-labs.md
+  projects:
+    - projects/tier-2-cs-storage-and-query-engine.md
+  assessments:
+    - assessments/tier-2-assessment.md
+  sources:
+    - source_id: ml-foundations-math
+      url: https://github.com/jonkrohn/ML-foundations
+      license: MIT
+      attribution: "Jon Krohn — Machine Learning Foundations"
+    - source_id: microsoft-data-science-for-beginners
+      url: https://github.com/microsoft/data-science-for-beginners
+      license: MIT
+      attribution: "Microsoft — Data Science for Beginners"
+    - source_id: ossu-precollege-math
+      url: https://github.com/ossu/precollege-math
+      license: MIT
+      attribution: "OSSU — Precollege Math"
